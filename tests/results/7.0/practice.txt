@@ -1,7 +1,0 @@
-PASS reload { t: 2.8499999999999948, attempts: 2 }
-PASS res { t: 2.466666666666663, attempts: 0 }
-PASS dash { t: 3.3333333333333264, attempts: 1 }
-PASS link { t: 2.449999999999996, attempts: 0 }
-PASS cache { t: 11.233333333333471, attempts: 0 }
-PASS five drills protected active checkpoint
-Local requests {"permitted":597,"blocked":0}

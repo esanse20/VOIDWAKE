@@ -1,2 +1,0 @@
-153 cases []
-PASS pinned circuit, route hints, real terminal, purchase, reload, no second purchase, active link

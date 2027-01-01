@@ -1,3 +1,0 @@
-loss {"start":{"page":"battle","t":1.2500000000000004,"pos":[0,18.4],"shots":2,"health":105,"same":true,"saved":true,"lost":true,"paused":false,"warning":false,"resume":false},"late":{"page":"battle","t":1.8833333333333315,"pos":[0,18.4],"shots":6,"health":105,"same":true,"saved":true,"lost":true,"paused":false,"warning":false,"resume":false}}
-restore {"back":{"page":"battle","t":1.8999999999999981,"pos":[0,18.4],"shots":6,"health":105,"same":true,"saved":true,"lost":false,"paused":false,"warning":false,"resume":false},"after":{"page":"battle","t":2.0166666666666644,"pos":[0,18.4],"shots":6,"health":105,"same":true,"saved":true,"lost":false,"paused":false,"warning":false,"resume":false}}
-PROBE clock delta 0.633

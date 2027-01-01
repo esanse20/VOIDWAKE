@@ -1,4 +1,0 @@
-loss {"start":{"page":"pause","t":1.3000000000000003,"pos":[0,18.4],"shots":2,"health":105,"same":true,"saved":true,"lost":true,"paused":true,"warning":true,"resume":false},"late":{"page":"pause","t":1.3000000000000003,"pos":[0,18.4],"shots":2,"health":105,"same":true,"saved":true,"lost":true,"paused":true,"warning":true,"resume":false}}
-restore {"back":{"page":"pause","t":1.3000000000000003,"pos":[0,18.4],"shots":2,"health":105,"same":true,"saved":true,"lost":false,"paused":true,"warning":false,"resume":true},"after":{"page":"pause","t":1.3000000000000003,"pos":[0,18.4],"shots":2,"health":105,"same":true,"saved":true,"lost":false,"paused":true,"warning":false,"resume":true}}
-resume {"page":"battle","t":1.6833333333333322,"pos":[0,18.4],"shots":2,"health":105,"same":true,"saved":true,"lost":false,"paused":false,"warning":false,"resume":false}
-PASS two real WebGL interruptions, paused simulation, audio, resize, release of held input, map and checkpoint

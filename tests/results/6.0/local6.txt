@@ -1,4 +1,0 @@
-PASS report 1440 [ 1440, 21, '71%' ]
-PASS report 960 [ 960, 21, '71%' ]
-PASS report 393 [ 393, 21, '71%' ]
-PASS 4 pairs

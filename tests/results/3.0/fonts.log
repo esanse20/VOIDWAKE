@@ -1,9 +1,0 @@
-WOFF2 [ [ 'VOIDGLYPH.woff2', 0 ], [ 'VOIDGLYPH-UI.woff2', 0 ] ]
-.abc.display p:first-child [{"familyName":"VOIDGLYPH","postScriptName":"VOIDGLYPH","isCustomFont":true,"glyphCount":33}]
-.abc:not(.display) p:nth-child(2) [{"familyName":"VOIDGLYPH UI","postScriptName":"VOIDGLYPH-UI","isCustomFont":true,"glyphCount":33}]
-.abc.display p:last-child [{"familyName":"VOIDGLYPH","postScriptName":"VOIDGLYPH","isCustomFont":true,"glyphCount":42}]
-.abc:not(.display) p:last-child [{"familyName":"VOIDGLYPH UI","postScriptName":"VOIDGLYPH-UI","isCustomFont":true,"glyphCount":40}]
-.brand [{"familyName":"VOIDGLYPH","postScriptName":"VOIDGLYPH","isCustomFont":true,"glyphCount":8}]
-[data-a="new"] [{"familyName":"VOIDGLYPH","postScriptName":"VOIDGLYPH","isCustomFont":true,"glyphCount":16}]
-.index [{"familyName":"VOIDGLYPH UI","postScriptName":"VOIDGLYPH-UI","isCustomFont":true,"glyphCount":20}]
-PASS независимая загрузка TTF и WOFF2

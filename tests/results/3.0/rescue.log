@@ -1,5 +1,0 @@
-{"task":"defend","seed":3,"t":2.65,"loc":[-1.85,3.25],"q":[0,2.4],"hp":198,"limit":38,"plan":5,"hint":"[E]   Ремонт генератора +60   /   Щит −12","title":"Защитите генератор","station":true}
-PASS generator, price, repair and E
-PASS holding E while damage arrives never spends shield
-{"task":"escort","seed":1,"t":31.566666666666155,"loc":[-1.8063225191342234,-29.29454426873652],"q":[-0.3863225191342234,-30.694544268736518],"hp":227,"limit":43,"plan":3,"docked":true,"hint":"[E]   Стыковка −6 с   /   Щит −12","title":"Стыковка • прикройте капсулу","station":false}
-PASS pod movement, docking, remap, reduced time, single transfer, completion 37.01666666666585

@@ -1,4 +1,0 @@
-TRANSFER {"role":"vanguard","seed":"ПОЛЮС-19","bold":false,"won":true,"cleared":40,"bosses":5,"profile":52,"owned":0}
-TRANSFER {"role":"sniper","seed":"ЛАБ-2","bold":true,"won":true,"cleared":40,"bosses":5,"profile":210,"owned":5}
-TRANSFER {"role":"cryo","seed":"СМЕНА-7","bold":false,"won":true,"cleared":40,"bosses":5,"profile":256,"owned":5}
-PASS 6.0 → 7.0 {"snapshots":366,"rooms":120,"plans":121,"doors":1146,"covers":523,"states":{"map":121,"battle":61,"failed":1,"reward":58,"event":72,"shop":16,"repair":30,"history":4,"victory":3},"data":[{"role":"vanguard","seed":"ПОЛЮС-19","bold":false,"won":true,"cleared":40,"bosses":5,"profile":52,"owned":0},{"role":"sniper","seed":"ЛАБ-2","bold":true,"won":true,"cleared":40,"bosses":5,"profile":210,"owned":5},{"role":"cryo","seed":"СМЕНА-7","bold":false,"won":true,"cleared":40,"bosses":5,"profile":256,"owned":5}],"loss":true}

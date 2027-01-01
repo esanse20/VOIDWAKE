@@ -1,4 +1,0 @@
-{"id":"cryo","seed":"ПОЛЮС-19","ending":0,"cleared":40,"bosses":5,"records":6,"secrets":12,"rescued":1,"fragments":5}
-{"id":"cryo","seed":"ПОЛЮС-19","ending":1,"cleared":40,"bosses":5,"records":6,"secrets":12,"rescued":1,"fragments":5}
-{"id":"cryo","seed":"ПОЛЮС-19","ending":2,"cleared":40,"bosses":5,"records":6,"secrets":12,"rescued":1,"fragments":5}
-{"id":"cryo","seed":"ПОЛЮС-19","ending":3,"cleared":40,"bosses":5,"records":6,"secrets":12,"rescued":1,"fragments":5}

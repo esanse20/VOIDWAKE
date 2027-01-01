@@ -1,4 +1,0 @@
-PASS Chrome blur, stopped simulation, released movement and attack, checkpoint untouched
-PASS active page closed, room replayed from the saved entrance without extra costs
-PASS fresh Chrome process, preserved all slots and muted output
-Local requests {"permitted":1148,"blocked":0}

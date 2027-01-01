@@ -1,7 +1,0 @@
-PREVIEW 0 {"quality":0,"inspected":70,"when":3,"entries":2,"passages":4,"core":"core@1,-1","count":5,"first":0.03333333333333333,"stopped":true,"shut":true,"visits":3,"shots":2,"end":true,"lost":false}
-PREVIEW 1 {"quality":1,"inspected":69,"when":2,"entries":2,"passages":4,"core":"core@1,-1","count":5,"first":0.03333333333333333,"stopped":true,"shut":true,"visits":3,"shots":2,"end":true,"lost":false}
-PREVIEW 2 {"quality":2,"inspected":70,"when":3,"entries":2,"passages":4,"core":"core@-1,-1","count":6,"first":0.03333333333333333,"stopped":true,"shut":true,"visits":3,"shots":2,"end":true,"lost":false}
-PREVIEW 3 {"quality":3,"inspected":69,"when":2,"entries":2,"passages":4,"core":"core@-1,-1","count":6,"first":0.03333333333333333,"stopped":true,"shut":true,"visits":3,"shots":2,"end":true,"lost":false}
-PREVIEW 4 {"quality":0,"inspected":70,"when":3,"entries":2,"passages":4,"core":"core@1,-1","count":6,"first":0.03333333333333333,"stopped":true,"shut":true,"visits":3,"shots":2,"end":true,"lost":false}
-PASS parked state and invisible previews, 5 sectors, 20 crossings
-Local requests {"permitted":374,"blocked":0}

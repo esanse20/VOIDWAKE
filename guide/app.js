@@ -119,7 +119,7 @@ function suits(){
  <div class="action"><kbd>R</kbd><p><b>${spec[0]}</b> · ${spec[1]}</p></div>
  ${sel('pic','move-'+style,'Показать приём «'+q.name+'» ↗',false,'lineButton')}
  ${sel('try',link.id,'Посмотреть связь «'+link.name+'» →',false,'lineButton')}</article>
- <div>${embedded?portrait:'<a href="../pilots6/index.html#'+suit+'" title="Атлас пилотов 6.0">'+portrait+'</a>'}<p class="fine">${hints[suit]}</p>${callout('Где держаться',position[0])}${callout('Слабое место',position[1])}</div>
+ <div>${portrait}<p class="fine">${hints[suit]}</p>${callout('Где держаться',position[0])}${callout('Слабое место',position[1])}</div>
  </div>
  <div class="separate between"><div>${tag('Снабжение · Базовая цена 212 кр. и 2 детали')}<h2>Настройка оружия</h2></div>${tag('Действует в этом рейсе')}</div>
  <div class="choice weapons">${b.weapons.map(x=>sel('weapon',x.id,symbol(x.id)+'<span>'+x.name+'</span>',x.id===weapon)).join('')}</div>
@@ -243,7 +243,7 @@ const album=()=>b.frames.filter(f=>edition(f)===state.edition)
 const filter=()=>album().filter(f=>state.set==='Все'||f.group===state.set)
 function photos(){
  const groups=['Все',...new Set(album().map(f=>f.group))]
- const resources=embedded?'':`<div class="links"><a href="../report.html">Сравнение 8.0 и 9.0 ↗</a><a href="../pilots6/index.html">Пилоты 6.0 ↗</a><a href="../fauna6/index.html">Организмы 6.0 ↗</a><a href="../gallery/index.html">Галерея 4.0 ↗</a>${local?'':'<a href="../studio/">Студия моделей ↗</a>'}</div>`
+ const resources=''
  return intro('Станция в кадре','Снимки игры в Chrome. Стрелками можно пролистать выбранный раздел. На снимках из архива 5.0 встречаются старые панели и планировки. В учебных сценах использованы подготовленные ситуации с управляемым временем.','Снимки &nbsp; / &nbsp; '+state.edition,resources)+
  `<div class="choice groups">${['7.0','5.0'].map(n=>sel('edition',n,(n==='7.0'?'Эхо · 7.0':'Архив · 5.0')+' &nbsp; / &nbsp; '+b.frames.filter(f=>edition(f)===n).length,n===state.edition)).join('')}</div>
  <div class="choice groups">${groups.map(g=>sel('group',g,g,g===state.set)).join('')}</div>

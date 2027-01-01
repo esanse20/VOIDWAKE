@@ -1,7 +1,0 @@
-{"mode":"begin","time":0.08333333333333333,"room":"in","contacts":0,"hint":"WASD · Движение   /   Подойдите к двери со стрелками[E]   Сканировать палубы"}
-{"mode":"hatch","time":1.1166666666666676,"door":0.525,"room":"in","contacts":0,"hint":"Дверь открывается сама · продолжайте движение"}
-{"mode":"open","time":1.2166666666666672,"door":1,"room":"in","contacts":0,"hint":"Дверь открывается сама · продолжайте движение"}
-{"mode":"combat","time":2.6999999999999953,"door":1,"room":"core","contacts":2,"hint":"Стреляйте на ходу · ведите цель мышью и держите ЛКМ"}
-{"mode":"clear","time":15.400000000000345,"door":1,"room":"spine","contacts":0,"hint":"Гермодверь · Укрытие / Авто"}
-{"mode":"end","time":17.483333333333622,"door":1,"room":"out","contacts":0,"done":"reward","hint":"[E]   Пройти через шлюз"}
-Local requests {"permitted":401,"blocked":0}

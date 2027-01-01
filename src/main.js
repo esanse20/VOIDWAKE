@@ -39,7 +39,7 @@ import {teach} from './lessons8.js'
 const dismissHelp=tips(root,main)
 let stage
 try{stage=new Stage($('#world'))}catch(err){document.getElementById('wake9')?.remove();main.innerText='Не удалось включить WebGL 2. Проверьте аппаратное ускорение в Chrome.';throw err}
-const development=new URLSearchParams(location.search).has('dev')&&['127.0.0.1','localhost','[::1]'].includes(location.hostname)
+const development=false
 let bench
 function loadProfile(){
  if(development)return {save:fresh()}
@@ -758,14 +758,7 @@ preheat()
 size();go(location.search==='?lab'?'lab':'home')
 if(location.search==='?scout')command('scout')
 if(storage.warning)notify(storage.warning,8000)
-if(development){
- const {attach}=await import('./developer.js')
- bench=attach({g,stage,openRoom,release,notify,bus})
-}
 requestAnimationFrame(frame)
-// Non-persistent instrumentation for isolated local browser tests.
-if(location.search==='?qa'||development&&new URLSearchParams(location.search).has('qa'))window.qa={g,stage,command,tick,transition,go,bus,input,render,bench}
-
 
 // Keep the initial image until the first composited game frame.
 requestAnimationFrame(()=>requestAnimationFrame(()=>document.getElementById('wake9')?.remove()))

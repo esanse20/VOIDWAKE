@@ -1,6 +1,0 @@
-PASS 5.0 → 6.0 map file, warning, cancel, install, fresh process and exact progress
-PASS 5.0 → 6.0 battle file, warning, cancel, install, fresh process and exact progress
-PASS 5.0 → 6.0 reward file, warning, cancel, install, fresh process and exact progress
-PASS torn station log and delayed file read after closing settings leave all slots intact
-PASS corrupt files, route upgrade, original 5.0 profile intact, distinct loopback ports
-Local requests {"permitted":3326,"blocked":0}

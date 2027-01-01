@@ -1,2 +1,0 @@
-KEYS {"cases":100,"stalls":0,"maxTick":1229,"maxStop":0,"doors":500,"layouts":[2,6,11,10,7,1,0,5,3,4]}
-PASS five sectors, ten suits, two keyboard cadences, first cache to exit lift
