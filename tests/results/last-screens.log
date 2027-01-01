@@ -1,0 +1,7 @@
+layouts { cases: 119, over: [], rolesBad: [] }
+route selection node:0-0 node:0-1 node:0-1
+project/reproject [
+  5.0242958677880805e-15,
+  4.803559250984065e-14,
+  1.0695084443661336e-14
+]

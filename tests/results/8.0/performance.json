@@ -1,0 +1,2647 @@
+{
+ "7": {
+  "crowd": {
+   "1": {
+    "version": "7.0",
+    "render": [
+     1800,
+     1028,
+     1800,
+     1028
+    ],
+    "viewport": [
+     1470,
+     840,
+     2
+    ],
+    "live": 10,
+    "frame": {
+     "n": 300,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 300,
+     "avg": 3.419,
+     "median": 3.7,
+     "p95": 5.3,
+     "p99": 8.6,
+     "peak": 10.9
+    },
+    "gpu": {
+     "n": 300,
+     "avg": 6.593,
+     "median": 6.88,
+     "p95": 10.36,
+     "p99": 11.09,
+     "peak": 14.41
+    },
+    "calls": {
+     "n": 300,
+     "avg": 80.55,
+     "median": 83,
+     "p95": 94,
+     "p99": 94,
+     "peak": 94
+    },
+    "triangles": {
+     "n": 300,
+     "avg": 81033.66,
+     "median": 80960,
+     "p95": 86660,
+     "p99": 87054,
+     "peak": 87054
+    }
+   },
+   "2": {
+    "version": "7.0",
+    "render": [
+     2880,
+     1645,
+     2880,
+     1645
+    ],
+    "viewport": [
+     1470,
+     840,
+     2
+    ],
+    "live": 10,
+    "frame": {
+     "n": 300,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 300,
+     "avg": 3.304,
+     "median": 3.6,
+     "p95": 5.6,
+     "p99": 9.1,
+     "peak": 14.0
+    },
+    "gpu": {
+     "n": 300,
+     "avg": 11.963,
+     "median": 13.44,
+     "p95": 16.55,
+     "p99": 17.68,
+     "peak": 33.13
+    },
+    "calls": {
+     "n": 300,
+     "avg": 80.55,
+     "median": 83,
+     "p95": 94,
+     "p99": 94,
+     "peak": 94
+    },
+    "triangles": {
+     "n": 300,
+     "avg": 81034.4,
+     "median": 80960,
+     "p95": 86660,
+     "p99": 87054,
+     "peak": 87054
+    }
+   }
+  },
+  "scenes": {
+   "normal": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.4,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 2.744,
+     "median": 2.7,
+     "p95": 4.4,
+     "p99": 10.1,
+     "peak": 21.6
+    },
+    "start": 67,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 53,
+     "textures": 18
+    },
+    "calls": {
+     "n": 223,
+     "avg": 58.363,
+     "median": 58,
+     "p95": 67,
+     "p99": 68,
+     "peak": 73
+    },
+    "triangles": {
+     "n": 223,
+     "avg": 47145.112,
+     "median": 45304,
+     "p95": 54968,
+     "p99": 56152,
+     "peak": 56154
+    }
+   },
+   "wave": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 2.647,
+     "median": 2.3,
+     "p95": 5,
+     "p99": 7.3,
+     "peak": 10.1
+    },
+    "start": 49.39999985694885,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 58,
+     "textures": 25
+    },
+    "calls": {
+     "n": 223,
+     "avg": 81.897,
+     "median": 81,
+     "p95": 93,
+     "p99": 98,
+     "peak": 103
+    },
+    "triangles": {
+     "n": 223,
+     "avg": 74494.753,
+     "median": 75610,
+     "p95": 86048,
+     "p99": 88582,
+     "peak": 89290
+    }
+   },
+   "effects": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 2.594,
+     "median": 2.5,
+     "p95": 4.6,
+     "p99": 7.5,
+     "peak": 11.1
+    },
+    "start": 48.19999980926514,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 64,
+     "textures": 29
+    },
+    "calls": {
+     "n": 223,
+     "avg": 81.511,
+     "median": 81,
+     "p95": 95,
+     "p99": 96,
+     "peak": 97
+    },
+    "triangles": {
+     "n": 223,
+     "avg": 71541.13,
+     "median": 69420,
+     "p95": 87120,
+     "p99": 88316,
+     "peak": 89330
+    }
+   },
+   "boss": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.4,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 2.023,
+     "median": 2,
+     "p95": 3.2,
+     "p99": 3.8,
+     "peak": 5.4
+    },
+    "start": 72.5,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 52,
+     "textures": 30
+    },
+    "calls": {
+     "n": 223,
+     "avg": 40.973,
+     "median": 37,
+     "p95": 60,
+     "p99": 60,
+     "peak": 60
+    },
+    "triangles": {
+     "n": 223,
+     "avg": 65387.049,
+     "median": 64266,
+     "p95": 68316,
+     "p99": 69896,
+     "peak": 70014
+    }
+   }
+  },
+  "device": {
+   "name": "begin",
+   "version": "7.0",
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+   "viewport": [
+    1470,
+    840,
+    2
+   ],
+   "quality": 1,
+   "buffer": [
+    1800,
+    1028
+   ],
+   "shadows": 1,
+   "particles": 2,
+   "externalResources": 0
+  },
+  "gates": {
+   "frame": {
+    "n": 2120,
+    "avg": 33.332,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.5,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "cpu": {
+    "n": 2125,
+    "avg": 1.686,
+    "median": 1.6,
+    "p95": 2.3,
+    "p99": 2.8,
+    "peak": 55.7
+   },
+   "entries": {
+    "n": 5,
+    "avg": 70.66,
+    "median": 73.7,
+    "p95": 75.6,
+    "p99": 75.6,
+    "peak": 75.6
+   },
+   "passes": 20
+  },
+  "contact": {
+   "frame": {
+    "n": 1795,
+    "avg": 33.332,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.5,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "cpu": {
+    "n": 1800,
+    "avg": 1.948,
+    "median": 1.8,
+    "p95": 3.2,
+    "p99": 4.1,
+    "peak": 27.4
+   },
+   "entries": {
+    "n": 5,
+    "avg": 27.22,
+    "median": 24.1,
+    "p95": 37.8,
+    "p99": 37.8,
+    "peak": 37.8
+   },
+   "passes": 0
+  },
+  "boot": [
+   {
+    "version": "7.0",
+    "load": 131.30000019073486,
+    "paint": 60,
+    "menu": 175.40000009536743
+   },
+   {
+    "version": "7.0",
+    "load": 135.5,
+    "paint": 72,
+    "menu": 182.20000004768372
+   },
+   {
+    "version": "7.0",
+    "load": 133.40000009536743,
+    "paint": 68,
+    "menu": 183.59999990463257
+   },
+   {
+    "version": "7.0",
+    "load": 128.5,
+    "paint": 64,
+    "menu": 174.69999980926514
+   },
+   {
+    "version": "7.0",
+    "load": 146.29999995231628,
+    "paint": 60,
+    "menu": 186.59999990463257
+   }
+  ]
+ },
+ "8": {
+  "crowd": {
+   "1": {
+    "version": "8.0",
+    "render": [
+     1800,
+     1028,
+     1800,
+     1028
+    ],
+    "viewport": [
+     1470,
+     840,
+     2
+    ],
+    "live": 10,
+    "frame": {
+     "n": 300,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 300,
+     "avg": 3.89,
+     "median": 4.1,
+     "p95": 5.7,
+     "p99": 8.1,
+     "peak": 13.1
+    },
+    "gpu": {
+     "n": 300,
+     "avg": 7.461,
+     "median": 7.29,
+     "p95": 10.41,
+     "p99": 10.78,
+     "peak": 10.92
+    },
+    "calls": {
+     "n": 300,
+     "avg": 76.493,
+     "median": 73,
+     "p95": 97,
+     "p99": 97,
+     "peak": 98
+    },
+    "triangles": {
+     "n": 300,
+     "avg": 85997.293,
+     "median": 86228,
+     "p95": 91672,
+     "p99": 91674,
+     "peak": 91674
+    }
+   },
+   "2": {
+    "version": "8.0",
+    "render": [
+     2880,
+     1645,
+     2880,
+     1645
+    ],
+    "viewport": [
+     1470,
+     840,
+     2
+    ],
+    "live": 10,
+    "frame": {
+     "n": 300,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 300,
+     "avg": 3.335,
+     "median": 3.7,
+     "p95": 5.4,
+     "p99": 9.0,
+     "peak": 10.2
+    },
+    "gpu": {
+     "n": 300,
+     "avg": 11.676,
+     "median": 12.52,
+     "p95": 15.55,
+     "p99": 17.1,
+     "peak": 18.15
+    },
+    "calls": {
+     "n": 300,
+     "avg": 76.493,
+     "median": 73,
+     "p95": 97,
+     "p99": 97,
+     "peak": 98
+    },
+    "triangles": {
+     "n": 300,
+     "avg": 85997.313,
+     "median": 86228,
+     "p95": 91672,
+     "p99": 91674,
+     "peak": 91674
+    }
+   }
+  },
+  "scenes": {
+   "normal": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 3.304,
+     "median": 3.3,
+     "p95": 4.6,
+     "p99": 10.4,
+     "peak": 18.7
+    },
+    "start": 67.09999990463257,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 54,
+     "textures": 18
+    },
+    "calls": {
+     "n": 224,
+     "avg": 57.848,
+     "median": 57,
+     "p95": 70,
+     "p99": 72,
+     "peak": 72
+    },
+    "triangles": {
+     "n": 224,
+     "avg": 52787.804,
+     "median": 50584,
+     "p95": 62124,
+     "p99": 62342,
+     "peak": 62342
+    }
+   },
+   "wave": {
+    "frame": {
+     "n": 253,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.4,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 3.074,
+     "median": 2.7,
+     "p95": 4.8,
+     "p99": 9.9,
+     "peak": 11.1
+    },
+    "start": 50.39999985694885,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 58,
+     "textures": 27
+    },
+    "calls": {
+     "n": 224,
+     "avg": 85.08,
+     "median": 84,
+     "p95": 101,
+     "p99": 104,
+     "peak": 104
+    },
+    "triangles": {
+     "n": 224,
+     "avg": 79850.625,
+     "median": 78012,
+     "p95": 91450,
+     "p99": 93238,
+     "peak": 93238
+    }
+   },
+   "effects": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.4,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 3.078,
+     "median": 2.7,
+     "p95": 5,
+     "p99": 8.1,
+     "peak": 10.5
+    },
+    "start": 48.89999985694885,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 64,
+     "textures": 30
+    },
+    "calls": {
+     "n": 223,
+     "avg": 81.538,
+     "median": 80,
+     "p95": 100,
+     "p99": 100,
+     "peak": 104
+    },
+    "triangles": {
+     "n": 223,
+     "avg": 75194.52,
+     "median": 72370,
+     "p95": 88024,
+     "p99": 89842,
+     "peak": 89982
+    }
+   },
+   "boss": {
+    "frame": {
+     "n": 252,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 268,
+     "avg": 2.316,
+     "median": 2.6,
+     "p95": 3.5,
+     "p99": 5.3,
+     "peak": 20.5
+    },
+    "start": 64.30000019073486,
+    "buffer": [
+     1800,
+     1028
+    ],
+    "lights": 6,
+    "memory": {
+     "geometries": 52,
+     "textures": 31
+    },
+    "calls": {
+     "n": 223,
+     "avg": 39.762,
+     "median": 38,
+     "p95": 46,
+     "p99": 50,
+     "peak": 60
+    },
+    "triangles": {
+     "n": 223,
+     "avg": 71546.152,
+     "median": 70984,
+     "p95": 74236,
+     "p99": 75312,
+     "peak": 75312
+    }
+   }
+  },
+  "device": {
+   "name": "begin",
+   "version": "8.0",
+   "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+   "viewport": [
+    1470,
+    840,
+    2
+   ],
+   "quality": 1,
+   "buffer": [
+    1800,
+    1028
+   ],
+   "shadows": 1,
+   "particles": 2,
+   "externalResources": 0
+  },
+  "gates": {
+   "frame": {
+    "n": 2120,
+    "avg": 33.332,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.5,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "cpu": {
+    "n": 2125,
+    "avg": 1.831,
+    "median": 1.8,
+    "p95": 2.4,
+    "p99": 2.7,
+    "peak": 54.2
+   },
+   "entries": {
+    "n": 5,
+    "avg": 71.26,
+    "median": 74.6,
+    "p95": 76.1,
+    "p99": 76.1,
+    "peak": 76.1
+   },
+   "passes": 20
+  },
+  "contact": {
+   "frame": {
+    "n": 1795,
+    "avg": 33.332,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.5,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "cpu": {
+    "n": 1800,
+    "avg": 2.243,
+    "median": 2.0,
+    "p95": 3.6,
+    "p99": 5.3,
+    "peak": 25.0
+   },
+   "entries": {
+    "n": 5,
+    "avg": 36.94,
+    "median": 33.7,
+    "p95": 53.4,
+    "p99": 53.4,
+    "peak": 53.4
+   },
+   "passes": 0
+  },
+  "boot": [
+   {
+    "version": "8.0",
+    "load": 170.79999995231628,
+    "paint": 60,
+    "menu": 209.79999995231628
+   },
+   {
+    "version": "8.0",
+    "load": 135.80000019073486,
+    "paint": 56,
+    "menu": 168.30000019073486
+   },
+   {
+    "version": "8.0",
+    "load": 165.40000009536743,
+    "paint": 52,
+    "menu": 228.80000019073486
+   },
+   {
+    "version": "8.0",
+    "load": 148.40000009536743,
+    "paint": 48,
+    "menu": 207.79999995231628
+   },
+   {
+    "version": "8.0",
+    "load": 156.69999980926514,
+    "paint": 52,
+    "menu": 204.5
+   }
+  ]
+ },
+ "peak": {
+  "crowd": {
+   "1": {
+    "version": "8.0",
+    "render": [
+     1800,
+     1028,
+     1800,
+     1028
+    ],
+    "viewport": [
+     1470,
+     840,
+     2
+    ],
+    "live": 12,
+    "frame": {
+     "n": 300,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.5,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 300,
+     "avg": 4.574,
+     "median": 4.7,
+     "p95": 6.3,
+     "p99": 11.8,
+     "peak": 14.6
+    },
+    "gpu": {
+     "n": 300,
+     "avg": 7.836,
+     "median": 7.99,
+     "p95": 11.03,
+     "p99": 11.4,
+     "peak": 11.75
+    },
+    "calls": {
+     "n": 300,
+     "avg": 85.473,
+     "median": 86,
+     "p95": 107,
+     "p99": 111,
+     "peak": 111
+    },
+    "triangles": {
+     "n": 300,
+     "avg": 93561.84,
+     "median": 93390,
+     "p95": 100304,
+     "p99": 100304,
+     "peak": 100304
+    }
+   },
+   "2": {
+    "version": "8.0",
+    "render": [
+     2880,
+     1645,
+     2880,
+     1645
+    ],
+    "viewport": [
+     1470,
+     840,
+     2
+    ],
+    "live": 12,
+    "frame": {
+     "n": 300,
+     "avg": 33.332,
+     "median": 33.3,
+     "p95": 33.4,
+     "p99": 33.4,
+     "peak": 33.5,
+     "fps": 30.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "cpu": {
+     "n": 300,
+     "avg": 3.692,
+     "median": 4.1,
+     "p95": 5.8,
+     "p99": 7.1,
+     "peak": 12.8
+    },
+    "gpu": {
+     "n": 300,
+     "avg": 12.485,
+     "median": 13.54,
+     "p95": 16.16,
+     "p99": 17.33,
+     "peak": 18.07
+    },
+    "calls": {
+     "n": 300,
+     "avg": 85.473,
+     "median": 86,
+     "p95": 107,
+     "p99": 111,
+     "peak": 111
+    },
+    "triangles": {
+     "n": 300,
+     "avg": 93562.767,
+     "median": 93390,
+     "p95": 100304,
+     "p99": 100304,
+     "peak": 100304
+    }
+   }
+  },
+  "frame": {
+   "n": 1560,
+   "avg": 33.332,
+   "median": 33.3,
+   "p95": 33.4,
+   "p99": 33.4,
+   "peak": 33.5,
+   "fps": 30.0,
+   "over50": 0,
+   "over100": 0
+  },
+  "cpu": {
+   "n": 1560,
+   "avg": 3.554,
+   "median": 3.4,
+   "p95": 5.7,
+   "p99": 8.8,
+   "peak": 36.1
+  },
+  "tick": {
+   "n": 1560,
+   "avg": 0.339,
+   "median": 0.3,
+   "p95": 0.7,
+   "p99": 1.1,
+   "peak": 9.3
+  },
+  "calls": {
+   "n": 1560,
+   "avg": 90.597,
+   "median": 95,
+   "p95": 147,
+   "p99": 160,
+   "peak": 167
+  },
+  "triangles": {
+   "n": 1560,
+   "avg": 75044.428,
+   "median": 84026,
+   "p95": 102352,
+   "p99": 104640,
+   "peak": 106252
+  },
+  "peakFrames": 186,
+  "seeds": [
+   {
+    "seed": "ПИК-2",
+    "peak": 12,
+    "load": 14.799999952316284,
+    "lost": false,
+    "webgl": {
+     "geometries": 77,
+     "textures": 30
+    },
+    "scale": [
+     1800,
+     1028
+    ],
+    "programs": 30,
+    "passes": 3,
+    "heap": {
+     "usedSize": 14545304,
+     "totalSize": 15466496,
+     "embedderHeapUsedSize": 3298048,
+     "backingStorageSize": 17638569
+    }
+   },
+   {
+    "seed": "ПИК-5",
+    "peak": 12,
+    "load": 10,
+    "lost": false,
+    "webgl": {
+     "geometries": 75,
+     "textures": 32
+    },
+    "scale": [
+     1800,
+     1028
+    ],
+    "programs": 30,
+    "passes": 1,
+    "heap": {
+     "usedSize": 14958736,
+     "totalSize": 16515072,
+     "embedderHeapUsedSize": 3271280,
+     "backingStorageSize": 17742351
+    }
+   },
+   {
+    "seed": "ПИК-6",
+    "peak": 12,
+    "load": 5.900000095367432,
+    "lost": false,
+    "webgl": {
+     "geometries": 76,
+     "textures": 31
+    },
+    "scale": [
+     1800,
+     1028
+    ],
+    "programs": 30,
+    "passes": 1,
+    "heap": {
+     "usedSize": 15490072,
+     "totalSize": 16252928,
+     "embedderHeapUsedSize": 3408536,
+     "backingStorageSize": 18689401
+    }
+   },
+   {
+    "seed": "ПИК-11",
+    "peak": 12,
+    "load": 5.299999952316284,
+    "lost": false,
+    "webgl": {
+     "geometries": 72,
+     "textures": 30
+    },
+    "scale": [
+     1800,
+     1028
+    ],
+    "programs": 30,
+    "passes": 3,
+    "heap": {
+     "usedSize": 15392856,
+     "totalSize": 16515072,
+     "embedderHeapUsedSize": 3231240,
+     "backingStorageSize": 18223507
+    }
+   }
+  ],
+  "panels": {
+   "menu": {
+    "n": 235,
+    "avg": 33.332,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.5,
+    "peak": 33.5,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "card": {
+    "n": 150,
+    "avg": 33.331,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.4,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "open": {
+    "n": 14,
+    "avg": 33.329,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.4,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   }
+  },
+  "repeat": [
+   {
+    "total": 1,
+    "start": 134,
+    "report": 32.10000014305115,
+    "source": "Фонарь",
+    "hits": 137.63999999999996,
+    "sim": 15.066666666666995,
+    "history": 1,
+    "menu": 34.59999990463257,
+    "memory": {
+     "geometries": 33,
+     "textures": 12
+    },
+    "programs": 29,
+    "lost": false,
+    "heap": 11805204,
+    "buffers": 12156007
+   },
+   {
+    "total": 2,
+    "start": 48.89999985694885,
+    "report": 18.59999990463257,
+    "source": "Фонарь",
+    "hits": 137.63999999999996,
+    "sim": 15.066666666666995,
+    "history": 2,
+    "menu": 32.5,
+    "memory": {
+     "geometries": 33,
+     "textures": 12
+    },
+    "programs": 29,
+    "lost": false,
+    "heap": 12306748,
+    "buffers": 14645303
+   },
+   {
+    "total": 3,
+    "start": 53.40000009536743,
+    "report": 19.799999952316284,
+    "source": "Фонарь",
+    "hits": 137.63999999999996,
+    "sim": 15.066666666666995,
+    "history": 3,
+    "menu": 33.5,
+    "memory": {
+     "geometries": 33,
+     "textures": 12
+    },
+    "programs": 29,
+    "lost": false,
+    "heap": 12607548,
+    "buffers": 17134599
+   },
+   {
+    "total": 4,
+    "start": 52.200000047683716,
+    "report": 19.799999952316284,
+    "source": "Фонарь",
+    "hits": 137.63999999999996,
+    "sim": 15.066666666666995,
+    "history": 4,
+    "menu": 33.30000019073486,
+    "memory": {
+     "geometries": 33,
+     "textures": 12
+    },
+    "programs": 29,
+    "lost": false,
+    "heap": 12717636,
+    "buffers": 19623895
+   },
+   {
+    "total": 5,
+    "start": 53.40000009536743,
+    "report": 20,
+    "source": "Фонарь",
+    "hits": 137.63999999999996,
+    "sim": 15.066666666666995,
+    "history": 5,
+    "menu": 31.59999990463257,
+    "memory": {
+     "geometries": 33,
+     "textures": 12
+    },
+    "programs": 29,
+    "lost": false,
+    "heap": 12957400,
+    "buffers": 22113191
+   },
+   {
+    "total": 6,
+    "start": 54.90000009536743,
+    "report": 20.899999856948853,
+    "source": "Фонарь",
+    "hits": 137.63999999999996,
+    "sim": 15.066666666666995,
+    "history": 6,
+    "menu": 33.40000009536743,
+    "memory": {
+     "geometries": 33,
+     "textures": 12
+    },
+    "programs": 29,
+    "lost": false,
+    "heap": 13075284,
+    "buffers": 24602487
+   }
+  ]
+ },
+ "power": [
+  {
+   "utc": "2027-01-01T11:31:01+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:31:16+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:31:31+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:31:46+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:32:01+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:32:16+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:32:31+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:32:47+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:33:02+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:33:17+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:33:32+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:33:47+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:34:02+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:34:17+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 20,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:34:30+00:00",
+   "sample": "7-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:34:30+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:34:45+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:35:00+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:35:15+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:35:30+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:35:45+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:36:00+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:36:15+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:36:31+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:36:46+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:37:01+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:37:16+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:37:31+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:37:46+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:37:59+00:00",
+   "sample": "8-equal8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:37:59+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:38:14+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:38:29+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:38:44+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:38:59+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 19,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:39:14+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 18,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:39:29+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 18,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  },
+  {
+   "utc": "2027-01-01T11:39:39+00:00",
+   "sample": "8-peak8",
+   "adapter": false,
+   "charging": false,
+   "percent": 18,
+   "chargeCapable": false,
+   "profile": "Battery Power",
+   "discharging": true,
+   "lowPower": false
+  }
+ ],
+ "firstEvents": [
+  [
+   "Первое открытие створки",
+   5,
+   "1,8",
+   "2,2",
+   5,
+   "1,8",
+   "2,1"
+  ],
+  [
+   "Повторное открытие",
+   5,
+   "1,9",
+   "2,2",
+   5,
+   "1,8",
+   "2"
+  ],
+  [
+   "Первый проход",
+   5,
+   "27,6",
+   "30,2",
+   5,
+   "28,3",
+   "29,4"
+  ],
+  [
+   "Следующие проходы",
+   15,
+   "1,8",
+   "2,5",
+   15,
+   "1,6",
+   "2,6"
+  ],
+  [
+   "Появление нового типа врага",
+   7,
+   "3,6",
+   "8",
+   9,
+   "4,1",
+   "8,4"
+  ],
+  [
+   "Появление нового эффекта",
+   3,
+   "2,9",
+   "3,9",
+   4,
+   "3,2",
+   "3,4"
+  ]
+ ],
+ "poolSamples": [
+  [
+   "7.0",
+   15,
+   44,
+   5,
+   95,
+   37,
+   27
+  ],
+  [
+   "8.0",
+   20,
+   67,
+   5,
+   90,
+   43,
+   30
+  ]
+ ],
+ "cadence": {
+  "controls": {
+   "8A-tick8": {
+    "n": 90,
+    "avg": 33.332,
+    "median": 33.3,
+    "p95": 33.4,
+    "p99": 33.4,
+    "peak": 33.4,
+    "fps": 30.0,
+    "over50": 0,
+    "over100": 0
+   },
+   "8B-tick8": {
+    "n": 90,
+    "avg": 16.666,
+    "median": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "peak": 16.8,
+    "fps": 60.0,
+    "over50": 0,
+    "over100": 0
+   }
+  },
+  "power": [
+   {
+    "utc": "2027-01-01T11:39:41+00:00",
+    "sample": "8A-tick8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:39:45+00:00",
+    "sample": "8A-tick8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:39:46+00:00",
+    "sample": "8B-tick8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:39:49+00:00",
+    "sample": "8B-tick8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:39:49+00:00",
+    "sample": "7-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:40:04+00:00",
+    "sample": "7-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:40:19+00:00",
+    "sample": "7-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:40:34+00:00",
+    "sample": "7-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:40:47+00:00",
+    "sample": "7-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:40:47+00:00",
+    "sample": "8-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:41:02+00:00",
+    "sample": "8-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:41:17+00:00",
+    "sample": "8-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:41:32+00:00",
+    "sample": "8-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:41:46+00:00",
+    "sample": "8-pace8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:41:46+00:00",
+    "sample": "8-rush8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:42:01+00:00",
+    "sample": "8-rush8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:42:16+00:00",
+    "sample": "8-rush8",
+    "adapter": false,
+    "charging": false,
+    "percent": 18,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:42:31+00:00",
+    "sample": "8-rush8",
+    "adapter": false,
+    "charging": false,
+    "percent": 17,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   },
+   {
+    "utc": "2027-01-01T11:42:39+00:00",
+    "sample": "8-rush8",
+    "adapter": false,
+    "charging": false,
+    "percent": 17,
+    "chargeCapable": false,
+    "profile": "Battery Power",
+    "discharging": true,
+    "lowPower": false
+   }
+  ],
+  "7": {
+   "crowd": {
+    "1": {
+     "version": "7.0",
+     "render": [
+      1800,
+      1028,
+      1800,
+      1028
+     ],
+     "viewport": [
+      1470,
+      840,
+      2
+     ],
+     "live": 10,
+     "frame": {
+      "n": 300,
+      "avg": 16.666,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "peak": 16.8,
+      "fps": 60.0,
+      "over50": 0,
+      "over100": 0
+     },
+     "cpu": {
+      "n": 300,
+      "avg": 1.553,
+      "median": 1.4,
+      "p95": 2.9,
+      "p99": 4.5,
+      "peak": 7.5
+     },
+     "gpu": {
+      "n": 300,
+      "avg": 6.965,
+      "median": 7.13,
+      "p95": 8.18,
+      "p99": 10.33,
+      "peak": 15.54
+     },
+     "calls": {
+      "n": 300,
+      "avg": 80.55,
+      "median": 83,
+      "p95": 94,
+      "p99": 94,
+      "peak": 94
+     },
+     "triangles": {
+      "n": 300,
+      "avg": 81033.66,
+      "median": 80960,
+      "p95": 86660,
+      "p99": 87054,
+      "peak": 87054
+     }
+    },
+    "2": {
+     "version": "7.0",
+     "render": [
+      2880,
+      1645,
+      2880,
+      1645
+     ],
+     "viewport": [
+      1470,
+      840,
+      2
+     ],
+     "live": 10,
+     "frame": {
+      "n": 300,
+      "avg": 16.666,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "peak": 16.8,
+      "fps": 60.0,
+      "over50": 0,
+      "over100": 0
+     },
+     "cpu": {
+      "n": 300,
+      "avg": 1.864,
+      "median": 1.6,
+      "p95": 3.6,
+      "p99": 4.3,
+      "peak": 6.0
+     },
+     "gpu": {
+      "n": 300,
+      "avg": 9.5,
+      "median": 9.57,
+      "p95": 12.79,
+      "p99": 13.98,
+      "peak": 18.29
+     },
+     "calls": {
+      "n": 300,
+      "avg": 80.55,
+      "median": 83,
+      "p95": 94,
+      "p99": 94,
+      "peak": 94
+     },
+     "triangles": {
+      "n": 300,
+      "avg": 81034.4,
+      "median": 80960,
+      "p95": 86660,
+      "p99": 87054,
+      "peak": 87054
+     }
+    }
+   },
+   "scenes": {
+    "normal": {
+     "n": 504,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.8,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "wave": {
+     "n": 504,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.7,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "effects": {
+     "n": 505,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.7,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "boss": {
+     "n": 504,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.8,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    }
+   }
+  },
+  "8": {
+   "crowd": {
+    "1": {
+     "version": "8.0",
+     "render": [
+      1800,
+      1028,
+      1800,
+      1028
+     ],
+     "viewport": [
+      1470,
+      840,
+      2
+     ],
+     "live": 10,
+     "frame": {
+      "n": 300,
+      "avg": 16.666,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "peak": 16.8,
+      "fps": 60.0,
+      "over50": 0,
+      "over100": 0
+     },
+     "cpu": {
+      "n": 300,
+      "avg": 1.53,
+      "median": 1.3,
+      "p95": 3.3,
+      "p99": 4.3,
+      "peak": 6.5
+     },
+     "gpu": {
+      "n": 300,
+      "avg": 6.124,
+      "median": 6.88,
+      "p95": 7.79,
+      "p99": 10.15,
+      "peak": 11.14
+     },
+     "calls": {
+      "n": 300,
+      "avg": 76.493,
+      "median": 73,
+      "p95": 97,
+      "p99": 97,
+      "peak": 98
+     },
+     "triangles": {
+      "n": 300,
+      "avg": 85997.293,
+      "median": 86228,
+      "p95": 91672,
+      "p99": 91674,
+      "peak": 91674
+     }
+    },
+    "2": {
+     "version": "8.0",
+     "render": [
+      2880,
+      1645,
+      2880,
+      1645
+     ],
+     "viewport": [
+      1470,
+      840,
+      2
+     ],
+     "live": 10,
+     "frame": {
+      "n": 300,
+      "avg": 16.666,
+      "median": 16.7,
+      "p95": 16.7,
+      "p99": 16.8,
+      "peak": 16.8,
+      "fps": 60.0,
+      "over50": 0,
+      "over100": 0
+     },
+     "cpu": {
+      "n": 300,
+      "avg": 1.783,
+      "median": 1.6,
+      "p95": 3.5,
+      "p99": 4.4,
+      "peak": 6.7
+     },
+     "gpu": {
+      "n": 300,
+      "avg": 9.776,
+      "median": 9.76,
+      "p95": 12.79,
+      "p99": 13.55,
+      "peak": 14.81
+     },
+     "calls": {
+      "n": 300,
+      "avg": 76.493,
+      "median": 73,
+      "p95": 97,
+      "p99": 97,
+      "peak": 98
+     },
+     "triangles": {
+      "n": 300,
+      "avg": 85997.313,
+      "median": 86228,
+      "p95": 91672,
+      "p99": 91674,
+      "peak": 91674
+     }
+    }
+   },
+   "scenes": {
+    "normal": {
+     "n": 504,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.7,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "wave": {
+     "n": 504,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.8,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "effects": {
+     "n": 505,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.7,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "boss": {
+     "n": 504,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.8,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    }
+   }
+  },
+  "peak": {
+   "crowd": {
+    "1": {
+     "version": "8.0",
+     "render": [
+      1800,
+      1028,
+      1800,
+      1028
+     ],
+     "viewport": [
+      1470,
+      840,
+      2
+     ],
+     "live": 12,
+     "frame": {
+      "n": 300,
+      "avg": 16.666,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "peak": 16.8,
+      "fps": 60.0,
+      "over50": 0,
+      "over100": 0
+     },
+     "cpu": {
+      "n": 300,
+      "avg": 1.651,
+      "median": 1.5,
+      "p95": 2.7,
+      "p99": 4.6,
+      "peak": 8.8
+     },
+     "gpu": {
+      "n": 300,
+      "avg": 6.163,
+      "median": 7.12,
+      "p95": 7.99,
+      "p99": 8.49,
+      "peak": 10.52
+     },
+     "calls": {
+      "n": 300,
+      "avg": 85.473,
+      "median": 86,
+      "p95": 107,
+      "p99": 111,
+      "peak": 111
+     },
+     "triangles": {
+      "n": 300,
+      "avg": 93561.84,
+      "median": 93390,
+      "p95": 100304,
+      "p99": 100304,
+      "peak": 100304
+     }
+    },
+    "2": {
+     "version": "8.0",
+     "render": [
+      2880,
+      1645,
+      2880,
+      1645
+     ],
+     "viewport": [
+      1470,
+      840,
+      2
+     ],
+     "live": 12,
+     "frame": {
+      "n": 300,
+      "avg": 16.666,
+      "median": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "peak": 16.8,
+      "fps": 60.0,
+      "over50": 0,
+      "over100": 0
+     },
+     "cpu": {
+      "n": 300,
+      "avg": 1.931,
+      "median": 1.7,
+      "p95": 3.6,
+      "p99": 4.2,
+      "peak": 5.4
+     },
+     "gpu": {
+      "n": 300,
+      "avg": 9.021,
+      "median": 8.91,
+      "p95": 12.2,
+      "p99": 12.79,
+      "peak": 13.46
+     },
+     "calls": {
+      "n": 300,
+      "avg": 85.473,
+      "median": 86,
+      "p95": 107,
+      "p99": 111,
+      "peak": 111
+     },
+     "triangles": {
+      "n": 300,
+      "avg": 93562.767,
+      "median": 93390,
+      "p95": 100304,
+      "p99": 100304,
+      "peak": 100304
+     }
+    }
+   },
+   "frame": {
+    "n": 1560,
+    "avg": 16.687,
+    "median": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "peak": 33.4,
+    "fps": 59.93,
+    "over50": 0,
+    "over100": 0
+   },
+   "peakFrames": 186,
+   "panels": {
+    "menu": {
+     "n": 235,
+     "avg": 16.666,
+     "median": 16.7,
+     "p95": 16.7,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "card": {
+     "n": 150,
+     "avg": 16.667,
+     "median": 16.7,
+     "p95": 16.8,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    },
+    "open": {
+     "n": 28,
+     "avg": 16.668,
+     "median": 16.7,
+     "p95": 16.8,
+     "p99": 16.8,
+     "peak": 16.8,
+     "fps": 60.0,
+     "over50": 0,
+     "over100": 0
+    }
+   }
+  }
+ },
+ "returns18": {
+  "7": {
+   "bytes": [
+    33402466,
+    35891570,
+    38380866,
+    40870162,
+    43359458,
+    45848946,
+    36503346,
+    36503346,
+    36503346,
+    36503346,
+    36503346,
+    36503538,
+    36503346,
+    36503346,
+    36503346,
+    36503346,
+    36503346,
+    36503538
+   ],
+   "context": [
+    {
+     "run": 1,
+     "state": "suspended",
+     "silent": true,
+     "air": [],
+     "music": 0
+    },
+    {
+     "run": 6,
+     "state": "suspended",
+     "silent": true,
+     "air": [
+      2489296,
+      2489296,
+      2489296,
+      2489296,
+      2489296
+     ],
+     "music": 1
+    },
+    {
+     "run": "gesture",
+     "state": "running",
+     "silent": true,
+     "air": [],
+     "music": 1
+    },
+    {
+     "run": 12,
+     "state": "running",
+     "silent": true,
+     "air": [
+      2489296
+     ],
+     "music": 1
+    },
+    {
+     "run": 18,
+     "state": "running",
+     "silent": true,
+     "air": [
+      2489296
+     ],
+     "music": 1
+    },
+    {
+     "run": "idle",
+     "state": "running",
+     "silent": true,
+     "air": [],
+     "music": 1
+    }
+   ],
+   "settled": 34014242,
+   "reachableAfterGC": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "8": {
+   "bytes": [
+    34277483,
+    36766587,
+    39255883,
+    41745179,
+    44234475,
+    46723963,
+    37114095,
+    37114095,
+    37114095,
+    37114095,
+    37114095,
+    37114287,
+    37114095,
+    37114095,
+    37114095,
+    37114095,
+    37114095,
+    37114287
+   ],
+   "context": [
+    {
+     "run": 1,
+     "state": "suspended",
+     "silent": true,
+     "air": [],
+     "music": 0
+    },
+    {
+     "run": 6,
+     "state": "suspended",
+     "silent": true,
+     "air": [
+      2489296,
+      2489296,
+      2489296,
+      2489296,
+      2489296
+     ],
+     "music": 1
+    },
+    {
+     "run": "gesture",
+     "state": "running",
+     "silent": true,
+     "air": [],
+     "music": 1
+    },
+    {
+     "run": 12,
+     "state": "running",
+     "silent": true,
+     "air": [
+      2489296
+     ],
+     "music": 1
+    },
+    {
+     "run": 18,
+     "state": "running",
+     "silent": true,
+     "air": [
+      2489296
+     ],
+     "music": 1
+    },
+    {
+     "run": "idle",
+     "state": "running",
+     "silent": true,
+     "air": [],
+     "music": 1
+    }
+   ],
+   "settled": 34624991,
+   "reachableAfterGC": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ }
+}

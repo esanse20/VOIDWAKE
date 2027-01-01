@@ -1,0 +1,178 @@
+{
+  "suite": "full",
+  "started": "2026-12-31T10:47:00.368Z",
+  "node": "v24.24.0",
+  "total": 24,
+  "checks": [
+    {
+      "scenario": "entry",
+      "code": 0,
+      "elapsedMs": 17214,
+      "local": 931,
+      "external": 0
+    },
+    {
+      "scenario": "hangar",
+      "code": 0,
+      "elapsedMs": 13307,
+      "local": 287,
+      "external": 0
+    },
+    {
+      "scenario": "screens",
+      "code": 0,
+      "elapsedMs": 18863,
+      "local": 284,
+      "external": 0
+    },
+    {
+      "scenario": "combat",
+      "code": 0,
+      "elapsedMs": 17836,
+      "local": 308,
+      "external": 0
+    },
+    {
+      "scenario": "sightlines",
+      "code": 0,
+      "elapsedMs": 10850,
+      "local": 257,
+      "external": 0
+    },
+    {
+      "scenario": "density",
+      "code": 0,
+      "elapsedMs": 4550,
+      "local": 263,
+      "external": 0
+    },
+    {
+      "scenario": "context",
+      "code": 0,
+      "elapsedMs": 7812,
+      "local": 264,
+      "external": 0
+    },
+    {
+      "scenario": "hud",
+      "code": 0,
+      "elapsedMs": 5461,
+      "local": 278,
+      "external": 0
+    },
+    {
+      "scenario": "salvage",
+      "code": 0,
+      "elapsedMs": 12843,
+      "local": 1104,
+      "external": 0
+    },
+    {
+      "scenario": "workshop",
+      "code": 0,
+      "elapsedMs": 7530,
+      "local": 400,
+      "external": 0
+    },
+    {
+      "scenario": "paints",
+      "code": 0,
+      "elapsedMs": 12571,
+      "local": 420,
+      "external": 0
+    },
+    {
+      "scenario": "records",
+      "code": 0,
+      "elapsedMs": 6719,
+      "local": 420,
+      "external": 0
+    },
+    {
+      "scenario": "fonts",
+      "code": 0,
+      "elapsedMs": 3381,
+      "local": 267,
+      "external": 0
+    },
+    {
+      "scenario": "audio",
+      "code": 0,
+      "elapsedMs": 35512,
+      "local": 333,
+      "external": 0
+    },
+    {
+      "scenario": "developer",
+      "code": 0,
+      "elapsedMs": 11956,
+      "local": 409,
+      "external": 0
+    },
+    {
+      "scenario": "projections",
+      "code": 0,
+      "elapsedMs": 6506,
+      "local": 258,
+      "external": 0
+    },
+    {
+      "scenario": "explore",
+      "code": 0,
+      "elapsedMs": 75575,
+      "local": 286,
+      "external": 0
+    },
+    {
+      "scenario": "rescue",
+      "code": 0,
+      "elapsedMs": 8769,
+      "local": 261,
+      "external": 0
+    },
+    {
+      "scenario": "features",
+      "code": 0,
+      "elapsedMs": 9689,
+      "local": 425,
+      "external": 0
+    },
+    {
+      "scenario": "tabs",
+      "code": 0,
+      "elapsedMs": 3786,
+      "local": 526,
+      "external": 0
+    },
+    {
+      "scenario": "restart",
+      "code": 0,
+      "elapsedMs": 4460,
+      "local": 459,
+      "external": 0
+    },
+    {
+      "scenario": "expedition",
+      "code": 0,
+      "elapsedMs": 51882,
+      "local": 733,
+      "external": 0
+    },
+    {
+      "scenario": "expedition --archive",
+      "code": 0,
+      "elapsedMs": 54501,
+      "local": 738,
+      "external": 0
+    },
+    {
+      "scenario": "livekit",
+      "code": 0,
+      "elapsedMs": 199640,
+      "local": 437,
+      "external": 0
+    }
+  ],
+  "elapsedMs": 601309,
+  "passed": 24
+}

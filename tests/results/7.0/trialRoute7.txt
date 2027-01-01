@@ -1,0 +1,1 @@
+{"seed":"ПОЛЮС-19","level":10,"training":0,"victory":true,"bosses":5,"cleared":40,"samples":354,"cases":[{"trial":"petals","sector":2,"slot":8,"circles":18,"rings":18,"done":"reward","hp":176},{"trial":"echo","sector":3,"slot":7,"circles":19,"rings":19,"done":"reward","hp":176},{"trial":"horizon","sector":5,"slot":8,"circles":16,"rings":16,"done":"reward","hp":170}]}

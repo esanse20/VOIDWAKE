@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VOIDGLYPH / Образец шрифта</title>
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:VOIDGLYPH;src:url('VOIDGLYPH.woff2') format('woff2'),url('VOIDGLYPH.ttf') format('truetype');font-style:normal;font-weight:400;font-display:block}
+@font-face{font-family:'VOIDGLYPH UI';src:url('VOIDGLYPH-UI.woff2') format('woff2'),url('VOIDGLYPH-UI.ttf') format('truetype');font-style:normal;font-weight:400;font-display:block}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#eab874;--mint:#68f2cf;--ivory:#f6eedb;--steel:#98aaaf;--line:#cde2df29;--red:#fa734e;--black:#0c1419}
+body{margin:0;background:#090e13;color:var(--ivory);font:400 16px/1.35 'VOIDGLYPH UI',sans-serif;font-kerning:normal;font-synthesis:none}
+.page{width:min(100vw,158vh,1680px);margin:auto;container-type:inline-size}
+main{width:100%;padding:2.4cqw 4.2cqw;min-height:62.5cqw;background:radial-gradient(ellipse at 91% -20%,#2b4240 0,transparent 58%),linear-gradient(115deg,#182028 0%,#0b1118 65%)}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:1cqw}
+header,footer{font-size:.92cqw;text-transform:uppercase;letter-spacing:.14em;color:var(--gold)}
+header{border-bottom:1px solid var(--line);padding-bottom:1.04cqw}
+footer{border-top:1px solid var(--line);margin-top:1.9cqw;padding-top:1.2cqw;color:var(--steel)}
+p,h1,h2{margin:0;font-weight:400}
+mark{background:none;color:var(--mint)}
+a{color:inherit;text-underline-offset:.25em;text-decoration-color:#c8a05c70}
+a:hover,a:focus-visible{color:var(--mint)}
+header span:last-child{color:var(--mint)}
+strong,h1,h2,.display{font-weight:400;font-family:VOIDGLYPH,sans-serif}
+.feature{position:relative;display:grid;grid-template-columns:78% 1fr;align-items:center;padding:1.05cqw 0 1.65cqw}
+h1{font-size:11.2cqw;line-height:1;letter-spacing:.026em}
+.feature aside{padding-left:2cqw;border-left:1px solid var(--line);font-size:1.03cqw;color:var(--steel);letter-spacing:.01em}
+.feature aside b{display:block;color:var(--mint);font-size:1.91cqw;font-weight:400;line-height:1.8}
+.alphabet{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:2.18cqw;padding:1.45cqw 0 1.85cqw}
+.specs{display:flex;justify-content:space-between;align-items:center;color:var(--gold);font-size:1cqw;line-height:1;text-transform:uppercase;letter-spacing:.1em;margin-bottom:.85cqw}
+.specs:before{content:'';margin-right:.67cqw;height:.76cqw;width:.76cqw;background:currentColor;clip-path:polygon(35% 0,100% 0,100% 65%,65% 100%,0 100%,0 35%)}
+.specs span{margin-left:auto;color:var(--steel);letter-spacing:.03em}
+.abc{font-size:1.88cqw;letter-spacing:.013em;line-height:1.36;white-space:nowrap}
+.abc p:nth-child(even){color:#c6d3d5}
+.abc p:nth-child(3){margin-top:.37cqw}
+.abc p:last-child{margin-top:.45cqw;color:var(--mint);font-size:1.85cqw;letter-spacing:.055em}
+.samples{display:grid;grid-template-columns:32% auto 30%;gap:1.15cqw}
+.panel{padding:1.46cqw 1.67cqw;background:#0b141a;border:1px solid var(--line);position:relative;clip-path:polygon(0 1.35cqw,1.35cqw 0,100% 0,100% calc(100% - 1.35cqw),calc(100% - 1.35cqw) 100%,0 100%)}
+.panel:first-child{background:var(--ivory);color:var(--black)}
+.tag{text-transform:uppercase;font-size:.92cqw;letter-spacing:.126em;color:var(--steel);margin-bottom:1.12cqw}
+.panel:first-child .tag{color:#7a6350}
+h2{font-size:3.26cqw;line-height:.98;letter-spacing:.01em}
+.panel:first-child p:last-child{font-size:1.25cqw;margin-top:1cqw}
+.row{font-size:1.1cqw}
+.row strong{font-size:1.53cqw;line-height:1.2}
+meter{width:100%;display:block;height:.5cqw;background:#31414a;margin:.38cqw 0 .76cqw}
+meter::-webkit-meter-bar{height:100%;border:0;border-radius:0;background:#31414a}
+meter::-webkit-meter-optimum-value{background:var(--meter,var(--mint))}
+.marks{border-top:1px solid var(--line);margin-top:.9cqw;padding-top:.7cqw;font-size:1.25cqw;letter-spacing:.035em}
+.menu{font-size:1.45cqw;color:var(--steel);line-height:1.85}
+.menu div:first-child{color:var(--black);background:var(--mint);padding:0 .87cqw;display:flex;justify-content:space-between}
+.menu div:not(:first-child){padding:0 .87cqw}
+.edit{margin-top:1.1cqw;padding:.7cqw 0;border-bottom:1px dashed var(--line);font-size:1.62cqw;overflow-wrap:anywhere;letter-spacing:.01em;line-height:1.45}
+.edit:focus{outline:1px solid var(--mint);outline-offset:.25em}
+.edit:empty:before{content:'Впишите свою фразу';color:var(--steel)}
+small{font-size:inherit;color:var(--red)}
+@media(max-aspect-ratio:6/5){
+.page{width:100%}main{padding:5cqw}header,footer{font-size:1.4cqw}
+h1{font-size:10cqw}.alphabet,.samples{grid-template-columns:1fr;gap:5cqw}
+.abc{font-size:3.76cqw}.abc p:last-child{font-size:3.5cqw}
+.specs,.tag,.feature aside{font-size:2.3cqw}.panel{padding:4cqw}
+h2{font-size:7cqw}.menu,.row,.edit,.marks,.panel:first-child p:last-child{font-size:3.5cqw}
+.row strong{font-size:4cqw}meter{height:1.2cqw;margin:1.3cqw 0 2cqw}
+}
+#matrix{margin-top:3.1cqw;padding:2cqw 0 0;border-top:1px solid var(--line);scroll-margin-top:2cqw}
+#matrix h2{font-size:clamp(23px,3cqw,42px)}
+.switch{display:flex;gap:.45em}
+.switch button{font:inherit;font-size:clamp(13px,1.18cqw,24px);background:#14232f;color:inherit;padding:.64em 1.11em;border:1px solid #536e79;cursor:pointer}
+.switch [aria-pressed=true]{color:var(--black);background:var(--mint)}
+#sheet{margin:2cqw 0;display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:2px;line-height:1;font-size:2.33cqw}
+#sheet>div{display:grid;place-items:center;min-height:5.25cqw;padding:.7cqw .13cqw .25cqw;background:#162631c9;color:var(--ivory)}
+#sheet>div:nth-child(5n){background:#1d313e}
+#sheet>div:hover{background:#30545e;color:white}
+#sheet .wide{color:var(--gold);font:1.04cqw 'VOIDGLYPH UI'}
+#sheet label{font:400 .82cqw 'VOIDGLYPH UI';color:var(--steel)}
+#sheet>div:hover label{color:var(--mint)}
+.sizes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3em;padding-top:1cqw}
+.sizes div{padding:1cqw;border-left:3px solid var(--mint);line-height:1.68;background:#09131cc7}
+.sizes b{font:inherit;color:var(--mint);display:block}
+@media(max-width:760px){.sizes{grid-template-columns:1fr}#matrix .row{align-items:flex-start;flex-direction:column;gap:12px}
+#sheet{grid-template-columns:repeat(9,minmax(0,1fr));font-size:5.1cqw}#sheet>div{height:10cqw}#sheet label,#sheet .wide{font-size:1.8cqw}}
+</style>
+</head>
+<body>
+<div class="page"><main>
+<header><span>VOIDWAKE &nbsp; / &nbsp; Последний горизонт</span><span>Гарнитура &nbsp; 1.200 &nbsp; / &nbsp; <a href="#matrix">Таблица символов</a></span></header>
+<section class="feature"><h1>VOIDGLYPH</h1><aside>Два начертания<br>для одной игры<b>225 знаков</b>в каждом файле</aside></section>
+<section class="alphabet">
+<div><div class="specs">Заголовки<span>VOIDGLYPH</span></div>
+<div class="abc display" data-face="VOIDGLYPH">
+<p>АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ</p>
+<p>абвгдеёжзийклмнопрстуфхцчшщъыьэюя</p>
+<p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+<p>abcdefghijklmnopqrstuvwxyz</p>
+<p>0123456789 &nbsp; 0ОO &nbsp; 1Il &nbsp; Ёё &nbsp; Йй &nbsp; ◈ ⌖ ▲ ▼</p>
+</div></div>
+<div><div class="specs">Интерфейс<span>VOIDGLYPH UI</span></div>
+<div class="abc" data-face="VOIDGLYPH UI">
+<p>АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ</p>
+<p>абвгдеёжзийклмнопрстуфхцчшщъыьэюя</p>
+<p>ABCDEFGHIJKLMNOPQRSTUVWXYZ</p>
+<p>abcdefghijklmnopqrstuvwxyz</p>
+<p>0123456789 &nbsp; ± × ÷ % = ≠ ≤ ≥ № &nbsp; ↵ ↻ ⇧ ⇥</p>
+</div></div>
+</section>
+<section class="samples">
+<div class="panel"><div class="tag">01 &nbsp; / &nbsp; Заголовок</div><h2>СТАНЦИЯ<br>КАРАНТИН</h2><p>Орбитальный комплекс &nbsp; • &nbsp; 07</p></div>
+<div class="panel"><div class="tag">02 &nbsp; / &nbsp; Боевые показатели</div>
+<div class="row"><span>Броня</span><strong>102 / 128</strong></div><meter min="0" max="128" value="102"></meter>
+<div class="row"><span>Резонанс</span><strong>64%</strong></div><meter min="0" max="100" value="64" style="--meter:var(--gold)"></meter>
+<p class="marks">+18% урона &nbsp; <small>−2,5 с</small> &nbsp; ×1,75</p></div>
+<div class="panel"><div class="tag">03 &nbsp; / &nbsp; Образец меню</div>
+<div class="menu"><div>Новая экспедиция<span>↗</span></div><div>Специализация</div><div>Журнал открытий</div></div></div>
+</section>
+<div class="edit" contenteditable="plaintext-only" role="textbox" aria-label="Введите свою фразу" spellcheck="false">Жёлтый шлюз ещё закрыт. Дальше — тьма, вспышки и гул разлома.</div>
+<footer><span id="status">Проверка локальных файлов</span><span>Заголовки &nbsp; <a href="VOIDGLYPH.ttf" download>TTF</a> &nbsp; <a href="VOIDGLYPH.woff2" download>WOFF2</a></span><span>Интерфейс &nbsp; <a href="VOIDGLYPH-UI.ttf" download>TTF</a> &nbsp; <a href="VOIDGLYPH-UI.woff2" download>WOFF2</a></span></footer>
+<section id="matrix">
+<div class="row"><h2>Все символы</h2><div class="switch"><button aria-pressed="true" data-mode="display">Заголовки</button><button aria-pressed="false" data-mode="ui">Интерфейс</button></div></div>
+<div id="sheet" class="display"></div>
+<div class="sizes">
+<div style="font-size:16px"><b>Меню · 16</b>Экипаж ждёт. Войдите в шлюз и снимите щиток.<br>Авария · Угол · Траектория · Жёлтый карлик · Глубина<br>⌘R &nbsp; ⌫ &nbsp; ⌦ &nbsp; ⌥ &nbsp; ⌃ &nbsp; ⎋ &nbsp; · &nbsp; вкл / выкл</div>
+<div class="display" style="font-size:20px"><b>Показатели · 20</b>011 / 128 &nbsp; 00:11 &nbsp; 14% &nbsp; −13,6 с<br>088 / 128 &nbsp; 00:88 &nbsp; 87% &nbsp; +17,8 с<br>Щит · Энергия · Тепло · Резонанс</div>
+</div></section>
+</main></div>
+<script src="repertoire.js"></script>
+<script>
+const sheet=document.querySelector('#sheet')
+for(const ch of glyphs){
+ const cell=document.createElement('div')
+ const code='U+'+ch.codePointAt(0).toString(16).toUpperCase().padStart(4,'0')
+ const character=document.createElement('span')
+ const tag=document.createElement('label')
+ if(ch.trim())character.textContent=ch
+ else{character.textContent='Пробел';character.className='wide'}
+ tag.textContent=code;cell.title=code
+ cell.append(character,tag);sheet.append(cell)
+}
+for(const button of document.querySelectorAll('[data-mode]'))button.addEventListener('click',()=>{
+ sheet.classList.toggle('display',button.dataset.mode==='display')
+ for(const b of document.querySelectorAll('[data-mode]'))b.setAttribute('aria-pressed',String(b===button))
+})
+
+const statusLabel=document.querySelector('#status')
+const alphabet=glyphs
+async function check(){
+ const context=document.createElement('canvas').getContext('2d')
+ for(const block of document.querySelectorAll('[data-face]')){
+  const family=block.dataset.face
+  const loaded=await document.fonts.load('36px "'+family+'"',alphabet)
+  if(!loaded.length||!loaded.every(f=>f.status==='loaded'))throw Error(family)
+  const width=fallback=>{context.font='36px "'+family+'", '+fallback;return context.measureText(alphabet).width}
+  if(Math.abs(width('serif')-width('monospace'))>.01)throw Error('fallback')
+  const digits=Array.from('0123456789 ',c=>context.measureText(c).width)
+  if(Math.max(...digits)-Math.min(...digits)>.02)throw Error('tabular spacing')
+ }
+ document.documentElement.dataset.fonts='ok'
+ statusLabel.textContent='Загружены оба начертания'
+}
+check().catch(()=>{statusLabel.textContent='Не удалось проверить шрифты';statusLabel.style.color='var(--red)'})
+</script>
+</body>
+</html>

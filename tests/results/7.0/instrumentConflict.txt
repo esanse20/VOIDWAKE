@@ -1,0 +1,3 @@
+REAL {"sums":{"rooms":80,"samples":214099,"resource":214099,"overlap":3723,"changed":52,"loaded":3447,"peak":1286},"maxTicks":372,"checked":3723,"dropped":3723,"stale":2706}
+PASS reproduced transient masking on the previous instrument layout
+Local requests {"permitted":379,"blocked":0}

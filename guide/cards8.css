@@ -1,0 +1,19 @@
+#lesson8{background:linear-gradient(130deg,#142932,#07131c 72%);color:#eaf6f7;padding:28px;border:1px solid #639498;border-top:3px solid #71f6d5;border-radius:6px;max-width:95vw;width:min(556px,91vw,85vh);max-height:97vh;box-shadow:0 40px 140px #000b;font:clamp(14px,2.1vh,18px)/1.44 'VOIDGLYPH UI',system-ui}
+#lesson8::backdrop{background:#010a12a8}
+#lesson8 h2,.teach h2{color:#f7fdff;font-size:1.75em;margin:19px 0 7px;line-height:1.1}
+#lesson8 p,.teach p{font-size:1em;color:#c5d6dc;line-height:1.45;margin:8px 0}
+#lesson8 button{min-height:44px;font-size:1em;padding:11px 16px}
+#lesson8 small{display:flex;justify-content:space-between;font-size:.78em;margin:0 0 15px}
+.lessonActions{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-top:22px;border-top:1px solid #59888f63;padding-top:16px}
+.lessonKey{display:flex;align-items:center;gap:12px;color:#90f4df;margin:16px 0 10px}.lessonKey kbd{color:#ffc277;max-width:100%;height:auto;min-width:40px;padding:5px 10px;background:#1a2934;border:1px solid #956f46;white-space:normal;overflow-wrap:anywhere}
+@media(max-height:650px){#lesson8{padding:16px}#lesson8 h2{margin-top:10px}.lessonActions{margin-top:12px;padding-top:10px}}
+.teachGrid{display:grid;grid-template-columns:1fr 2fr;gap:24px}.teachGrid aside{display:flex;flex-direction:column;max-height:55vh;overflow:auto;gap:6px}.teachGrid aside button{text-align:left;justify-content:flex-start}.teach{max-width:620px}
+@media(max-width:680px){.teachGrid{grid-template-columns:1fr}.teachGrid aside{max-height:22vh}}
+#nav [data-new]:after{content:"!";display:inline-grid;place-items:center;width:16px;height:16px;color:#0b1c22;background:#ffbc74;margin-inline-start:6px}
+.reel9{position:relative;display:grid;place-items:center;overflow:hidden;background:#030a12;border:1px solid #5b8291;box-shadow:0 10px 24px #02030b46}
+.reel9 video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;max-height:46vh}
+#lesson8{width:min(750px,94vw);max-height:95dvh;padding:clamp(12px,2.4vh,24px);overflow:auto;font-size:clamp(15px,2vh,18px)}
+#lesson8 h2{margin:12px 0 5px}#lesson8 p{margin:4px 0;line-height:1.32}
+#lesson8 .lessonKey{margin:6px 0 0}#lesson8 .lessonActions{margin:10px 0 0;padding-top:10px}
+#lesson8 small{margin-bottom:10px}
+@media(max-height:650px){#lesson8 .reel9 video{max-height:39vh}#lesson8 h2{font-size:1.35em}#lesson8 .lessonActions{margin-top:5px;padding-top:4px}#lesson8 .lessonKey{font-size:14px}}

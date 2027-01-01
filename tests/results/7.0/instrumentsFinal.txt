@@ -1,0 +1,7 @@
+REAL {"sums":{"rooms":80,"samples":214025,"resource":214025,"overlap":3742,"changed":51,"loaded":3474,"peak":1280},"maxTicks":372,"checked":3742,"dropped":0,"stale":0}
+READ 960 540 1 Лёд 1/3 · удар 2/3 / Охота 4.8 с · Почки 1/5 / Напор 1/3 / Захват 1/4 / Возврат · 1/3
+READ 1440 810 1 Лёд 1/3 · удар 2/3 / Охота 4.8 с · Почки 1/5 / Напор 1/3 / Захват 1/4 / Возврат · 1/3
+READ 1470 840 2 Лёд 1/3 · удар 2/3 / Охота 4.8 с · Почки 1/5 / Напор 1/3 / Захват 1/4 / Возврат · 1/3
+FAULTS 0 []
+PASS 567 suit states including clearing and overlap, 20 styles, 3 viewports
+Local requests {"permitted":427,"blocked":0}

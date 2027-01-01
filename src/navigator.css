@@ -1,0 +1,68 @@
+/* Locator. The orientation matches movement relative to the camera. */
+.navMini,.navChart{--chart:#0a1e26;--route:#ffb574;--cold:#a4ced4}
+.navMini{position:absolute;left:32px;top:163px;width:210px;height:176px;color:#d4ede8;background:linear-gradient(120deg,#06131ae8,#091923ad);border-top:1px solid #6aacac63;clip-path:var(--cut);overflow:hidden}
+.navMini svg{display:block}
+.navMiniTop,.navMiniBottom{position:absolute;display:flex;align-items:center;justify-content:space-between;left:0;right:0;height:29px;padding:0 12px;color:#cee7e7;font:14px var(--ui)}
+.navMiniTop{top:0;background:#06151bd6;letter-spacing:.65px}
+.navMiniTop b{font:14px var(--font);color:var(--mint)}
+.navMiniTop span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:151px}
+.navMiniBottom{bottom:0;background:#041017b3;font-size:13px}
+.navMiniBottom kbd{font-size:13px;padding:1px 5px}
+.navMiniBottom span{display:flex;align-items:center;gap:8px}
+.navMiniBottom b{color:#ffcca0}
+.navMiniView,.navPlot{background-image:linear-gradient(#8fd4cc0e 1px,transparent 1px),linear-gradient(90deg,#8fd4cc0e 1px,transparent 1px);background-size:22px 22px}
+.navMiniView{position:absolute;top:29px;width:210px;height:118px}
+.navMiniView>svg{width:100%;height:100%}
+.inGame.survey #world{visibility:visible}
+.survey .navChart{background:linear-gradient(90deg,#041218b8,#08141c7d);animation-duration:.16s}
+.navChart h1{max-width:916px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:43px}
+.navChart header small{font-size:14px;color:var(--mint)}
+.navChart header .row{gap:26px}
+.navChart header .row span{letter-spacing:1.75px;font-size:15px;text-transform:uppercase;color:#b9d1d2}
+.navChart button{padding:10px 17px}
+.navChart .navReturn kbd{margin-left:7px}
+.navGrid{display:grid;grid-template-columns:882px 1fr;height:601px;margin-top:24px;gap:31px}
+.navPlot{position:relative;display:flex;overflow:hidden;flex-direction:column;justify-content:space-between;background-color:#081b23ea;background-size:39px 39px;border:1px solid #36545b;clip-path:var(--cut)}
+.navPlot:before{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 48% 47%,#29616f2e,transparent 69%),repeating-radial-gradient(circle at 50% 49%,transparent 0 98px,#98dac60a 99px 100px)}
+.navScale,.navPlotFoot{display:flex;align-items:center;gap:21px;padding:0 24px;color:var(--cold);font-size:16px;z-index:1}
+.navScale{height:52px;background:#0b222a;box-shadow:0 1px 0 #95cac524}
+.navScale b{font-family:var(--font);font-size:17px;color:var(--mint);margin-right:auto;max-width:331px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.navScale span{display:flex;align-items:center;gap:8px}
+.navScale i{width:14px;height:11px;display:inline-block;background:var(--fill);border:1px solid var(--rim);transform:skewX(-19deg)}
+.navPlot svg.navSheet{width:100%;height:493px;position:relative;overflow:visible}
+.navSheet [data-pin]{cursor:crosshair;outline:none}
+.navSheet [data-pin]:hover,.navSheet [data-pin]:focus-visible{fill:#fff4bb36;stroke:var(--route);stroke-width:2}
+.navPlotFoot{height:54px;border-top:1px solid #95cac524;background:#08151c;font-size:16px;gap:12px}
+.navPlotFoot .navHelp{display:flex;align-items:center;gap:12px;color:#d4e4e6}
+.navPlotFoot svg{flex-shrink:0;color:var(--route)}
+.navPlotFoot button{margin-left:auto;min-height:33px;padding:6px 12px;font-size:16px}
+.navInfo{min-width:0;display:grid;grid-template-rows:auto auto 1fr;gap:25px;height:601px;overflow:hidden}
+.navInfo small{margin:0 0 13px;font-size:14px}
+.navObjective{padding:18px 22px 20px;background:linear-gradient(120deg,#132f38,#13272f);border-left:3px solid var(--route)}
+.navObjective small{color:var(--route)}
+.navObjective strong{display:block;font:22px/1.26 var(--font)}
+.navProgress{display:flex;align-items:center;margin-top:14px;gap:16px;color:#c6ddd9;font-size:16px}
+.navProgress i{height:5px;flex:1;background:linear-gradient(90deg,var(--mint) var(--progress),#325058 var(--progress))}
+.navLegend{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px}
+.navLegend span{display:flex;align-items:center;gap:11px;color:#dce7e5;font-size:17px;white-space:nowrap}
+.navLegend svg{flex-shrink:0}
+.navNotes{border-top:1px solid #c9ede438;padding-top:21px;display:flex;flex-direction:column;min-height:0}
+.navNotes .scroll{flex:1}
+.navNotes strong{font-size:18px;color:var(--ivory)}
+.navNotes p{font-size:17px;line-height:1.4;margin:5px 0 16px}
+.navNotes .navEmpty{font:18px/1.4 var(--ui);color:#aac4c7}
+.navScale .navHash{background:repeating-linear-gradient(123deg,#b2d8e265 0 1px,#1b303c 1px 3px);border-color:#81a2ad}
+
+.survey .navChart{background:linear-gradient(90deg,#05111ad4,#091320be)}
+.navChart .navPlot{background-color:#0a1a28f2;background-image:linear-gradient(#8fd4cc12 1px,transparent 1px),linear-gradient(90deg,#8fd4cc12 1px,transparent 1px);border-color:#7292ac63}
+.navChart .navPlot:after{content:'';position:absolute;inset:64px 14px 66px;background:repeating-linear-gradient(#82afa6 0 1px,transparent 1px 14px) left center/5px 100% no-repeat,repeating-linear-gradient(#82afa6 0 1px,transparent 1px 14px) right center/5px 100% no-repeat;opacity:.5;pointer-events:none}
+.navChart .navScale{background:linear-gradient(110deg,#183240,#112331)}
+.navChart .navInfo{background:#0b1821ad;padding-bottom:15px;clip-path:var(--cut)}
+.navChart .navInfo>div{padding-inline:19px}
+.navChart .navObjective{background:linear-gradient(130deg,#08131ef7,#06131da1),var(--vista) center 55%/cover}
+.navChart .navProgress{color:#e0e9e9}
+.navChart .navObjective strong{font-size:21px}
+.navSheet [data-pin]:focus-visible{fill:#fff4bb52;stroke:#fff8cc;stroke-width:3}
+.navChart .navNotes .navEmpty{color:#c3d6dd}
+.navScale span{font-size:15px}
+

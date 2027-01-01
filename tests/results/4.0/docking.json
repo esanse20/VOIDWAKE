@@ -1,0 +1,692 @@
+[
+  {
+    "mode": "direct",
+    "sector": 0,
+    "seed": "ЭОС-7",
+    "plan": 0,
+    "ready": false,
+    "mapMs": 1264.5,
+    "mapMax": 17.5,
+    "events": [
+      {
+        "image": "deck0.webp",
+        "at": 1342.9,
+        "cost": 15.9,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "normal0.webp",
+        "at": 1358.9,
+        "cost": 8.9,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "surface0.webp",
+        "at": 1367.8,
+        "cost": 10.9,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "orbit0.webp",
+        "at": 1452.1,
+        "cost": 12.1,
+        "screen": "battle",
+        "draw": 1
+      }
+    ],
+    "afterEntry": 4,
+    "first": 185.5,
+    "firstDraw": 169.4,
+    "afterFirst": 13.7,
+    "after2": 1.5,
+    "rafMax": 17.6,
+    "samples": 32
+  },
+  {
+    "mode": "direct",
+    "sector": 1,
+    "seed": "ЭОС-7",
+    "plan": 5,
+    "ready": false,
+    "mapMs": 1264.4,
+    "mapMax": 17.6,
+    "events": [
+      {
+        "image": "deck1.webp",
+        "at": 1307.7,
+        "cost": 22.4,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "normal1.webp",
+        "at": 1330.1,
+        "cost": 11.8,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "surface1.webp",
+        "at": 1341.9,
+        "cost": 12.3,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "orbit1.webp",
+        "at": 1356.7,
+        "cost": 11.9,
+        "screen": "battle",
+        "draw": 1
+      }
+    ],
+    "afterEntry": 4,
+    "first": 91.2,
+    "firstDraw": 72,
+    "afterFirst": 12.4,
+    "after2": 3,
+    "rafMax": 18.4,
+    "samples": 32
+  },
+  {
+    "mode": "direct",
+    "sector": 2,
+    "seed": "ЭОС-7",
+    "plan": 4,
+    "ready": false,
+    "mapMs": 1261.3,
+    "mapMax": 17.7,
+    "events": [
+      {
+        "image": "deck2.webp",
+        "at": 1296.7,
+        "cost": 20.2,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "normal2.webp",
+        "at": 1316.9,
+        "cost": 10.9,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "surface2.webp",
+        "at": 1327.9,
+        "cost": 12.2,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "orbit2.webp",
+        "at": 1351.8,
+        "cost": 10.8,
+        "screen": "battle",
+        "draw": 1
+      }
+    ],
+    "afterEntry": 4,
+    "first": 89.6,
+    "firstDraw": 73.6,
+    "afterFirst": 11.5,
+    "after2": 2.7,
+    "rafMax": 18.6,
+    "samples": 32
+  },
+  {
+    "mode": "direct",
+    "sector": 3,
+    "seed": "ЭОС-7",
+    "plan": 3,
+    "ready": false,
+    "mapMs": 1260.9,
+    "mapMax": 17.5,
+    "events": [
+      {
+        "image": "deck3.webp",
+        "at": 1300.9,
+        "cost": 22.4,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "normal3.webp",
+        "at": 1323.3,
+        "cost": 12.2,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "surface3.webp",
+        "at": 1335.5,
+        "cost": 12.1,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "orbit3.webp",
+        "at": 1365,
+        "cost": 10,
+        "screen": "battle",
+        "draw": 1
+      }
+    ],
+    "afterEntry": 4,
+    "first": 103,
+    "firstDraw": 85.6,
+    "afterFirst": 10.7,
+    "after2": 3,
+    "rafMax": 18.6,
+    "samples": 32
+  },
+  {
+    "mode": "direct",
+    "sector": 4,
+    "seed": "ЭОС-7",
+    "plan": 7,
+    "ready": false,
+    "mapMs": 1260.3,
+    "mapMax": 17.4,
+    "events": [
+      {
+        "image": "deck4.webp",
+        "at": 1299.8,
+        "cost": 21.3,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "normal4.webp",
+        "at": 1321.1,
+        "cost": 9.8,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "surface4.webp",
+        "at": 1330.9,
+        "cost": 10.8,
+        "screen": "battle",
+        "draw": 0
+      },
+      {
+        "image": "orbit4.webp",
+        "at": 1344.1,
+        "cost": 8.6,
+        "screen": "battle",
+        "draw": 1
+      }
+    ],
+    "afterEntry": 4,
+    "first": 82.8,
+    "firstDraw": 65.6,
+    "afterFirst": 9.4,
+    "after2": 2.4,
+    "rafMax": 18.6,
+    "samples": 32
+  },
+  {
+    "mode": "live",
+    "sector": 0,
+    "seed": "ЭОС-7",
+    "plan": 0,
+    "ready": true,
+    "mapMs": 1261.8,
+    "mapMax": 37.4,
+    "events": [
+      {
+        "image": "orbit0.webp",
+        "at": 31.1,
+        "cost": 18.4,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck0.webp",
+        "at": 70.3,
+        "cost": 16.6,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface0.webp",
+        "at": 87.6,
+        "cost": 11,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal0.webp",
+        "at": 98.9,
+        "cost": 8.6,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 64,
+    "firstDraw": 47.4,
+    "afterFirst": 1.6,
+    "after2": 1.6,
+    "rafMax": 17.3,
+    "samples": 32
+  },
+  {
+    "mode": "live",
+    "sector": 1,
+    "seed": "ЭОС-7",
+    "plan": 5,
+    "ready": true,
+    "mapMs": 1265.6,
+    "mapMax": 25.1,
+    "events": [
+      {
+        "image": "orbit1.webp",
+        "at": 15.7,
+        "cost": 11.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck1.webp",
+        "at": 32.3,
+        "cost": 17.9,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface1.webp",
+        "at": 50.7,
+        "cost": 12,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal1.webp",
+        "at": 65.5,
+        "cost": 24.8,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 37.9,
+    "firstDraw": 21.6,
+    "afterFirst": 1.8,
+    "after2": 1.8,
+    "rafMax": 35.2,
+    "samples": 32
+  },
+  {
+    "mode": "live",
+    "sector": 2,
+    "seed": "ЭОС-7",
+    "plan": 4,
+    "ready": true,
+    "mapMs": 1264.3,
+    "mapMax": 20.8,
+    "events": [
+      {
+        "image": "orbit2.webp",
+        "at": 14.2,
+        "cost": 16.6,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck2.webp",
+        "at": 31.4,
+        "cost": 20.2,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface2.webp",
+        "at": 52.1,
+        "cost": 13,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal2.webp",
+        "at": 65.5,
+        "cost": 10.3,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 40.8,
+    "firstDraw": 22.2,
+    "afterFirst": 2.6,
+    "after2": 2.6,
+    "rafMax": 18.6,
+    "samples": 32
+  },
+  {
+    "mode": "live",
+    "sector": 3,
+    "seed": "ЭОС-7",
+    "plan": 3,
+    "ready": true,
+    "mapMs": 1264.7,
+    "mapMax": 24.7,
+    "events": [
+      {
+        "image": "orbit3.webp",
+        "at": 14.6,
+        "cost": 15.2,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck3.webp",
+        "at": 31.6,
+        "cost": 19.9,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface3.webp",
+        "at": 52.3,
+        "cost": 12,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal3.webp",
+        "at": 64.6,
+        "cost": 24.4,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 51.5,
+    "firstDraw": 35,
+    "afterFirst": 2.4,
+    "after2": 2.4,
+    "rafMax": 18.4,
+    "samples": 32
+  },
+  {
+    "mode": "live",
+    "sector": 4,
+    "seed": "ЭОС-7",
+    "plan": 7,
+    "ready": true,
+    "mapMs": 1261.5,
+    "mapMax": 20.3,
+    "events": [
+      {
+        "image": "orbit4.webp",
+        "at": 11.4,
+        "cost": 13.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck4.webp",
+        "at": 28.6,
+        "cost": 19.6,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface4.webp",
+        "at": 48.7,
+        "cost": 11.3,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal4.webp",
+        "at": 61.6,
+        "cost": 8.9,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 39.5,
+    "firstDraw": 22.9,
+    "afterFirst": 2.5,
+    "after2": 2.5,
+    "rafMax": 18,
+    "samples": 32
+  },
+  {
+    "mode": "quick",
+    "sector": 0,
+    "seed": "ЭОС-7",
+    "plan": 0,
+    "ready": false,
+    "mapMs": 260.2,
+    "mapMax": 32.6,
+    "events": [
+      {
+        "image": "orbit0.webp",
+        "at": 34.1,
+        "cost": 17.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck0.webp",
+        "at": 66.8,
+        "cost": 17.7,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface0.webp",
+        "at": 85.1,
+        "cost": 11.5,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal0.webp",
+        "at": 96.8,
+        "cost": 8.4,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 65.4,
+    "firstDraw": 48.6,
+    "afterFirst": 3.1,
+    "after2": 3.1,
+    "rafMax": 18.3,
+    "samples": 32
+  },
+  {
+    "mode": "quick",
+    "sector": 1,
+    "seed": "ЭОС-7",
+    "plan": 5,
+    "ready": false,
+    "mapMs": 248.8,
+    "mapMax": 18,
+    "events": [
+      {
+        "image": "orbit1.webp",
+        "at": 15.8,
+        "cost": 11.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck1.webp",
+        "at": 32.6,
+        "cost": 17.5,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface1.webp",
+        "at": 50.5,
+        "cost": 11.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal1.webp",
+        "at": 65.7,
+        "cost": 10.4,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 32.5,
+    "firstDraw": 15.8,
+    "afterFirst": 2.6,
+    "after2": 2.6,
+    "rafMax": 18.9,
+    "samples": 32
+  },
+  {
+    "mode": "quick",
+    "sector": 2,
+    "seed": "ЭОС-7",
+    "plan": 4,
+    "ready": true,
+    "mapMs": 261.1,
+    "mapMax": 26.3,
+    "events": [
+      {
+        "image": "orbit2.webp",
+        "at": 28.7,
+        "cost": 17.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck2.webp",
+        "at": 47,
+        "cost": 20.2,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface2.webp",
+        "at": 67.6,
+        "cost": 12.9,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal2.webp",
+        "at": 80.7,
+        "cost": 26.2,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 34.8,
+    "firstDraw": 18,
+    "afterFirst": 2.6,
+    "after2": 2.6,
+    "rafMax": 17.9,
+    "samples": 32
+  },
+  {
+    "mode": "quick",
+    "sector": 3,
+    "seed": "ЭОС-7",
+    "plan": 3,
+    "ready": true,
+    "mapMs": 246,
+    "mapMax": 25.6,
+    "events": [
+      {
+        "image": "orbit3.webp",
+        "at": 13,
+        "cost": 15.8,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck3.webp",
+        "at": 29.9,
+        "cost": 20.5,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface3.webp",
+        "at": 50.9,
+        "cost": 12.6,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal3.webp",
+        "at": 63.8,
+        "cost": 25,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 46.7,
+    "firstDraw": 29.7,
+    "afterFirst": 3.1,
+    "after2": 3.1,
+    "rafMax": 18.4,
+    "samples": 32
+  },
+  {
+    "mode": "quick",
+    "sector": 4,
+    "seed": "ЭОС-7",
+    "plan": 7,
+    "ready": true,
+    "mapMs": 248.1,
+    "mapMax": 23.2,
+    "events": [
+      {
+        "image": "orbit4.webp",
+        "at": 15,
+        "cost": 11.3,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "deck4.webp",
+        "at": 31.9,
+        "cost": 18.4,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "surface4.webp",
+        "at": 50.7,
+        "cost": 10.5,
+        "screen": "scout",
+        "draw": 0
+      },
+      {
+        "image": "normal4.webp",
+        "at": 65.2,
+        "cost": 22.8,
+        "screen": "scout",
+        "draw": 0
+      }
+    ],
+    "afterEntry": 0,
+    "first": 39.1,
+    "firstDraw": 22.2,
+    "afterFirst": 2.5,
+    "after2": 2.5,
+    "rafMax": 17.8,
+    "samples": 32
+  }
+]

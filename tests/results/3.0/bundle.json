@@ -1,0 +1,130 @@
+{
+  "suite": "full",
+  "started": "2026-12-29T15:21:39.700Z",
+  "node": "v24.24.0",
+  "total": 24,
+  "checks": [
+    {
+      "scenario": "entry",
+      "code": 0,
+      "elapsedMs": 17414
+    },
+    {
+      "scenario": "hangar",
+      "code": 0,
+      "elapsedMs": 14568
+    },
+    {
+      "scenario": "screens",
+      "code": 0,
+      "elapsedMs": 19306
+    },
+    {
+      "scenario": "combat",
+      "code": 0,
+      "elapsedMs": 18895
+    },
+    {
+      "scenario": "sightlines",
+      "code": 0,
+      "elapsedMs": 10985
+    },
+    {
+      "scenario": "density",
+      "code": 0,
+      "elapsedMs": 5441
+    },
+    {
+      "scenario": "context",
+      "code": 0,
+      "elapsedMs": 8148
+    },
+    {
+      "scenario": "hud",
+      "code": 0,
+      "elapsedMs": 9585
+    },
+    {
+      "scenario": "salvage",
+      "code": 0,
+      "elapsedMs": 16075
+    },
+    {
+      "scenario": "workshop",
+      "code": 0,
+      "elapsedMs": 12507
+    },
+    {
+      "scenario": "paints",
+      "code": 0,
+      "elapsedMs": 20956
+    },
+    {
+      "scenario": "records",
+      "code": 0,
+      "elapsedMs": 9976
+    },
+    {
+      "scenario": "fonts",
+      "code": 0,
+      "elapsedMs": 4149
+    },
+    {
+      "scenario": "audio",
+      "code": 0,
+      "elapsedMs": 41462
+    },
+    {
+      "scenario": "developer",
+      "code": 0,
+      "elapsedMs": 14176
+    },
+    {
+      "scenario": "projections",
+      "code": 0,
+      "elapsedMs": 9831
+    },
+    {
+      "scenario": "explore",
+      "code": 0,
+      "elapsedMs": 82885
+    },
+    {
+      "scenario": "rescue",
+      "code": 0,
+      "elapsedMs": 6390
+    },
+    {
+      "scenario": "features",
+      "code": 0,
+      "elapsedMs": 8926
+    },
+    {
+      "scenario": "tabs",
+      "code": 0,
+      "elapsedMs": 3810
+    },
+    {
+      "scenario": "restart",
+      "code": 0,
+      "elapsedMs": 5612
+    },
+    {
+      "scenario": "expedition",
+      "code": 0,
+      "elapsedMs": 55693
+    },
+    {
+      "scenario": "expedition --archive",
+      "code": 0,
+      "elapsedMs": 59109
+    },
+    {
+      "scenario": "livekit",
+      "code": 0,
+      "elapsedMs": 204976
+    }
+  ],
+  "elapsedMs": 660955,
+  "passed": 24
+}

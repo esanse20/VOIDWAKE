@@ -1,0 +1,33 @@
+PASS daily date
+PASS pause
+PASS remapping
+PASS dash rebound
+PASS cancel reset
+PASS export file
+PASS confirmed test reset
+PASS restore from file
+PASS recovery copy
+[
+  'battle',
+  2.633333333333329,
+  {
+    role: 'vanguard',
+    weapon: 'blade',
+    seed: '',
+    level: 0,
+    daily: false,
+    mods: [ 'wing', 'drone' ],
+    turn: 0,
+    tab: 0,
+    mob: 0,
+    boss: 'mother'
+  },
+  [ 'mother' ],
+  1
+]
+PASS lab build and boss
+PASS lab is isolated
+PASS physical secret entrance
+PASS secret reward and exit
+PASS cache counted once
+tests complete

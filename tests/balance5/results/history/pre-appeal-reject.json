@@ -1,0 +1,238 @@
+{
+  "version": "5.0",
+  "codes": 1200,
+  "hands": 7200,
+  "table": {
+    "tech": {
+      "0": {
+        "hands": 7200,
+        "seen": 1740,
+        "retained": 1740,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 1740,
+        "retained": 1740,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      }
+    },
+    "tools": {
+      "0": {
+        "hands": 7200,
+        "seen": 2394,
+        "retained": 2394,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 2394,
+        "retained": 2394,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      }
+    },
+    "plate": {
+      "0": {
+        "hands": 7200,
+        "seen": 253,
+        "retained": 253,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 253,
+        "retained": 253,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 107,
+        "retained": 107,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 67,
+        "retained": 67,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 41,
+        "retained": 41,
+        "new": 0
+      }
+    },
+    "wake": {
+      "0": {
+        "hands": 7200,
+        "seen": 126,
+        "retained": 126,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 126,
+        "retained": 126,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 65,
+        "retained": 65,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 52,
+        "retained": 52,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 28,
+        "retained": 28,
+        "new": 0
+      }
+    },
+    "pact-haste": {
+      "0": {
+        "hands": 7200,
+        "seen": 1176,
+        "retained": 1176,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 1176,
+        "retained": 1176,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      }
+    },
+    "gun-rail": {
+      "0": {
+        "hands": 7200,
+        "seen": 298,
+        "retained": 298,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 298,
+        "retained": 298,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 0,
+        "retained": 0,
+        "new": 0
+      }
+    },
+    "care": {
+      "0": {
+        "hands": 7200,
+        "seen": 5208,
+        "retained": 5208,
+        "new": 0
+      },
+      "1": {
+        "hands": 7200,
+        "seen": 5208,
+        "retained": 5208,
+        "new": 0
+      },
+      "2": {
+        "hands": 7200,
+        "seen": 5208,
+        "retained": 5208,
+        "new": 0
+      },
+      "3": {
+        "hands": 7200,
+        "seen": 5208,
+        "retained": 5208,
+        "new": 0
+      },
+      "5": {
+        "hands": 7200,
+        "seen": 5208,
+        "retained": 5208,
+        "new": 0
+      }
+    }
+  },
+  "transitions": {
+    "swaps": 7200,
+    "offered": 19200,
+    "rotated": 19200,
+    "declined": 19200,
+    "changes": 19200
+  }
+}

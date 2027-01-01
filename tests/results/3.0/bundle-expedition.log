@@ -1,0 +1,111 @@
+1 reward station escape 2 128 18 0 0 54
+reload identical true
+2 event anomaly  0 128 10 0 0 21
+3 event signal  0 128 9 0 0 21
+4 shop shop  0 128 6 0 0 21
+5 reward battle clear 16 128 24 0 8 66
+6 event anomaly  0 128 9 0 0 66
+7 repair repair  0 128 8 0 0 66
+8 reward boss boss 1 128 22 0 0 87
+9 reward battle clear 14 128 33 1 0 106
+10 event anomaly  0 128 9 0 0 106
+11 event signal  0 128 9 0 0 106
+12 shop shop  0 128 6 0 0 106
+13 reward battle precision 14 128 36 1 23 110
+14 event anomaly  0 128 9 0 0 110
+15 shop shop  0 128 6 0 0 110
+16 reward boss boss 10 128 34 2 11 134
+17 reward elite clear 31 128 64 4 105 160
+18 event signal  0 128 10 0 0 160
+19 event signal  0 128 10 0 0 160
+20 reward elite clear 28 128 62 8 44 161
+21 reward mini hunt 9 128 36 3 11 161
+22 event anomaly  0 128 9 0 0 161
+23 repair repair  0 128 6 0 0 161
+24 reward boss boss 1 128 36 3 29 173
+25 reward elite clear 19 128 44 3 64 189
+26 event signal  0 128 10 0 0 189
+27 event signal  0 128 10 0 0 189
+28 shop shop  0 128 6 0 0 189
+29 reward battle clear 24 128 52 3 31 193
+30 event anomaly  0 128 9 0 0 193
+31 shop shop  0 128 9 0 0 193
+32 reward boss boss 1 128 44 7 0 202
+33 reward elite clear 22 124 70 6 93 218
+34 event ruin  0 128 10 0 0 218
+35 event signal  0 128 10 0 0 218
+36 shop shop  0 128 9 0 0 218
+37 reward battle survive 12 128 44 4 77 218
+38 reward elite clear 24 128 77 12 75 221
+39 repair repair  0 128 8 0 0 221
+40 core boss boss 3 123 54 5 102 227
+epilogue reload identical
+[
+  'report',
+  {
+    win: true,
+    echoes: [],
+    stats: {
+      quick: 0,
+      combo: 112,
+      crits: 96,
+      shots: 848,
+      hits: 767,
+      perfect: 62,
+      resonances: 45,
+      streak: 8,
+      counters: 0,
+      ruptures: 4,
+      links: [Object],
+      sources: [Object],
+      charge: [Object],
+      blocked: 670.9379999999999,
+      reflected: 0
+    },
+    cargo: [
+      'blood',   'nest',   'rapid',
+      'needle',  'spark',  'phase',
+      'strain',  'bomb',   'twin',
+      'halo',    'claw',   'frost',
+      'link',    'anchor', 'surge',
+      'last',    'drone',  'echo',
+      'battery', 'impact', 'mine'
+    ],
+    risk: 0,
+    tech: false,
+    pact: null,
+    harm: [ [Object], [Object], [Object], [Object] ],
+    milestones: [],
+    ending: 0,
+    startGun: 'blade',
+    bosses: 5,
+    secrets: 0,
+    seed: 'ЛАБ-1',
+    role: 'vanguard',
+    weapon: 'blade',
+    mods: [
+      'edge',    'fang',
+      'focus',   'mirror',
+      'pulse',   'wake',
+      'shatter', 'saving',
+      'scope',   'loop',
+      'wing',    'prism'
+    ],
+    sector: 4,
+    kills: 231,
+    time: 945,
+    damage: 115051,
+    source: '',
+    gain: 32,
+    difficulty: 0,
+    records: 7,
+    rescued: 0,
+    medals: [ 0, 5, 3, 7, 2 ],
+    cleared: 40,
+    date: '29.12.2026',
+    daily: false
+  }
+]
+restart [ 'battle', 0, 0 ]
+loss [ 'death', 'Гончак', 'report' ]
+won, lost, restarted and verified two saved reports after reload

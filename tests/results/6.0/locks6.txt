@@ -1,0 +1,16 @@
+SECTOR 0 10 8 10 12 10 12 0 12 12
+CYCLE {"before":[89,23,12],"after":[93,24,12],"changes":49,"cache":9}
+HEAP 9899536
+SECTOR 1 8 9 10 12 1 12 11 12 4
+CYCLE {"before":[108,26,12],"after":[113,27,12],"changes":45,"cache":9}
+HEAP 9999836
+SECTOR 2 9 8 10 12 1 12 9 12 0
+CYCLE {"before":[126,29,12],"after":[127,30,12],"changes":45,"cache":9}
+HEAP 10508912
+SECTOR 3 10 8 10 2 12 9 12 5
+CYCLE {"before":[133,33,12],"after":[133,33,12],"changes":40,"cache":8}
+HEAP 10719932
+SECTOR 4 11 8 10 12 11 12 5 12 6
+CYCLE {"before":[134,34,11],"after":[140,37,11],"changes":45,"cache":9}
+HEAP 10969980
+PASS geometry + graphics

@@ -1,0 +1,326 @@
+[
+  {
+    "seed": "ПОЛЮС-0",
+    "sector": 0,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 0,
+    "tick": 360
+  },
+  {
+    "seed": "ПОЛЮС-1",
+    "sector": 1,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 0,
+    "tick": 572
+  },
+  {
+    "seed": "ПОЛЮС-2",
+    "sector": 2,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 0,
+    "tick": 1394
+  },
+  {
+    "seed": "ПОЛЮС-3",
+    "sector": 3,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 0,
+    "tick": 1693
+  },
+  {
+    "seed": "ПОЛЮС-4",
+    "sector": 4,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 0,
+    "tick": 1550
+  },
+  {
+    "seed": "СТЕКЛО-1",
+    "sector": 1,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 6,
+    "tick": 1188
+  },
+  {
+    "seed": "СТЕКЛО-2",
+    "sector": 2,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 6,
+    "tick": 1855
+  },
+  {
+    "seed": "СТЕКЛО-3",
+    "sector": 3,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 6,
+    "tick": 2612
+  },
+  {
+    "seed": "СТЕКЛО-4",
+    "sector": 4,
+    "role": "engineer",
+    "weapon": "gravity",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 6,
+    "tick": 1135
+  },
+  {
+    "seed": "КИПЕР-0",
+    "sector": 0,
+    "role": "vanguard",
+    "weapon": "blade",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 3,
+    "tick": 1259
+  },
+  {
+    "seed": "КИПЕР-3",
+    "sector": 3,
+    "role": "vanguard",
+    "weapon": "blade",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [
+      "edge",
+      "plate",
+      "prism",
+      "twin",
+      "frost",
+      "drone",
+      "mine",
+      "coil",
+      "link",
+      "phase",
+      "scope"
+    ],
+    "idle": 0,
+    "level": 3,
+    "tick": 1864
+  },
+  {
+    "seed": "СЛЕД-0",
+    "sector": 0,
+    "role": "titan",
+    "weapon": "hammer",
+    "node": {
+      "kind": "elite",
+      "task": "clear",
+      "depth": 3,
+      "id": "3-2"
+    },
+    "mods": [],
+    "idle": 242,
+    "level": 0,
+    "tick": 1868
+  }
+]

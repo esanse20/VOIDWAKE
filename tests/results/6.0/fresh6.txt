@@ -1,0 +1,10 @@
+PASS fresh 6.0 menu without test instrumentation, WebGL 2
+PASS all menu resources are local
+PASS entered Cyrillic seed by keyboard
+PASS visible sights and ammunition decrease while moving
+PASS continuation button and matching sector card after reload
+PASS resumed the same room and weapon
+PASS all expedition resources are local
+PASS local font specimen with Cyrillic
+PASS developer URL separate from the QA bridge
+PASS normal menu retained its expedition

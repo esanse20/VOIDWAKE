@@ -1,0 +1,1892 @@
+[
+ {
+  "index": 0,
+  "attempts": 8,
+  "wins": 7,
+  "seconds": 5680,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 748
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 748
+   },
+   "half": {
+    "attempt": 3,
+    "seconds": 2088
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5680
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5680
+   }
+  },
+  "turns": [
+   {
+    "seed": "АРКА-05",
+    "time": 748,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts",
+     "tender",
+     "hot"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 10,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 53,
+    "balance": 0
+   },
+   {
+    "seed": "ФЕРМА-27",
+    "time": 461,
+    "source": "Тот, кто остался",
+    "won": false,
+    "earn": 19,
+    "cleared": 23,
+    "bought": [
+     "ruin",
+     "ghost",
+     "vent"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 11,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 69,
+    "balance": 3
+   },
+   {
+    "seed": "БЕЛЫЙ-71",
+    "time": 879,
+    "source": "",
+    "won": true,
+    "earn": 52,
+    "cleared": 40,
+    "bought": [
+     "void",
+     "engineer",
+     "energy",
+     "rush",
+     "fly",
+     "field"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 15,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 110,
+    "balance": 14
+   },
+   {
+    "seed": "КОРМА-83",
+    "time": 788,
+    "source": "",
+    "won": true,
+    "earn": 46,
+    "cleared": 40,
+    "bought": [
+     "echo",
+     "conduit",
+     "responder",
+     "clinic"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 17,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 159,
+    "balance": 11
+   },
+   {
+    "seed": "УГОЛ-179",
+    "time": 547,
+    "source": "",
+    "won": true,
+    "earn": 59,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "escort",
+     "power",
+     "rib"
+    ],
+    "role": "ghost",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 20,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 224,
+    "balance": 5
+   },
+   {
+    "seed": "ТРЁХЛУЧ-119",
+    "time": 774,
+    "source": "",
+    "won": true,
+    "earn": 49,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "trim",
+     "deep"
+    ],
+    "role": "engineer",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 22,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 273,
+    "balance": 5
+   },
+   {
+    "seed": "ТАХИОН-014",
+    "time": 780,
+    "source": "",
+    "won": true,
+    "earn": 51,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "salvager",
+     "keycard"
+    ],
+    "role": "conduit",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 24,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 326,
+    "balance": 3
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 703,
+    "source": "",
+    "won": true,
+    "earn": 51,
+    "cleared": 40,
+    "bought": [
+     "current"
+    ],
+    "role": "marrow",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 30
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "attempts": 8,
+  "wins": 6,
+  "seconds": 5739,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 594
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 594
+   },
+   "half": {
+    "attempt": 3,
+    "seconds": 2212
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5739
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5739
+   }
+  },
+  "turns": [
+   {
+    "seed": "ФЕРМА-27",
+    "time": 594,
+    "source": "Сердце мёртвой планеты",
+    "won": false,
+    "earn": 28,
+    "cleared": 31,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 6,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 24,
+    "balance": 4
+   },
+   {
+    "seed": "БЕЛЫЙ-71",
+    "time": 838,
+    "source": "",
+    "won": true,
+    "earn": 50,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "soft",
+     "parts",
+     "tender",
+     "hot",
+     "vent",
+     "energy"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 12,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 77,
+    "balance": 1
+   },
+   {
+    "seed": "КОРМА-83",
+    "time": 780,
+    "source": "",
+    "won": true,
+    "earn": 51,
+    "cleared": 40,
+    "bought": [
+     "void",
+     "engineer",
+     "rush",
+     "fly",
+     "field",
+     "responder"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 16,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 129,
+    "balance": 0
+   },
+   {
+    "seed": "УГОЛ-179",
+    "time": 549,
+    "source": "Сердце мёртвой планеты",
+    "won": false,
+    "earn": 27,
+    "cleared": 31,
+    "bought": [
+     "echo",
+     "conduit"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 16,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 139,
+    "balance": 17
+   },
+   {
+    "seed": "ТРЁХЛУЧ-119",
+    "time": 787,
+    "source": "",
+    "won": true,
+    "earn": 49,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "clinic",
+     "escort",
+     "power"
+    ],
+    "role": "engineer",
+    "strategy": "cadet",
+    "level": 1,
+    "nodes": 19,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 203,
+    "balance": 2
+   },
+   {
+    "seed": "ТАХИОН-014",
+    "time": 716,
+    "source": "",
+    "won": true,
+    "earn": 50,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "rib",
+     "trim"
+    ],
+    "role": "conduit",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 21,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 251,
+    "balance": 4
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 791,
+    "source": "",
+    "won": true,
+    "earn": 47,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "deep",
+     "salvager"
+    ],
+    "role": "marrow",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 23,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 302,
+    "balance": 0
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 684,
+    "source": "",
+    "won": true,
+    "earn": 61,
+    "cleared": 40,
+    "bought": [
+     "keycard",
+     "current"
+    ],
+    "role": "diver",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 13
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "attempts": 8,
+  "wins": 6,
+  "seconds": 5529,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 935
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 935
+   },
+   "half": {
+    "attempt": 2,
+    "seconds": 1706
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5529
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5529
+   }
+  },
+  "turns": [
+   {
+    "seed": "БЕЛЫЙ-71",
+    "time": 935,
+    "source": "",
+    "won": true,
+    "earn": 50,
+    "cleared": 40,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts",
+     "tender"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 9,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 45,
+    "balance": 5
+   },
+   {
+    "seed": "КОРМА-83",
+    "time": 771,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "hot",
+     "vent",
+     "energy",
+     "rush",
+     "fly",
+     "field"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 15,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 101,
+    "balance": 2
+   },
+   {
+    "seed": "УГОЛ-179",
+    "time": 365,
+    "source": "Тот, кто остался",
+    "won": false,
+    "earn": 21,
+    "cleared": 23,
+    "bought": [
+     "void",
+     "engineer"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 15,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 110,
+    "balance": 14
+   },
+   {
+    "seed": "ТРЁХЛУЧ-119",
+    "time": 587,
+    "source": "Сердце мёртвой планеты",
+    "won": false,
+    "earn": 26,
+    "cleared": 31,
+    "bought": [
+     "echo",
+     "conduit",
+     "responder"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 16,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 139,
+    "balance": 11
+   },
+   {
+    "seed": "ТАХИОН-014",
+    "time": 704,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "clinic",
+     "escort",
+     "power"
+    ],
+    "role": "conduit",
+    "strategy": "cadet",
+    "level": 1,
+    "nodes": 19,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 203,
+    "balance": 0
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 669,
+    "source": "",
+    "won": true,
+    "earn": 51,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "rib",
+     "trim"
+    ],
+    "role": "marrow",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 21,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 251,
+    "balance": 3
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 879,
+    "source": "",
+    "won": true,
+    "earn": 54,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "deep",
+     "salvager"
+    ],
+    "role": "diver",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 23,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 302,
+    "balance": 6
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 619,
+    "source": "",
+    "won": true,
+    "earn": 58,
+    "cleared": 40,
+    "bought": [
+     "keycard",
+     "current"
+    ],
+    "role": "beacon",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 16
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "attempts": 8,
+  "wins": 6,
+  "seconds": 5276,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 796
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 796
+   },
+   "half": {
+    "attempt": 3,
+    "seconds": 1843
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5276
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5276
+   }
+  },
+  "turns": [
+   {
+    "seed": "КОРМА-83",
+    "time": 796,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts",
+     "tender",
+     "hot"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 10,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 53,
+    "balance": 0
+   },
+   {
+    "seed": "УГОЛ-179",
+    "time": 482,
+    "source": "Дуга",
+    "won": false,
+    "earn": 28,
+    "cleared": 28,
+    "bought": [
+     "ruin",
+     "ghost",
+     "vent",
+     "energy"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 12,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 77,
+    "balance": 4
+   },
+   {
+    "seed": "ТРЁХЛУЧ-119",
+    "time": 565,
+    "source": "Сердце мёртвой планеты",
+    "won": false,
+    "earn": 32,
+    "cleared": 31,
+    "bought": [
+     "void",
+     "engineer",
+     "rush",
+     "fly",
+     "field"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 15,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 110,
+    "balance": 3
+   },
+   {
+    "seed": "ТАХИОН-014",
+    "time": 818,
+    "source": "",
+    "won": true,
+    "earn": 48,
+    "cleared": 40,
+    "bought": [
+     "echo",
+     "conduit",
+     "responder",
+     "clinic"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 17,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 159,
+    "balance": 2
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 676,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "escort",
+     "power"
+    ],
+    "role": "vanguard",
+    "strategy": "cadet",
+    "level": 1,
+    "nodes": 19,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 203,
+    "balance": 11
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 633,
+    "source": "",
+    "won": true,
+    "earn": 51,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "rib",
+     "trim"
+    ],
+    "role": "vanguard",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 21,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 251,
+    "balance": 14
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 741,
+    "source": "",
+    "won": true,
+    "earn": 56,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "deep",
+     "salvager"
+    ],
+    "role": "vanguard",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 23,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 302,
+    "balance": 19
+   },
+   {
+    "seed": "МЕЛ-962",
+    "time": 565,
+    "source": "",
+    "won": true,
+    "earn": 51,
+    "cleared": 40,
+    "bought": [
+     "keycard",
+     "current"
+    ],
+    "role": "vanguard",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 22
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "attempts": 8,
+  "wins": 6,
+  "seconds": 5091,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 421
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 421
+   },
+   "half": {
+    "attempt": 3,
+    "seconds": 2041
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5091
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5091
+   }
+  },
+  "turns": [
+   {
+    "seed": "УГОЛ-179",
+    "time": 421,
+    "source": "Дуга",
+    "won": false,
+    "earn": 28,
+    "cleared": 28,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 6,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 24,
+    "balance": 4
+   },
+   {
+    "seed": "ТРЁХЛУЧ-119",
+    "time": 820,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "soft",
+     "parts",
+     "tender",
+     "hot",
+     "vent",
+     "energy"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 12,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 77,
+    "balance": 4
+   },
+   {
+    "seed": "ТАХИОН-014",
+    "time": 800,
+    "source": "",
+    "won": true,
+    "earn": 48,
+    "cleared": 40,
+    "bought": [
+     "void",
+     "engineer",
+     "rush",
+     "fly",
+     "field",
+     "responder"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 16,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 129,
+    "balance": 0
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 509,
+    "source": "Сердце мёртвой планеты",
+    "won": false,
+    "earn": 28,
+    "cleared": 31,
+    "bought": [
+     "echo",
+     "conduit"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 16,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 139,
+    "balance": 18
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 628,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "clinic",
+     "escort",
+     "power"
+    ],
+    "role": "sniper",
+    "strategy": "cadet",
+    "level": 1,
+    "nodes": 19,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 203,
+    "balance": 7
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 620,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "rib",
+     "trim"
+    ],
+    "role": "sniper",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 21,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 251,
+    "balance": 12
+   },
+   {
+    "seed": "МЕЛ-962",
+    "time": 639,
+    "source": "",
+    "won": true,
+    "earn": 45,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "deep",
+     "salvager"
+    ],
+    "role": "sniper",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 23,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 302,
+    "balance": 6
+   },
+   {
+    "seed": "ОПАЛ-614",
+    "time": 654,
+    "source": "",
+    "won": true,
+    "earn": 52,
+    "cleared": 40,
+    "bought": [
+     "keycard",
+     "current"
+    ],
+    "role": "sniper",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 10
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "attempts": 8,
+  "wins": 7,
+  "seconds": 5925,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 544
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 544
+   },
+   "half": {
+    "attempt": 2,
+    "seconds": 1410
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5925
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5925
+   }
+  },
+  "turns": [
+   {
+    "seed": "ТРЁХЛУЧ-119",
+    "time": 544,
+    "source": "Сердце мёртвой планеты",
+    "won": false,
+    "earn": 38,
+    "cleared": 31,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 8,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 38,
+    "balance": 0
+   },
+   {
+    "seed": "ТАХИОН-014",
+    "time": 866,
+    "source": "",
+    "won": true,
+    "earn": 48,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "tender",
+     "hot",
+     "vent",
+     "energy",
+     "rush"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 13,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 85,
+    "balance": 1
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 708,
+    "source": "",
+    "won": true,
+    "earn": 45,
+    "cleared": 40,
+    "bought": [
+     "void",
+     "engineer",
+     "fly",
+     "field",
+     "responder"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 16,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 129,
+    "balance": 2
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 707,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "echo",
+     "conduit",
+     "clinic",
+     "escort"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 18,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 179,
+    "balance": 5
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 747,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "power",
+     "rib"
+    ],
+    "role": "cryo",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 20,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 224,
+    "balance": 13
+   },
+   {
+    "seed": "МЕЛ-962",
+    "time": 822,
+    "source": "",
+    "won": true,
+    "earn": 49,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "trim",
+     "deep"
+    ],
+    "role": "cryo",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 22,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 273,
+    "balance": 13
+   },
+   {
+    "seed": "ОПАЛ-614",
+    "time": 895,
+    "source": "",
+    "won": true,
+    "earn": 49,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "salvager",
+     "keycard"
+    ],
+    "role": "cryo",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 24,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 326,
+    "balance": 9
+   },
+   {
+    "seed": "АРКА-05",
+    "time": 636,
+    "source": "",
+    "won": true,
+    "earn": 56,
+    "cleared": 40,
+    "bought": [
+     "current"
+    ],
+    "role": "cryo",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 41
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "attempts": 8,
+  "wins": 7,
+  "seconds": 5437,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 784
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 784
+   },
+   "half": {
+    "attempt": 2,
+    "seconds": 1485
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5437
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5437
+   }
+  },
+  "turns": [
+   {
+    "seed": "ТАХИОН-014",
+    "time": 784,
+    "source": "",
+    "won": true,
+    "earn": 48,
+    "cleared": 40,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts",
+     "tender"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 9,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 45,
+    "balance": 3
+   },
+   {
+    "seed": "СЕТЬ-77",
+    "time": 701,
+    "source": "",
+    "won": true,
+    "earn": 45,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "hot",
+     "vent",
+     "energy",
+     "rush",
+     "fly"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 14,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 93,
+    "balance": 0
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 341,
+    "source": "Тот, кто остался",
+    "won": false,
+    "earn": 24,
+    "cleared": 23,
+    "bought": [
+     "void",
+     "engineer",
+     "field"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 15,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 110,
+    "balance": 7
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 716,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "echo",
+     "conduit",
+     "responder",
+     "clinic"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 17,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 159,
+    "balance": 11
+   },
+   {
+    "seed": "МЕЛ-962",
+    "time": 721,
+    "source": "",
+    "won": true,
+    "earn": 52,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "escort",
+     "power"
+    ],
+    "role": "titan",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 19,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 203,
+    "balance": 19
+   },
+   {
+    "seed": "ОПАЛ-614",
+    "time": 793,
+    "source": "",
+    "won": true,
+    "earn": 49,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "rib",
+     "trim"
+    ],
+    "role": "titan",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 21,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 251,
+    "balance": 20
+   },
+   {
+    "seed": "АРКА-05",
+    "time": 758,
+    "source": "",
+    "won": true,
+    "earn": 56,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "deep",
+     "salvager",
+     "keycard"
+    ],
+    "role": "titan",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 24,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 326,
+    "balance": 1
+   },
+   {
+    "seed": "ФЕРМА-27",
+    "time": 623,
+    "source": "",
+    "won": true,
+    "earn": 47,
+    "cleared": 40,
+    "bought": [
+     "current"
+    ],
+    "role": "titan",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 24
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "attempts": 8,
+  "wins": 7,
+  "seconds": 4759,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 701
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 701
+   },
+   "half": {
+    "attempt": 2,
+    "seconds": 1379
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 4759
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 4759
+   }
+  },
+  "turns": [
+   {
+    "seed": "СЕТЬ-77",
+    "time": 701,
+    "source": "",
+    "won": true,
+    "earn": 48,
+    "cleared": 40,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts",
+     "tender"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 9,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 45,
+    "balance": 3
+   },
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 678,
+    "source": "",
+    "won": true,
+    "earn": 45,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "hot",
+     "vent",
+     "energy",
+     "rush",
+     "fly"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 14,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 93,
+    "balance": 0
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 687,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "void",
+     "engineer",
+     "field",
+     "responder"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 16,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 129,
+    "balance": 17
+   },
+   {
+    "seed": "МЕЛ-962",
+    "time": 556,
+    "source": "Разрыв времени",
+    "won": false,
+    "earn": 33,
+    "cleared": 32,
+    "bought": [
+     "echo",
+     "conduit",
+     "clinic",
+     "escort"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 2,
+    "nodes": 18,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 179,
+    "balance": 0
+   },
+   {
+    "seed": "ОПАЛ-614",
+    "time": 541,
+    "source": "",
+    "won": true,
+    "earn": 49,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "power",
+     "rib"
+    ],
+    "role": "ghost",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 20,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 224,
+    "balance": 4
+   },
+   {
+    "seed": "АРКА-05",
+    "time": 579,
+    "source": "",
+    "won": true,
+    "earn": 58,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "trim",
+     "deep"
+    ],
+    "role": "ghost",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 22,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 273,
+    "balance": 13
+   },
+   {
+    "seed": "ФЕРМА-27",
+    "time": 476,
+    "source": "",
+    "won": true,
+    "earn": 46,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "salvager",
+     "keycard"
+    ],
+    "role": "ghost",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 24,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 326,
+    "balance": 6
+   },
+   {
+    "seed": "БЕЛЫЙ-71",
+    "time": 541,
+    "source": "",
+    "won": true,
+    "earn": 57,
+    "cleared": 40,
+    "bought": [
+     "current"
+    ],
+    "role": "ghost",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 39
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "attempts": 8,
+  "wins": 7,
+  "seconds": 5500,
+  "progress": {
+   "first": {
+    "attempt": 1,
+    "seconds": 709
+   },
+   "suit": {
+    "attempt": 1,
+    "seconds": 709
+   },
+   "half": {
+    "attempt": 2,
+    "seconds": 1422
+   },
+   "tree": {
+    "attempt": 8,
+    "seconds": 5500
+   },
+   "all": {
+    "attempt": 8,
+    "seconds": 5500
+   }
+  },
+  "turns": [
+   {
+    "seed": "КРИСТАЛЛ-49",
+    "time": 709,
+    "source": "",
+    "won": true,
+    "earn": 47,
+    "cleared": 40,
+    "bought": [
+     "hull",
+     "flame",
+     "titan",
+     "grant",
+     "pilot",
+     "guides",
+     "barrier",
+     "sealant",
+     "soft",
+     "parts",
+     "tender"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 9,
+    "pilots": 4,
+    "blueprints": 1,
+    "spent": 45,
+    "balance": 2
+   },
+   {
+    "seed": "МЕТКА-51",
+    "time": 713,
+    "source": "",
+    "won": true,
+    "earn": 56,
+    "cleared": 40,
+    "bought": [
+     "ruin",
+     "ghost",
+     "hot",
+     "vent",
+     "energy",
+     "rush",
+     "fly",
+     "field"
+    ],
+    "role": "vanguard",
+    "strategy": "apprentice",
+    "level": 0,
+    "nodes": 15,
+    "pilots": 5,
+    "blueprints": 2,
+    "spent": 101,
+    "balance": 2
+   },
+   {
+    "seed": "МЕЛ-962",
+    "time": 703,
+    "source": "",
+    "won": true,
+    "earn": 41,
+    "cleared": 40,
+    "bought": [
+     "void",
+     "engineer",
+     "responder"
+    ],
+    "role": "sniper",
+    "strategy": "apprentice",
+    "level": 1,
+    "nodes": 16,
+    "pilots": 6,
+    "blueprints": 3,
+    "spent": 129,
+    "balance": 15
+   },
+   {
+    "seed": "ОПАЛ-614",
+    "time": 483,
+    "source": "Фонарь",
+    "won": false,
+    "earn": 23,
+    "cleared": 24,
+    "bought": [
+     "echo",
+     "conduit",
+     "clinic"
+    ],
+    "role": "cryo",
+    "strategy": "apprentice",
+    "level": 2,
+    "nodes": 17,
+    "pilots": 7,
+    "blueprints": 4,
+    "spent": 159,
+    "balance": 8
+   },
+   {
+    "seed": "АРКА-05",
+    "time": 842,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "marrow",
+     "escort",
+     "power"
+    ],
+    "role": "engineer",
+    "strategy": "cadet",
+    "level": 2,
+    "nodes": 19,
+    "pilots": 8,
+    "blueprints": 4,
+    "spent": 203,
+    "balance": 17
+   },
+   {
+    "seed": "ФЕРМА-27",
+    "time": 662,
+    "source": "",
+    "won": true,
+    "earn": 46,
+    "cleared": 40,
+    "bought": [
+     "diver",
+     "rib",
+     "trim"
+    ],
+    "role": "engineer",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 21,
+    "pilots": 9,
+    "blueprints": 4,
+    "spent": 251,
+    "balance": 15
+   },
+   {
+    "seed": "БЕЛЫЙ-71",
+    "time": 723,
+    "source": "",
+    "won": true,
+    "earn": 57,
+    "cleared": 40,
+    "bought": [
+     "beacon",
+     "deep",
+     "salvager"
+    ],
+    "role": "engineer",
+    "strategy": "cadet",
+    "level": 3,
+    "nodes": 23,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 302,
+    "balance": 21
+   },
+   {
+    "seed": "КОРМА-83",
+    "time": 665,
+    "source": "",
+    "won": true,
+    "earn": 53,
+    "cleared": 40,
+    "bought": [
+     "keycard",
+     "current"
+    ],
+    "role": "engineer",
+    "strategy": "tactical",
+    "level": 3,
+    "nodes": 25,
+    "pilots": 10,
+    "blueprints": 4,
+    "spent": 350,
+    "balance": 26
+   }
+  ]
+ }
+]

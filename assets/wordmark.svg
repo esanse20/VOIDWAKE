@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 658 100">
+ <title>VOIDWAKE</title>
+ <defs>
+  <linearGradient id="ceramic" x2="0" y2="1">
+   <stop stop-color="#fffcef"/><stop offset=".68" stop-color="#f8efdf"/><stop offset="1" stop-color="#e0dacd"/>
+  </linearGradient>
+ </defs>
+ <g fill="url(#ceramic)" fill-rule="evenodd">
+  <path d="M1 10h19l26 57 25-57h19L54 89H37Z"/>
+  <path d="M125 9a40.5 40.5 0 1 1-1 0Zm0 17a23.5 23.5 0 1 0 1 0Z"/>
+  <path d="M178 10h18v79h-18Z"/>
+  <path d="M211 10h42q18 0 25 8l7 8v46l-10 11q-5 6-20 6h-44V43h18v29h28q10 0 10-10V37q0-10-10-10h-46Z"/>
+  <path d="M293 10h19l16 53 18-40h12l18 40 15-53h19l-24 79h-17l-17-37-17 37h-17Z"/>
+  <path d="M399 89l36-79h18l36 79h-20l-7-16h-25l7-15h11l-11-25-25 56Z"/>
+  <path d="M498 10h18v79h-18Zm21 39 34-39h23l-35 38 38 41h-24Z"/>
+  <path d="M586 10h71l-6 17h-65Zm0 31h58v16h-40v15h53v17h-71Z"/>
+ </g>
+ <path d="M151 0l-35 56 10-5zM98 100l35-56-10 5Z" fill="#ff9850"/>
+</svg>

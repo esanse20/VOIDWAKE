@@ -1,0 +1,81 @@
+1 reward station escape 2 128 18 0 0 55
+reload identical true
+2 event anomaly  0 128 8 0 0 21
+3 event signal  0 128 9 0 0 21
+4 shop shop  0 128 8 0 0 22
+5 reward battle clear 14 128 24 0 27 65
+6 event anomaly  0 128 9 0 0 65
+7 repair repair  0 128 7 0 0 65
+8 reward boss boss 1 128 25 1 0 84
+9 reward battle clear 14 128 26 3 0 102
+10 event anomaly  0 128 7 0 0 102
+11 event signal  0 128 9 0 0 102
+12 shop shop  0 128 8 0 0 102
+13 reward battle precision 14 128 30 0 33 106
+14 event anomaly  0 128 9 0 0 106
+15 shop shop  0 128 9 0 0 106
+16 reward boss boss 8 128 33 3 11 127
+17 reward elite clear 29 128 71 5 53 153
+18 event signal  0 128 7 0 0 153
+19 event signal  0 128 10 0 0 154
+20 reward elite clear 32 128 66 8 24 154
+21 reward mini hunt 9 128 33 1 26 154
+22 event anomaly  0 128 9 0 0 155
+23 repair repair  0 128 8 0 0 155
+24 reward boss boss 1 128 33 3 0 167
+25 reward elite clear 23 128 44 4 35 187
+26 event signal  0 128 9 0 0 187
+27 event signal  0 128 9 0 0 188
+28 shop shop  0 128 9 0 0 188
+29 reward battle clear 23 128 49 1 51 188
+30 event anomaly  0 128 7 0 0 188
+31 shop shop  0 128 7 0 0 188
+32 reward boss boss 1 128 28 3 0 198
+33 reward elite clear 22 128 48 3 61 214
+34 event ruin  0 128 10 0 0 214
+35 event signal  0 128 9 0 0 214
+36 shop shop  0 128 8 0 0 214
+37 reward battle survive 21 128 42 4 19 215
+38 reward elite clear 22 128 38 1 0 215
+39 repair repair  0 128 8 0 0 215
+40 core boss boss 1 128 27 4 0 221
+epilogue reload identical
+[
+  'report',
+  {
+    win: true,
+    ending: 0,
+    startGun: 'blade',
+    bosses: 5,
+    secrets: 0,
+    seed: 'ЛАБ-1',
+    role: 'vanguard',
+    weapon: 'blade',
+    mods: [
+      'edge',    'fang',    'mirror', 'saving',
+      'twin',    'loop',    'renew',  'wake',
+      'shatter', 'convert', 'fire',   'needle',
+      'wing',    'strain',  'nest',   'halo',
+      'rapid',   'blood',   'drone',  'anchor',
+      'surge',   'mine',    'prism',  'last',
+      'claw',    'lava',    'phase',  'frost',
+      'bomb',    'link',    'scope',  'echo',
+      'battery', 'impact',  'coil'
+    ],
+    sector: 4,
+    kills: 237,
+    time: 829,
+    damage: 124490,
+    source: '',
+    gain: 29,
+    difficulty: 0,
+    records: 7,
+    rescued: 0,
+    medals: [ 0, 3, 5, 7, 2 ],
+    cleared: 40,
+    date: '29.12.2026',
+    daily: false
+  }
+]
+restart [ 'battle', 0, 0 ]
+loss [ 'death', 'Гончак', 'report' ]

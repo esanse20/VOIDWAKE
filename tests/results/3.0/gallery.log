@@ -1,0 +1,17 @@
+desktop [ 1440, 1440, [ true, true ], 0 ]
+drag 0.5 0.31 31
+pairs 12
+1280 [ 1280, 1280, [ true, true ], 0 ]
+dialog [ 1020, 1020, 662, 662 ]
+1024 [ 1024, 1024, [ true, true ], 0 ]
+dialog [ 991, 991, 646, 646 ]
+820 [ 820, 820, [ true, true ], 0 ]
+dialog [ 793, 793, 535, 535 ]
+390 [ 390, 390, [ true, true ], 0 ]
+drag 0.5 0.78 78
+dialog [ 376, 376, 349, 349 ]
+320 [ 320, 320, [ true, true ], 0 ]
+dialog [ 308, 308, 332, 332 ]
+760 [ 760, 760, [ true, true ], 0 ]
+dialog [ 568, 568, 377, 377 ]
+PASS local gallery, 58 original frames, keyboard, mouse, spoiler isolation, responsive screens

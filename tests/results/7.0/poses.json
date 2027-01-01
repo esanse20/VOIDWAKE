@@ -1,0 +1,25 @@
+{
+ "reference": false,
+ "pairs": 110,
+ "ticks": 48203,
+ "poses": 1765,
+ "volumes": 883,
+ "bosses": [
+  "sentinel/1",
+  "sentinel/2",
+  "sentinel/3",
+  "mother/1",
+  "mother/2",
+  "mother/3",
+  "remnant/1",
+  "remnant/2",
+  "remnant/3",
+  "heart/1",
+  "heart/2",
+  "heart/3",
+  "horizon/1",
+  "horizon/2",
+  "horizon/3"
+ ],
+ "shots": 1854
+}

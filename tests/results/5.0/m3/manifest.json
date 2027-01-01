@@ -1,0 +1,596 @@
+[
+ {
+  "id": "idle-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/cadence.mjs",
+  "completed": "2026-12-31 14:21:35 UTC",
+  "status": [
+   "2026-12-31 14:21:24 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t14%; charging; 3:47 remaining present: true",
+   "\"Amperage\" = 1954",
+   "\"AppleRawCurrentCapacity\" = 564",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "idle-4.json"
+ },
+ {
+  "id": "idle-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/cadence.mjs",
+  "completed": "2026-12-31 14:21:47 UTC",
+  "status": [
+   "2026-12-31 14:21:35 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t14%; charging; 3:47 remaining present: true",
+   "\"Amperage\" = 1954",
+   "\"AppleRawCurrentCapacity\" = 564",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "idle-5.json"
+ },
+ {
+  "id": "rooms-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/timing.mjs 48",
+  "completed": "2026-12-31 14:21:52 UTC",
+  "status": [
+   "2026-12-31 14:21:47 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t14%; charging; 3:47 remaining present: true",
+   "\"Amperage\" = 1954",
+   "\"AppleRawCurrentCapacity\" = 564",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "rooms-5.json"
+ },
+ {
+  "id": "rooms-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/timing.mjs 48",
+  "completed": "2026-12-31 14:21:58 UTC",
+  "status": [
+   "2026-12-31 14:21:52 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t14%; charging; 3:47 remaining present: true",
+   "\"Amperage\" = 1954",
+   "\"AppleRawCurrentCapacity\" = 564",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "rooms-4.json"
+ },
+ {
+  "id": "desktop-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --paired --probe first:1440:1:10000 garden:1440:1:10000 forge:1440:1:10000 first:2560:1:9000 garden:2560:1:9000 forge:2560:1:9000 garden:2560:2:9000",
+  "completed": "2026-12-31 14:23:18 UTC",
+  "status": [
+   "2026-12-31 14:21:58 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t14%; charging; 3:47 remaining present: true",
+   "\"Amperage\" = 1954",
+   "\"AppleRawCurrentCapacity\" = 564",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "desktop-4.json"
+ },
+ {
+  "id": "desktop-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --paired --probe first:1440:1:10000 garden:1440:1:10000 forge:1440:1:10000 first:2560:1:9000 garden:2560:1:9000 forge:2560:1:9000 garden:2560:2:9000",
+  "completed": "2026-12-31 14:24:38 UTC",
+  "status": [
+   "2026-12-31 14:23:18 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t15%; charging; 3:27 remaining present: true",
+   "\"Amperage\" = 2066",
+   "\"AppleRawCurrentCapacity\" = 608",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "desktop-5.json"
+ },
+ {
+  "id": "retina-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --retina --paired --probe first:1470:1:12000:840 garden:1470:1:12000:840 forge:1470:1:12000:840 garden:1470:2:12000:840",
+  "completed": "2026-12-31 14:25:36 UTC",
+  "status": [
+   "2026-12-31 14:24:38 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t16%; charging; 3:07 remaining present: true",
+   "\"Amperage\" = 2023",
+   "\"AppleRawCurrentCapacity\" = 651",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "retina-5.json"
+ },
+ {
+  "id": "retina-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --retina --paired --probe first:1470:1:12000:840 garden:1470:1:12000:840 forge:1470:1:12000:840 garden:1470:2:12000:840",
+  "completed": "2026-12-31 14:26:32 UTC",
+  "status": [
+   "2026-12-31 14:25:36 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t17%; charging; 3:07 remaining present: true",
+   "\"Amperage\" = 1911",
+   "\"AppleRawCurrentCapacity\" = 694",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "retina-4.json"
+ },
+ {
+  "id": "desktop2-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --paired --probe first:1440:1:10000 garden:1440:1:10000 forge:1440:1:10000 first:2560:1:9000 garden:2560:1:9000 forge:2560:1:9000 garden:2560:2:9000",
+  "completed": "2026-12-31 14:27:52 UTC",
+  "status": [
+   "2026-12-31 14:26:32 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t18%; charging; 3:06 remaining present: true",
+   "\"Amperage\" = 1762",
+   "\"AppleRawCurrentCapacity\" = 738",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "desktop2-5.json"
+ },
+ {
+  "id": "desktop2-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --paired --probe first:1440:1:10000 garden:1440:1:10000 forge:1440:1:10000 first:2560:1:9000 garden:2560:1:9000 forge:2560:1:9000 garden:2560:2:9000",
+  "completed": "2026-12-31 14:29:12 UTC",
+  "status": [
+   "2026-12-31 14:27:52 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t19%; charging; 3:06 remaining present: true",
+   "\"Amperage\" = 1689",
+   "\"AppleRawCurrentCapacity\" = 781",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "desktop2-4.json"
+ },
+ {
+  "id": "retina2-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --retina --paired --probe first:1470:1:12000:840 garden:1470:1:12000:840 forge:1470:1:12000:840 garden:1470:2:12000:840",
+  "completed": "2026-12-31 14:30:10 UTC",
+  "status": [
+   "2026-12-31 14:29:12 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t20%; charging; 3:04 remaining present: true",
+   "\"Amperage\" = 1822",
+   "\"AppleRawCurrentCapacity\" = 824",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "retina2-4.json"
+ },
+ {
+  "id": "retina2-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --retina --paired --probe first:1470:1:12000:840 garden:1470:1:12000:840 forge:1470:1:12000:840 garden:1470:2:12000:840",
+  "completed": "2026-12-31 14:31:07 UTC",
+  "status": [
+   "2026-12-31 14:30:10 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t20%; charging; 3:04 remaining present: true",
+   "\"Amperage\" = 1822",
+   "\"AppleRawCurrentCapacity\" = 824",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "retina2-5.json"
+ },
+ {
+  "id": "landing-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/landing.mjs 5 live",
+  "completed": "2026-12-31 14:31:58 UTC",
+  "status": [
+   "2026-12-31 14:31:43 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t21%; charging; 2:58 remaining present: true",
+   "\"Amperage\" = 1928",
+   "\"AppleRawCurrentCapacity\" = 897",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "landing-4.json"
+ },
+ {
+  "id": "landing-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/landing.mjs 5 live",
+  "completed": "2026-12-31 14:32:13 UTC",
+  "status": [
+   "2026-12-31 14:31:58 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t21%; charging; 2:58 remaining present: true",
+   "\"Amperage\" = 1928",
+   "\"AppleRawCurrentCapacity\" = 897",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "landing-5.json"
+ },
+ {
+  "id": "arrival-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/arrival.mjs 4 live --medium",
+  "completed": "2026-12-31 14:32:45 UTC",
+  "status": [
+   "2026-12-31 14:32:13 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t22%; charging; 3:08 remaining present: true",
+   "\"Amperage\" = 1869",
+   "\"AppleRawCurrentCapacity\" = 911",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "arrival-5.json"
+ },
+ {
+  "id": "arrival-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/arrival.mjs 4 live --medium",
+  "completed": "2026-12-31 14:33:18 UTC",
+  "status": [
+   "2026-12-31 14:32:45 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t22%; charging; 3:08 remaining present: true",
+   "\"Amperage\" = 1869",
+   "\"AppleRawCurrentCapacity\" = 911",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "arrival-4.json"
+ },
+ {
+  "id": "breakdown-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/breakdown.mjs 5",
+  "completed": "2026-12-31 14:33:48 UTC",
+  "status": [
+   "2026-12-31 14:33:18 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t22%; charging; 3:06 remaining present: true",
+   "\"Amperage\" = 1545",
+   "\"AppleRawCurrentCapacity\" = 940",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "breakdown-4.json"
+ },
+ {
+  "id": "breakdown-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/breakdown.mjs 5",
+  "completed": "2026-12-31 14:34:19 UTC",
+  "status": [
+   "2026-12-31 14:33:48 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t23%; charging; 3:01 remaining present: true",
+   "\"Amperage\" = 1864",
+   "\"AppleRawCurrentCapacity\" = 954",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "breakdown-5.json"
+ },
+ {
+  "id": "costs-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --paired --budget first:1440:1 garden:1440:1 forge:1440:1",
+  "completed": "2026-12-31 14:34:48 UTC",
+  "status": [
+   "2026-12-31 14:34:20 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'AC Power'",
+   "-InternalBattery-0 \t23%; charging; 3:01 remaining present: true",
+   "\"Amperage\" = 1864",
+   "\"AppleRawCurrentCapacity\" = 954",
+   "\"ExternalConnected\" = Yes",
+   "\"IsCharging\" = Yes",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "costs-5.json"
+ },
+ {
+  "id": "costs-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --paired --budget first:1440:1 garden:1440:1 forge:1440:1",
+  "completed": "2026-12-31 14:35:16 UTC",
+  "status": [
+   "2026-12-31 14:34:48 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t23%; discharging; (no estimate) present: true",
+   "\"Amperage\" = -340",
+   "\"AppleRawCurrentCapacity\" = 993",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "costs-4.json"
+ },
+ {
+  "id": "natural-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --probe first:1440:1:12000 garden:1440:1:12000 forge:1440:1:12000",
+  "completed": "2026-12-31 14:35:59 UTC",
+  "status": [
+   "2026-12-31 14:35:16 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t23%; discharging; (no estimate) present: true",
+   "\"Amperage\" = -340",
+   "\"AppleRawCurrentCapacity\" = 993",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "natural-5.json"
+ },
+ {
+  "id": "augmented-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --retina --probe --augmented first:1470:1:12000:840 garden:1470:1:12000:840 forge:1470:1:12000:840 garden:1470:2:12000:840",
+  "completed": "2026-12-31 14:36:56 UTC",
+  "status": [
+   "2026-12-31 14:35:59 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t23%; discharging; (no estimate) present: true",
+   "\"Amperage\" = -566",
+   "\"AppleRawCurrentCapacity\" = 997",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "augmented-5.json"
+ },
+ {
+  "id": "stress-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/stress.mjs 143 9",
+  "completed": "2026-12-31 14:39:23 UTC",
+  "status": [
+   "2026-12-31 14:36:56 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t23%; discharging; 1:24 remaining present: true",
+   "\"Amperage\" = -823",
+   "\"AppleRawCurrentCapacity\" = 986",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "stress-4.json"
+ },
+ {
+  "id": "stress-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/stress.mjs 143 9",
+  "completed": "2026-12-31 14:41:50 UTC",
+  "status": [
+   "2026-12-31 14:39:23 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t23%; discharging; 1:25 remaining present: true",
+   "\"Amperage\" = -632",
+   "\"AppleRawCurrentCapacity\" = 963",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "stress-5.json"
+ },
+ {
+  "id": "long-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/stress.mjs 1200 12",
+  "completed": "2026-12-31 15:01:53 UTC",
+  "status": [
+   "2026-12-31 14:41:50 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t22%; discharging; 1:29 remaining present: true",
+   "\"Amperage\" = -602",
+   "\"AppleRawCurrentCapacity\" = 933",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "long-5.json"
+ },
+ {
+  "id": "control-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/cadence.mjs",
+  "completed": "2026-12-31 15:02:49 UTC",
+  "status": [
+   "2026-12-31 15:02:37 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t18%; discharging; 1:33 remaining present: true",
+   "\"Amperage\" = -438",
+   "\"AppleRawCurrentCapacity\" = 751",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "control-5.json"
+ },
+ {
+  "id": "control-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/cadence.mjs",
+  "completed": "2026-12-31 15:03:01 UTC",
+  "status": [
+   "2026-12-31 15:02:49 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t18%; discharging; 1:33 remaining present: true",
+   "\"Amperage\" = -438",
+   "\"AppleRawCurrentCapacity\" = 751",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "control-4.json"
+ },
+ {
+  "id": "controlGarden-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --paired --retina --probe garden:1470:1:10000:840",
+  "completed": "2026-12-31 15:03:15 UTC",
+  "status": [
+   "2026-12-31 15:03:01 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t17%; discharging; 1:24 remaining present: true",
+   "\"Amperage\" = -535",
+   "\"AppleRawCurrentCapacity\" = 739",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "controlGarden-4.json"
+ },
+ {
+  "id": "controlGarden-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --paired --retina --probe garden:1470:1:10000:840",
+  "completed": "2026-12-31 15:03:29 UTC",
+  "status": [
+   "2026-12-31 15:03:15 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t17%; discharging; 1:24 remaining present: true",
+   "\"Amperage\" = -535",
+   "\"AppleRawCurrentCapacity\" = 739",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "controlGarden-5.json"
+ },
+ {
+  "id": "summit-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/live-run.mjs ЛАБ-3 --mouse --retina",
+  "completed": "2026-12-31 15:14:37 UTC",
+  "status": [
+   "2026-12-31 15:03:29 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t17%; discharging; 1:24 remaining present: true",
+   "\"Amperage\" = -535",
+   "\"AppleRawCurrentCapacity\" = 739",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "../retina-run.json"
+ },
+ {
+  "id": "costsRepeat-4",
+  "command": "VOIDWAKE3D_PORT=18784 node tests/browser/fps.mjs --paired --budget first:1440:1 garden:1440:1 forge:1440:1",
+  "completed": "2026-12-31 15:15:06 UTC",
+  "status": [
+   "2026-12-31 15:14:37 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t15%; discharging; 1:00 remaining present: true",
+   "\"Amperage\" = -580",
+   "\"AppleRawCurrentCapacity\" = 623",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "costsRepeat-4.json"
+ },
+ {
+  "id": "costsRepeat-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --paired --budget first:1440:1 garden:1440:1 forge:1440:1",
+  "completed": "2026-12-31 15:15:34 UTC",
+  "status": [
+   "2026-12-31 15:15:06 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t14%; discharging; 0:58 remaining present: true",
+   "\"Amperage\" = -741",
+   "\"AppleRawCurrentCapacity\" = 610",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "costsRepeat-5.json"
+ },
+ {
+  "id": "replay-5",
+  "command": "VOIDWAKE3D_PORT=18785 node tests/browser/fps.mjs --retina --probe --augmented garden:1470:1:15500:840 garden:1470:1:15500:840 garden:1470:1:15500:840 garden:1470:1:15500:840",
+  "completed": "2026-12-31 15:16:45 UTC",
+  "status": [
+   "2026-12-31 15:15:34 UTC",
+   "Version 26.5.1 (Build 25F80) thermal=0 powerSaver=0",
+   "Now drawing from 'Battery Power'",
+   "-InternalBattery-0 \t14%; discharging; 0:58 remaining present: true",
+   "\"Amperage\" = -741",
+   "\"AppleRawCurrentCapacity\" = 610",
+   "\"ExternalConnected\" = No",
+   "\"IsCharging\" = No",
+   "lowpowermode         0",
+   "lowpowermode         0"
+  ],
+  "data": "replay-5.json"
+ }
+]

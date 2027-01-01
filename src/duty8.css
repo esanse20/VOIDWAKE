@@ -1,0 +1,35 @@
+/* Credit and data columns align across the six contract cards. */
+.preparation .briefTiles.b-duty{gap:11px;grid-template-rows:repeat(3,minmax(0,1fr));grid-template-columns:repeat(2,minmax(0,1fr))}
+.preparation .dutyTile8{display:grid;grid-template-rows:auto auto 1fr auto;align-items:start;gap:3px;padding:10px 16px;justify-content:stretch;white-space:normal;letter-spacing:0;font:17px/1.18 var(--ui);background:var(--glass);clip-path:var(--cut)}
+.preparation .dutyTile8:is(:hover,:focus-visible):enabled{border-color:var(--mint);background:var(--alloy)}
+.preparation .dutyTile8.pick{border-color:#67c9b9;box-shadow:inset 4px 0 var(--mint);background:linear-gradient(120deg,#144143,#0a252e)}
+.preparation .dutyTile8:disabled{opacity:1;background:#0b141c;color:#b1c2ca}
+.dutyLine8,.dutyType8,.dutyLine8>span,.dutyReward8>span,.dutySide8>span{display:flex;align-items:center}
+.dutyLine8,.dutyType8{justify-content:space-between}
+.preparation .dutyLine8 strong{font:23px/1.16 var(--font);margin:0}
+.dutyLine8>span{gap:6px;color:var(--mint);font-size:16px}
+:disabled .dutyLine8>span{color:var(--amber)}
+.dutyType8{color:var(--fog);font-size:16px}
+.dutyGoal8{color:#dce7ec;padding:4px 0;font:18px/1.16 var(--ui)}
+.dutyReward8{display:grid;grid-template-columns:1fr 1fr;gap:9px;padding-top:6px;border-top:1px solid var(--line);font:18px/1.1 var(--ui);text-align:left}
+.dutyReward8>span{color:var(--amber);gap:2px 6px;flex-wrap:wrap}
+.dutyReward8>span+span{color:var(--mint)}
+.dutyReward8 i{width:100%;font:15px/1.1 var(--ui);color:#bfced7}
+.dutySide8>span{gap:4px;margin:4px 0;color:var(--mint);font-size:17px}
+.dutySide8 svg:first-child{color:var(--amber)}
+.preparation .briefSide>div:nth-child(2){margin:7px 0 16px;height:80px}
+.preparation .briefSide p{margin:5px 0 14px;font-size:18px}
+.eosLedger .logIntro .dutyReward8{margin-top:9px}
+/* Use the 27px top margin on the map, the 30px one in the report
+   and the 44px gap above the footer below the reward cards. */
+body #toast.dutyToast8{display:flex;align-items:center;gap:12px;top:4px;bottom:auto;height:34px;width:max-content;padding:3px 18px;font:18px/1 var(--font);white-space:nowrap;box-shadow:none;background:linear-gradient(112deg,#183a3e,#0a1922 80%);border-left-color:var(--amber);animation:dutyLine8 .24s ease-out backwards}
+body.reward #toast.dutyToast8{top:auto;bottom:110px;animation-delay:.37s}
+body:is(.map,.report) #toast.dutyToast8{top:0;height:26px;padding:1px 18px}
+.dutyToast8 span{display:flex;align-items:center;gap:16px}
+.dutyToast8 small{margin:0;color:var(--mint);font:16px/1 var(--ui);letter-spacing:.3px}
+.dutyToast8 b{color:var(--amber);font:20px/1 var(--font);animation:dutyPay8 .49s ease-out}
+.reward .dutyToast8 b{animation-delay:.4s}
+.dutyToast8 svg{width:24px;height:24px;color:var(--amber)}
+#toast:has(>b):not(.visible){transition:none}
+@keyframes dutyPay8{0%{opacity:0;transform:translateY(7px)}70%{color:#fff3c9;transform:translateY(-2px)}}
+@keyframes dutyLine8{from{opacity:0;transform:translate(-53%,0)}}

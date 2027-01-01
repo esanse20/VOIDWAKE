@@ -1,0 +1,36 @@
+[
+  {
+    "version": "4.0",
+    "save": 3,
+    "stage": "battle",
+    "seed": "ЛАБ-1",
+    "backup": true,
+    "sameOrigin": true,
+    "unchanged": true
+  },
+  {
+    "version": "3.0",
+    "save": 3,
+    "stage": "reward",
+    "seed": "ЛАБ-1",
+    "backup": true,
+    "sameOrigin": true,
+    "unchanged": true
+  },
+  {
+    "version": "4.0",
+    "save": 3,
+    "stage": "map",
+    "seed": "ЛАБ-1",
+    "backup": true,
+    "sameOrigin": true,
+    "unchanged": true
+  },
+  {
+    "source": "2.1",
+    "before": 2,
+    "after": 3,
+    "legacyCopy": true,
+    "continued": true
+  }
+]

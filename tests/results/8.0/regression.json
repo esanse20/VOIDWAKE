@@ -1,0 +1,1044 @@
+{
+ "node": 953,
+ "chrome": 89,
+ "status": {
+  "8.0 fieldbook": 0,
+  "8.0 fieldbook --file": 0,
+  "8.0 handover8": 0,
+  "8.0 handover": 0,
+  "8.0 handover7": 0,
+  "8.0 notice8": 0,
+  "8.0 cards8": 0,
+  "8.0 fonts": 0,
+  "8.0 hangar": 0,
+  "8.0 screens": 0,
+  "8.0 proof7": 0,
+  "8.0 proof7 --file": 0,
+  "8.0 entry": 0,
+  "8.0 combat": 0,
+  "8.0 sightlines": 0,
+  "8.0 density": 0,
+  "8.0 context": 0,
+  "8.0 hud": 0,
+  "8.0 salvage": 0,
+  "8.0 workshop": 0,
+  "8.0 paints": 0,
+  "8.0 records": 0,
+  "8.0 audio": 0,
+  "8.0 developer": 0,
+  "8.0 projections": 0,
+  "8.0 explore": 0,
+  "8.0 rescue": 0,
+  "8.0 features": 0,
+  "8.0 tabs": 0,
+  "8.0 restart": 0,
+  "8.0 expedition": 0,
+  "8.0 expedition --archive": 0,
+  "8.0 livekit": 0,
+  "8.0 contact7": 0,
+  "8.0 slow7": 0,
+  "8.0 stereo7": 0,
+  "8.0 instruments7": 0,
+  "8.0 passageUi7": 0,
+  "8.0 isolation7": 0,
+  "8.0 watch7": 0,
+  "8.0 rooms7": 0,
+  "8.0 secrets7": 0,
+  "8.0 paths7": 0,
+  "8.0 commerce7": 0,
+  "8.0 receipts7": 0,
+  "8.0 prologue7": 0,
+  "8.0 prologue7 --grid": 0,
+  "8.0 prologue7 --marksman": 0,
+  "8.0 returns7": 0,
+  "8.0 quota7": 0,
+  "8.0 lifecycle7": 0,
+  "8.0 cold-history": 0,
+  "8.0 duty8": 0,
+  "8.0 briefing": 0,
+  "8.0 contour": 0,
+  "8.0 market": 0,
+  "8.0 practice": 0,
+  "8.0 depots": 0,
+  "8.0 threats": 0,
+  "8.0 proof8": 0,
+  "8.0 proof8 --file": 0,
+  "8.0 missions5": 0,
+  "8.0 missions5 deadline split": 0,
+  "8.0 missions5 --route": 0,
+  "8.0 missions5 --route --alternate": 0,
+  "8.0 threats-route": 0,
+  "8.0 threats-route --petals": 0,
+  "8.0 livekit --specialists": 0,
+  "8.0 screens8": 0,
+  "8.0 screens8 --verify": 0,
+  "8.0 finals": 0,
+  "8.0 campaign5": 0,
+  "8.0 expedition --cold": 0,
+  "8.0 expedition --archive --cold": 0,
+  "7.0 crowd7": 0,
+  "7.0 airtight": 0,
+  "7.0 hitch7": 0,
+  "7.0 boot6": 0,
+  "8.0 crowd7": 0,
+  "8.0 airtight": 0,
+  "8.0 hitch7": 0,
+  "8.0 boot6": 0,
+  "8.0 peak8": 0,
+  "8.0 wave8": 0,
+  "8.0 panel8": 0,
+  "8.0 returns6": 0,
+  "8.0 tick8": 0,
+  "8.0 buffers8": 0,
+  "7.0 buffers8": 0
+ },
+ "retried": [
+  [
+   "echo",
+   "8.0 commerce7"
+  ],
+  [
+   "echo",
+   "8.0 receipts7"
+  ],
+  [
+   "echo",
+   "8.0 returns7"
+  ],
+  [
+   "gameplay",
+   "8.0 threats"
+  ],
+  [
+   "specialists8",
+   "8.0 livekit --specialists"
+  ],
+  [
+   "campaign8",
+   "8.0 campaign5"
+  ]
+ ],
+ "groups": [
+  {
+   "suite": "full",
+   "started": "2027-01-01T11:06:52.407Z",
+   "node": "v24.24.0",
+   "total": 24,
+   "checks": [
+    {
+     "scenario": "entry",
+     "code": 0,
+     "elapsedMs": 18211
+    },
+    {
+     "scenario": "hangar",
+     "code": 0,
+     "elapsedMs": 17769
+    },
+    {
+     "scenario": "screens",
+     "code": 0,
+     "elapsedMs": 18604
+    },
+    {
+     "scenario": "combat",
+     "code": 0,
+     "elapsedMs": 19291
+    },
+    {
+     "scenario": "sightlines",
+     "code": 0,
+     "elapsedMs": 11795
+    },
+    {
+     "scenario": "density",
+     "code": 0,
+     "elapsedMs": 4963
+    },
+    {
+     "scenario": "context",
+     "code": 0,
+     "elapsedMs": 8163
+    },
+    {
+     "scenario": "hud",
+     "code": 0,
+     "elapsedMs": 5705
+    },
+    {
+     "scenario": "salvage",
+     "code": 0,
+     "elapsedMs": 13568
+    },
+    {
+     "scenario": "workshop",
+     "code": 0,
+     "elapsedMs": 8384
+    },
+    {
+     "scenario": "paints",
+     "code": 0,
+     "elapsedMs": 13654
+    },
+    {
+     "scenario": "records",
+     "code": 0,
+     "elapsedMs": 11588
+    },
+    {
+     "scenario": "fonts",
+     "code": 0,
+     "elapsedMs": 4024
+    },
+    {
+     "scenario": "audio",
+     "code": 0,
+     "elapsedMs": 36135
+    },
+    {
+     "scenario": "developer",
+     "code": 0,
+     "elapsedMs": 12367
+    },
+    {
+     "scenario": "projections",
+     "code": 0,
+     "elapsedMs": 6630
+    },
+    {
+     "scenario": "explore",
+     "code": 0,
+     "elapsedMs": 74768
+    },
+    {
+     "scenario": "rescue",
+     "code": 0,
+     "elapsedMs": 7329
+    },
+    {
+     "scenario": "features",
+     "code": 0,
+     "elapsedMs": 10043
+    },
+    {
+     "scenario": "tabs",
+     "code": 0,
+     "elapsedMs": 4429
+    },
+    {
+     "scenario": "restart",
+     "code": 0,
+     "elapsedMs": 4884
+    },
+    {
+     "scenario": "expedition",
+     "code": 0,
+     "elapsedMs": 51436
+    },
+    {
+     "scenario": "expedition --archive",
+     "code": 0,
+     "elapsedMs": 55653
+    },
+    {
+     "scenario": "livekit",
+     "code": 0,
+     "elapsedMs": 197304
+    }
+   ],
+   "elapsedMs": 616778,
+   "passed": 24,
+   "label": "full"
+  },
+  {
+   "suite": "echo",
+   "started": "2027-01-01T11:07:44.033Z",
+   "node": "v24.24.0",
+   "total": 16,
+   "checks": [
+    {
+     "scenario": "contact7",
+     "code": 0,
+     "elapsedMs": 5271
+    },
+    {
+     "scenario": "slow7",
+     "code": 0,
+     "elapsedMs": 2863
+    },
+    {
+     "scenario": "stereo7",
+     "code": 0,
+     "elapsedMs": 16432
+    },
+    {
+     "scenario": "instruments7",
+     "code": 0,
+     "elapsedMs": 8691
+    },
+    {
+     "scenario": "passageUi7",
+     "code": 0,
+     "elapsedMs": 3919
+    },
+    {
+     "scenario": "isolation7",
+     "code": 0,
+     "elapsedMs": 2938
+    },
+    {
+     "scenario": "watch7",
+     "code": 0,
+     "elapsedMs": 16084
+    },
+    {
+     "scenario": "rooms7",
+     "code": 0,
+     "elapsedMs": 17168
+    },
+    {
+     "scenario": "secrets7",
+     "code": 0,
+     "elapsedMs": 14973
+    },
+    {
+     "scenario": "paths7",
+     "code": 0,
+     "elapsedMs": 4990
+    },
+    {
+     "scenario": "commerce7",
+     "code": 1,
+     "elapsedMs": 6739
+    },
+    {
+     "scenario": "receipts7",
+     "code": 1,
+     "elapsedMs": 4119
+    },
+    {
+     "scenario": "prologue7",
+     "code": 0,
+     "elapsedMs": 17829
+    },
+    {
+     "scenario": "prologue7 --grid",
+     "code": 0,
+     "elapsedMs": 17061
+    },
+    {
+     "scenario": "prologue7 --marksman",
+     "code": 0,
+     "elapsedMs": 12702
+    },
+    {
+     "scenario": "returns7",
+     "code": 1,
+     "elapsedMs": 4259
+    }
+   ],
+   "elapsedMs": 156099,
+   "passed": 13,
+   "label": "echo"
+  },
+  {
+   "suite": "commerce8",
+   "started": "2027-01-01T11:12:32.034Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "commerce7",
+     "code": 0,
+     "elapsedMs": 8835
+    },
+    {
+     "scenario": "receipts7",
+     "code": 0,
+     "elapsedMs": 6606
+    }
+   ],
+   "elapsedMs": 15502,
+   "passed": 2,
+   "label": "commerce8"
+  },
+  {
+   "suite": "pin8",
+   "started": "2027-01-01T11:12:54.180Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "returns7",
+     "code": 0,
+     "elapsedMs": 6290
+    }
+   ],
+   "elapsedMs": 6343,
+   "passed": 1,
+   "label": "pin8"
+  },
+  {
+   "suite": "durability",
+   "started": "2027-01-01T11:10:27.300Z",
+   "node": "v24.24.0",
+   "total": 8,
+   "checks": [
+    {
+     "scenario": "quota7",
+     "code": 0,
+     "elapsedMs": 4737
+    },
+    {
+     "scenario": "lifecycle7",
+     "code": 0,
+     "elapsedMs": 7078
+    },
+    {
+     "scenario": "tabs",
+     "code": 0,
+     "elapsedMs": 3908
+    },
+    {
+     "scenario": "context",
+     "code": 0,
+     "elapsedMs": 7571
+    },
+    {
+     "scenario": "handover7",
+     "code": 0,
+     "elapsedMs": 63624
+    },
+    {
+     "scenario": "features",
+     "code": 0,
+     "elapsedMs": 11582
+    },
+    {
+     "scenario": "restart",
+     "code": 0,
+     "elapsedMs": 4988
+    },
+    {
+     "scenario": "cold-history",
+     "code": 0,
+     "elapsedMs": 12653
+    }
+   ],
+   "elapsedMs": 116211,
+   "passed": 8,
+   "label": "durability"
+  },
+  {
+   "suite": "transfer",
+   "started": "2027-01-01T11:05:00.306Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "handover",
+     "code": 0,
+     "elapsedMs": 32558
+    },
+    {
+     "scenario": "handover7",
+     "code": 0,
+     "elapsedMs": 59735
+    }
+   ],
+   "elapsedMs": 92342,
+   "passed": 2,
+   "label": "transfer"
+  },
+  {
+   "suite": "migration8",
+   "started": "2027-01-01T11:03:53.583Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "handover8",
+     "code": 0,
+     "elapsedMs": 59876
+    }
+   ],
+   "elapsedMs": 59923,
+   "passed": 1,
+   "label": "migration8"
+  },
+  {
+   "suite": "uiAudit8",
+   "started": "2027-01-01T11:06:48.643Z",
+   "node": "v24.24.0",
+   "total": 5,
+   "checks": [
+    {
+     "scenario": "fonts",
+     "code": 0,
+     "elapsedMs": 3786
+    },
+    {
+     "scenario": "hangar",
+     "code": 0,
+     "elapsedMs": 18041
+    },
+    {
+     "scenario": "screens",
+     "code": 0,
+     "elapsedMs": 18948
+    },
+    {
+     "scenario": "proof7",
+     "code": 0,
+     "elapsedMs": 4920
+    },
+    {
+     "scenario": "proof7 --file",
+     "code": 0,
+     "elapsedMs": 4317
+    }
+   ],
+   "elapsedMs": 50067,
+   "passed": 5,
+   "label": "uiAudit8b"
+  },
+  {
+   "suite": "notices8",
+   "started": "2027-01-01T11:06:38.693Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "notice8",
+     "code": 0,
+     "elapsedMs": 4794
+    },
+    {
+     "scenario": "cards8",
+     "code": 0,
+     "elapsedMs": 8829
+    }
+   ],
+   "elapsedMs": 13679,
+   "passed": 2,
+   "label": "notices8"
+  },
+  {
+   "suite": "duty8",
+   "started": "2027-01-01T11:10:52.169Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "duty8",
+     "code": 0,
+     "elapsedMs": 13438
+    },
+    {
+     "scenario": "briefing",
+     "code": 0,
+     "elapsedMs": 17228
+    }
+   ],
+   "elapsedMs": 30720,
+   "passed": 2,
+   "label": "duty8"
+  },
+  {
+   "suite": "screens8",
+   "started": "2027-01-01T11:25:28.588Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "screens8",
+     "code": 0,
+     "elapsedMs": 46736
+    }
+   ],
+   "elapsedMs": 46810,
+   "passed": 1,
+   "label": "screens-final"
+  },
+  {
+   "suite": "gallery8",
+   "started": "2027-01-01T11:26:15.521Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "screens8 --verify",
+     "code": 0,
+     "elapsedMs": 6224
+    }
+   ],
+   "elapsedMs": 6285,
+   "passed": 1,
+   "label": "gallery-final"
+  },
+  {
+   "suite": "proof8",
+   "started": "2027-01-01T11:17:16.902Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "proof8",
+     "code": 0,
+     "elapsedMs": 7581
+    },
+    {
+     "scenario": "proof8 --file",
+     "code": 0,
+     "elapsedMs": 5596
+    }
+   ],
+   "elapsedMs": 13245,
+   "passed": 2,
+   "label": "proof8fixed"
+  },
+  {
+   "suite": "fieldbook",
+   "started": "2027-01-01T11:01:32.234Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "fieldbook",
+     "code": 0,
+     "elapsedMs": 25901
+    },
+    {
+     "scenario": "fieldbook --file",
+     "code": 0,
+     "elapsedMs": 22105
+    }
+   ],
+   "elapsedMs": 48060,
+   "passed": 2,
+   "label": "fieldbook"
+  },
+  {
+   "suite": "gameplay",
+   "started": "2027-01-01T11:17:09.221Z",
+   "node": "v24.24.0",
+   "total": 6,
+   "checks": [
+    {
+     "scenario": "contour",
+     "code": 0,
+     "elapsedMs": 8640
+    },
+    {
+     "scenario": "briefing",
+     "code": 0,
+     "elapsedMs": 15695
+    },
+    {
+     "scenario": "market",
+     "code": 0,
+     "elapsedMs": 9380
+    },
+    {
+     "scenario": "practice",
+     "code": 0,
+     "elapsedMs": 32720
+    },
+    {
+     "scenario": "depots",
+     "code": 0,
+     "elapsedMs": 28902
+    },
+    {
+     "scenario": "threats",
+     "code": 1,
+     "elapsedMs": 14273
+    }
+   ],
+   "elapsedMs": 109657,
+   "passed": 5,
+   "label": "gameplay"
+  },
+  {
+   "suite": "threats8",
+   "started": "2027-01-01T11:20:16.021Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "threats",
+     "code": 0,
+     "elapsedMs": 14725
+    }
+   ],
+   "elapsedMs": 14778,
+   "passed": 1,
+   "label": "threats8"
+  },
+  {
+   "suite": "specialists8",
+   "started": "2027-01-01T11:24:04.001Z",
+   "node": "v24.24.0",
+   "total": 3,
+   "checks": [
+    {
+     "scenario": "livekit --specialists",
+     "code": 1,
+     "elapsedMs": 77348
+    },
+    {
+     "scenario": "fieldbook",
+     "code": 0,
+     "elapsedMs": 25744
+    },
+    {
+     "scenario": "fieldbook --file",
+     "code": 0,
+     "elapsedMs": 23036
+    }
+   ],
+   "elapsedMs": 126185,
+   "passed": 2,
+   "label": "specialists8"
+  },
+  {
+   "suite": "specialists8",
+   "started": "2027-01-01T11:25:53.578Z",
+   "node": "v24.24.0",
+   "total": 3,
+   "checks": [
+    {
+     "scenario": "livekit --specialists",
+     "code": 0,
+     "elapsedMs": 74428
+    },
+    {
+     "scenario": "fieldbook",
+     "code": 0,
+     "elapsedMs": 26111
+    },
+    {
+     "scenario": "fieldbook --file",
+     "code": 0,
+     "elapsedMs": 23446
+    }
+   ],
+   "elapsedMs": 124059,
+   "passed": 3,
+   "label": "specialists8b"
+  },
+  {
+   "suite": "lessons",
+   "started": "2027-01-01T11:18:58.908Z",
+   "node": "v24.24.0",
+   "total": 6,
+   "checks": [
+    {
+     "scenario": "missions5",
+     "code": 0,
+     "elapsedMs": 136495
+    },
+    {
+     "scenario": "missions5 deadline split",
+     "code": 0,
+     "elapsedMs": 93588
+    },
+    {
+     "scenario": "missions5 --route",
+     "code": 0,
+     "elapsedMs": 61098
+    },
+    {
+     "scenario": "missions5 --route --alternate",
+     "code": 0,
+     "elapsedMs": 57001
+    },
+    {
+     "scenario": "threats-route",
+     "code": 0,
+     "elapsedMs": 68163
+    },
+    {
+     "scenario": "threats-route --petals",
+     "code": 0,
+     "elapsedMs": 30235
+    }
+   ],
+   "elapsedMs": 446627,
+   "passed": 6,
+   "label": "lessons"
+  },
+  {
+   "suite": "campaign8",
+   "started": "2027-01-01T11:26:25.568Z",
+   "node": "v24.24.0",
+   "total": 4,
+   "checks": [
+    {
+     "scenario": "finals",
+     "code": 0,
+     "elapsedMs": 5186
+    },
+    {
+     "scenario": "campaign5",
+     "code": 1,
+     "elapsedMs": 103665
+    },
+    {
+     "scenario": "expedition --cold",
+     "code": 0,
+     "elapsedMs": 54350
+    },
+    {
+     "scenario": "expedition --archive --cold",
+     "code": 0,
+     "elapsedMs": 58441
+    }
+   ],
+   "elapsedMs": 221693,
+   "passed": 3,
+   "label": "campaign8"
+  },
+  {
+   "suite": "equal8",
+   "started": "2027-01-01T11:31:01.310Z",
+   "node": "v24.24.0",
+   "total": 4,
+   "checks": [
+    {
+     "scenario": "crowd7",
+     "code": 0,
+     "elapsedMs": 26412
+    },
+    {
+     "scenario": "airtight",
+     "code": 0,
+     "elapsedMs": 43807
+    },
+    {
+     "scenario": "hitch7",
+     "code": 0,
+     "elapsedMs": 133569
+    },
+    {
+     "scenario": "boot6",
+     "code": 0,
+     "elapsedMs": 5056
+    }
+   ],
+   "elapsedMs": 208893,
+   "passed": 4,
+   "label": "7-equal8"
+  },
+  {
+   "suite": "equal8",
+   "started": "2027-01-01T11:34:30.312Z",
+   "node": "v24.24.0",
+   "total": 4,
+   "checks": [
+    {
+     "scenario": "crowd7",
+     "code": 0,
+     "elapsedMs": 26409
+    },
+    {
+     "scenario": "airtight",
+     "code": 0,
+     "elapsedMs": 43699
+    },
+    {
+     "scenario": "hitch7",
+     "code": 0,
+     "elapsedMs": 133663
+    },
+    {
+     "scenario": "boot6",
+     "code": 0,
+     "elapsedMs": 5034
+    }
+   ],
+   "elapsedMs": 208853,
+   "passed": 4,
+   "label": "8-equal8"
+  },
+  {
+   "suite": "peak8",
+   "started": "2027-01-01T11:37:59.257Z",
+   "node": "v24.24.0",
+   "total": 4,
+   "checks": [
+    {
+     "scenario": "peak8",
+     "code": 0,
+     "elapsedMs": 54261
+    },
+    {
+     "scenario": "wave8",
+     "code": 0,
+     "elapsedMs": 26468
+    },
+    {
+     "scenario": "panel8",
+     "code": 0,
+     "elapsedMs": 16212
+    },
+    {
+     "scenario": "returns6",
+     "code": 0,
+     "elapsedMs": 3141
+    }
+   ],
+   "elapsedMs": 100130,
+   "passed": 4,
+   "label": "8-peak8"
+  },
+  {
+   "suite": "campaigns",
+   "started": "2027-01-01T11:29:01.705Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "campaign5",
+     "code": 0,
+     "elapsedMs": 110117
+    }
+   ],
+   "elapsedMs": 110176,
+   "passed": 1,
+   "label": "branch8"
+  },
+  {
+   "suite": "tick8",
+   "started": "2027-01-01T11:39:41.102Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "tick8",
+     "code": 0,
+     "elapsedMs": 4655
+    }
+   ],
+   "elapsedMs": 4701,
+   "passed": 1,
+   "label": "8A-tick8"
+  },
+  {
+   "suite": "tick8",
+   "started": "2027-01-01T11:39:45.972Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "tick8",
+     "code": 0,
+     "elapsedMs": 3078
+    }
+   ],
+   "elapsedMs": 3123,
+   "passed": 1,
+   "label": "8B-tick8"
+  },
+  {
+   "suite": "pace8",
+   "started": "2027-01-01T11:39:49.245Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "crowd7",
+     "code": 0,
+     "elapsedMs": 14797
+    },
+    {
+     "scenario": "airtight",
+     "code": 0,
+     "elapsedMs": 43530
+    }
+   ],
+   "elapsedMs": 58374,
+   "passed": 2,
+   "label": "7-pace8"
+  },
+  {
+   "suite": "pace8",
+   "started": "2027-01-01T11:40:47.704Z",
+   "node": "v24.24.0",
+   "total": 2,
+   "checks": [
+    {
+     "scenario": "crowd7",
+     "code": 0,
+     "elapsedMs": 14882
+    },
+    {
+     "scenario": "airtight",
+     "code": 0,
+     "elapsedMs": 43570
+    }
+   ],
+   "elapsedMs": 58498,
+   "passed": 2,
+   "label": "8-pace8"
+  },
+  {
+   "suite": "rush8",
+   "started": "2027-01-01T11:41:46.341Z",
+   "node": "v24.24.0",
+   "total": 3,
+   "checks": [
+    {
+     "scenario": "peak8",
+     "code": 0,
+     "elapsedMs": 28171
+    },
+    {
+     "scenario": "wave8",
+     "code": 0,
+     "elapsedMs": 14829
+    },
+    {
+     "scenario": "panel8",
+     "code": 0,
+     "elapsedMs": 9694
+    }
+   ],
+   "elapsedMs": 52739,
+   "passed": 3,
+   "label": "8-rush8"
+  },
+  {
+   "suite": "buffers8",
+   "started": "2027-01-01T11:42:42.520Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "buffers8",
+     "code": 0,
+     "elapsedMs": 11047
+    }
+   ],
+   "elapsedMs": 11095,
+   "passed": 1,
+   "label": "8-buffers8"
+  },
+  {
+   "suite": "buffers8",
+   "started": "2027-01-01T11:42:53.714Z",
+   "node": "v24.24.0",
+   "total": 1,
+   "checks": [
+    {
+     "scenario": "buffers8",
+     "code": 0,
+     "elapsedMs": 11077
+    }
+   ],
+   "elapsedMs": 11123,
+   "passed": 1,
+   "label": "7-buffers8"
+  }
+ ]
+}

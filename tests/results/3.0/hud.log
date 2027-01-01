@@ -1,0 +1,12 @@
+1440 810 {"cases":198,"errors":[]}
+960 620 {"cases":198,"errors":[]}
+2150 900 {"cases":198,"errors":[]}
+plasma {"frames":85,"dense":40,"max":6,"labels":155,"crit":46,"bad":0}
+frame [ 3.0666666666666607, 3.950000000000011, 1 ]
+blade {"frames":184,"dense":116,"max":4,"labels":334,"crit":76,"bad":0}
+frame [ 4.266666666666657, 2.750000000000015, 1 ]
+arc {"frames":111,"dense":69,"max":5,"labels":212,"crit":36,"bad":0}
+frame [ 5.783333333333318, 1.2333333333333538, 1 ]
+scatter {"frames":184,"dense":84,"max":3,"labels":287,"crit":97,"bad":0}
+frame [ 3.599999999999992, 3.4166666666666794, 1 ]
+PASS controls, costs, rapid hits, reduced motion and chief warnings

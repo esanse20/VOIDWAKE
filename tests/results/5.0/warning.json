@@ -1,0 +1,157 @@
+[
+ {
+  "name": "base",
+  "step": "start",
+  "data": {
+   "k": 2368,
+   "t": 36.81666666666586,
+   "hp": 11.679999999999996,
+   "perfect": 6,
+   "shots": 136,
+   "wind": 0.8266666666666664,
+   "phase": 3,
+   "salvo": 9,
+   "text": "Залп в упор   /   Рывок за спину",
+   "shown": true
+  }
+ },
+ {
+  "name": "base",
+  "step": "last",
+  "data": {
+   "k": 2415,
+   "t": 37.54999999999915,
+   "hp": 11.679999999999996,
+   "perfect": 6,
+   "shots": 140,
+   "wind": 0.09333333333333221,
+   "phase": 3,
+   "salvo": 9,
+   "text": "Залп в упор   /   Рывок за спину",
+   "shown": true
+  }
+ },
+ {
+  "name": "base",
+  "step": "release",
+  "data": {
+   "k": 2421,
+   "t": 37.649999999999146,
+   "hp": 0,
+   "perfect": 6,
+   "shots": 140,
+   "wind": 0,
+   "phase": 3,
+   "text": "",
+   "shown": true
+  }
+ },
+ {
+  "name": "base",
+  "step": "after",
+  "data": {
+   "k": 2434,
+   "t": 37.8166666666658,
+   "hp": 0,
+   "perfect": 6,
+   "shots": 140,
+   "wind": 0,
+   "phase": 3,
+   "text": "",
+   "shown": true
+  }
+ },
+ {
+  "name": "base",
+  "step": "end",
+  "data": {
+   "k": 2498,
+   "t": 38.88333333333241,
+   "hp": 0,
+   "perfect": 6,
+   "done": "death",
+   "shots": 140,
+   "wind": 0,
+   "phase": 3,
+   "text": "",
+   "shown": true
+  }
+ },
+ {
+  "name": "counter",
+  "step": "start",
+  "data": {
+   "k": 2368,
+   "t": 36.81666666666586,
+   "hp": 11.679999999999996,
+   "perfect": 6,
+   "shots": 136,
+   "wind": 0.8266666666666664,
+   "phase": 3,
+   "salvo": 9,
+   "text": "Залп в упор   /   Рывок за спину",
+   "shown": true
+  }
+ },
+ {
+  "name": "counter",
+  "step": "last",
+  "data": {
+   "k": 2415,
+   "t": 37.54999999999915,
+   "hp": 11.679999999999996,
+   "perfect": 6,
+   "shots": 140,
+   "wind": 0.09333333333333221,
+   "phase": 3,
+   "salvo": 9,
+   "text": "Залп в упор   /   Рывок за спину",
+   "shown": true
+  }
+ },
+ {
+  "name": "counter",
+  "step": "release",
+  "data": {
+   "k": 2421,
+   "t": 37.649999999999146,
+   "hp": 11.679999999999996,
+   "perfect": 7,
+   "shots": 140,
+   "wind": 0,
+   "phase": 3,
+   "text": "",
+   "shown": true
+  }
+ },
+ {
+  "name": "counter",
+  "step": "after",
+  "data": {
+   "k": 2434,
+   "t": 37.8666666666658,
+   "hp": 11.679999999999996,
+   "perfect": 7,
+   "shots": 141,
+   "wind": 0,
+   "phase": 3,
+   "text": "",
+   "shown": true
+  }
+ },
+ {
+  "name": "counter",
+  "step": "end",
+  "data": {
+   "k": 2498,
+   "t": 38.816666666665746,
+   "hp": 11.679999999999996,
+   "perfect": 7,
+   "shots": 145,
+   "wind": 0,
+   "phase": 3,
+   "text": "",
+   "shown": false
+  }
+ }
+]

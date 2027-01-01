@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDWAKE 4.0 · Итоги выпуска</title>
+<link rel="icon" href="assets/sigil.svg">
+<style>
+@font-face{font-family:Orbit;src:url(fonts/VOIDGLYPH.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Deck;src:url(fonts/VOIDGLYPH-UI.woff2) format('woff2');font-display:swap}
+:root{color-scheme:dark;--base:#071016;--cream:#fff5e3;--dim:#b3c5cd;--ice:#87e8da;--line:#30404a;--orange:#ffa967;--width:min(1300px,86vw)}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;background:var(--base);color:var(--cream);font:17px/1.53 Deck,system-ui,sans-serif}
+h1,h2,h3,p,figure,dl,dd,ol,ul{margin:0}
+a{color:inherit;text-decoration:none}
+button{color:inherit;font:inherit;cursor:pointer;background:none;border:0;padding:0;text-align:left}
+:focus-visible{outline:2px solid white;outline-offset:4px}
+a:hover,button:hover{color:var(--orange)}
+.wrap{width:var(--width);margin-inline:auto}
+header{border-bottom:1px solid var(--line);background:#060d12}
+nav,.brand,footer .wrap,.navlinks,.jump,.head,.switch,.rating,.reportlinks{display:flex;align-items:center}
+nav,footer .wrap,.head,.rating,.reportlinks{justify-content:space-between}
+nav{min-height:74px;gap:15px}
+.brand{gap:12px;color:var(--orange);font:20px/1 Orbit,sans-serif}
+.brand>img{width:158px}
+.navlinks{gap:clamp(16px,2.4vw,36px);font-size:16px}
+.link{color:var(--ice);box-shadow:inset 0 -1px #558481;padding-bottom:3px}
+.link:hover{box-shadow:inset 0 -1px currentColor}
+.lead{isolation:isolate;position:relative;overflow:hidden;background:#050d12}
+.poster,.lead:after{position:absolute;inset:0;z-index:-1}
+.poster{width:100%;height:100%;object-fit:cover;object-position:70% 40%}
+.lead:after{content:'';background:linear-gradient(90deg,rgba(5,12,16,.99),rgba(4,11,15,.9) 22%,rgba(5,13,16,.37) 50%,transparent 73%),linear-gradient(0deg,#071016 0%,transparent 26%)}
+.lead .wrap{padding:clamp(68px,7vw,114px) 0 clamp(80px,7vw,136px)}
+.kicker{font:14px/1.5 Orbit,sans-serif;letter-spacing:.13em;text-transform:uppercase;color:var(--orange);display:flex;gap:16px;align-items:center}
+.kicker:before{content:'';display:inline-block;width:31px;height:2px;background:currentColor}
+h1,h2{font:400 clamp(34px,4vw,64px)/1.08 Orbit,sans-serif;letter-spacing:-.03em}
+h1{font-size:clamp(54px,6.35vw,103px);margin:24px 0}
+.lead p{max-width:455px;width:46%;font-size:clamp(17px,1.3vw,21px);line-height:1.55;color:#dfebec}
+.jump{gap:26px;margin-top:35px;flex-wrap:wrap}
+.cta{display:inline-flex;align-items:center;justify-content:space-between;background:#ffad67;color:#121719;font:18px/1.25 Orbit,sans-serif;padding:16px 21px;gap:29px;clip-path:polygon(0 0,100% 0,100% calc(100% - 13px),calc(100% - 13px) 100%,0 100%)}
+.cta:hover,.cta:focus-visible{color:black;background:#ffe4b2}
+.cta svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.8}
+.numbers{display:grid;grid-template-columns:repeat(4,1fr);padding-block:27px 31px;border-block:1px solid var(--line)}
+.numbers div+div{border-left:1px solid var(--line);padding-left:clamp(14px,2.7vw,40px)}
+.numbers b{font:clamp(30px,3vw,46px)/1.12 Orbit,sans-serif;color:var(--cream)}
+.numbers span{display:block;color:var(--dim);margin-top:5px;font-size:16px}
+article{margin-block:clamp(60px,6.5vw,110px)}
+.head{gap:20px;align-items:flex-end;margin-bottom:32px}
+h2{font-size:clamp(36px,3.8vw,60px);margin-top:12px}
+h3{font:clamp(22px,1.85vw,30px)/1.32 Orbit,sans-serif}
+.sub{color:var(--dim);font-size:16px;max-width:380px}
+.where{display:grid;grid-template-columns:28% 1fr;border-top:1px solid var(--line);align-items:start;gap:36px;padding-top:22px}
+.list button{display:flex;width:100%;gap:16px;align-items:center;padding:17px 9px;border-bottom:1px solid var(--line);color:#c3d5de;font:clamp(16px,1.35vw,21px)/1.32 Orbit,sans-serif}
+.list button span{font:15px Deck,monospace;color:#99b2bf}
+.list button[aria-pressed=true],.list button[aria-pressed=true] span{color:var(--orange)}
+.list button[aria-pressed=true]{border-bottom-color:currentColor;background:linear-gradient(90deg,#ff994619,transparent)}
+.list button:not([aria-pressed=true]):hover{color:white;background:#162631}
+.hint{font-size:15px;margin-top:27px;color:var(--dim);max-width:275px}
+.frame{display:block;position:relative;background:#102732}
+.frame img,.scene img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain}
+.frame:hover,.scene:hover img{outline:1px solid var(--orange)}
+figcaption{display:grid;grid-template-columns:1fr auto;gap:20px;align-items:start;margin-top:17px}
+figcaption p{max-width:550px;color:#d9e8ea}
+.switch{border:1px solid #53656c;align-self:start}
+.switch button{padding:8px 15px;min-height:40px;text-align:center;color:#e3edef;white-space:nowrap;font-size:16px}
+.switch button[aria-pressed=true]{background:var(--cream);color:#061319}
+.switch button:not([aria-pressed=true]):hover{background:#283941;color:#fff}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:64px}
+.scene small,.label{color:var(--orange);font:14px/1.4 Deck,monospace;letter-spacing:.08em;text-transform:uppercase}
+.scene small{margin:20px 0 7px;display:block}
+.scene strong{display:block;font:clamp(19px,1.65vw,27px)/1.3 Orbit,sans-serif}
+.scene p{color:var(--dim);font-size:16px;margin-top:9px}
+.band{border-block:1px solid #29414d;background:linear-gradient(110deg,#0e242e,#0b1720)}
+.band article{margin-block:0;padding-block:clamp(48px,5vw,83px)}
+.reportlinks{gap:24px;flex-wrap:wrap;margin-top:28px}
+.reportlinks .sub{max-width:675px}
+.readout{display:grid;grid-template-columns:1fr 1fr;gap:5%;border-block:1px solid #45606d;padding-block:31px}
+.rating{gap:12px}
+.rating+.rating{margin-top:16px}
+.rating dt{color:#d2e3eb;font-size:16px}
+.rating dd{color:var(--ice);font:21px/1.2 Orbit,sans-serif;text-align:right}
+.speed p{color:#d7e4ea;font-size:16px;margin-top:19px}
+#sceneName{margin-bottom:20px}
+.bar{margin-top:16px;display:grid;grid-template-columns:32px 1fr 79px;align-items:center;gap:12px}
+.bar>i{background:#253f4c;display:block;height:13px}
+.bar b{height:100%;display:block;background:#aac2cf}
+.bar.new b{background:var(--ice)}
+.bar.new{color:var(--ice)}
+.bar>output{text-align:right;font-size:16px}
+.bar strong{font:17px Orbit,sans-serif}
+.history{margin-top:42px}
+.charthead{margin-bottom:20px}
+.timelineTools{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.timelineTools .switch{align-self:auto}
+#storyNote{color:var(--dim);margin-top:15px;font-size:16px;max-width:855px}
+@media(max-width:600px){
+ .timelineTools .switch button{padding-inline:10px;font-size:15px}
+}
+.charthead{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.jumpMax{display:flex;gap:12px;flex-wrap:wrap}
+.jumpMax button{color:var(--ice);background:#102830;border:1px solid #40636d;padding:7px 13px;font-size:15px;min-height:40px}
+.jumpMax button:hover{border-color:var(--ice)}
+.jumpMax button:disabled{opacity:.5;cursor:default}
+.yticks{position:relative;display:grid;grid-template-columns:58px 1fr;height:147px;margin:32px 0 0}
+.ticklabels{color:var(--dim);font-size:14px;position:relative}
+.ticklabels span{position:absolute;right:9px;white-space:nowrap;transform:translateY(50%)}
+#plot{display:flex;touch-action:pan-y;cursor:crosshair;align-items:flex-end;position:relative;gap:clamp(0px,.18vw,3px);border-block:1px solid #45606d}
+#plot i{flex:1;background:#65bbae;pointer-events:none;position:relative;min-height:1px}
+#plot .mid{background:#ffca87}
+#plot .slow{background:#fb9250}
+#plot .on{background:#fffaf0;outline:1px solid #fffaf0}
+#plot .line{height:1px;left:0;right:0;border-bottom:1px dashed #829eac83;position:absolute;pointer-events:none}
+#needle{pointer-events:none;position:absolute;width:1px;top:-3px;bottom:-3px;background:white;z-index:1}
+#needle:before{content:'';position:absolute;top:-6px;left:-5px;border:5px solid transparent;border-top:6px solid white}
+.scrub{margin:0 0 20px 58px}
+.scrub input{margin:0;width:100%;height:30px;cursor:pointer;accent-color:var(--ice);vertical-align:middle}
+.scrub .axis{display:flex;justify-content:space-between;color:var(--dim);font:13px Deck,monospace}
+#probe{border-block:1px solid #45606d;padding-block:19px;display:grid;gap:16px;grid-template-columns:auto 1fr auto auto auto;align-items:center}
+#probe b,#probe small{display:block}
+#probe small{color:#bad0d8;font-size:14px;line-height:1.55}
+#probe b{font:18px/1.35 Orbit,sans-serif}
+#serial{color:var(--orange);font:25px Orbit,sans-serif;padding-right:6px}
+#probe>div:nth-child(n+3){text-align:right;padding-left:clamp(10px,2.4vw,36px);border-left:1px solid #36515e}
+#probe .reading b{color:var(--ice)}
+@media(max-width:910px){
+ #probe{grid-template-columns:repeat(3,1fr);row-gap:15px}
+ #probe>div:nth-child(2){grid-column:span 2}
+ #probe>div:nth-child(n+3){padding-left:0;border-left:none;text-align:left}
+ #serial{font-size:23px}
+}
+@media(max-width:500px){
+ .yticks{grid-template-columns:46px 1fr;height:115px}
+ .ticklabels{font-size:12px}
+ .scrub{margin-left:46px}
+ #plot{gap:0}
+ #probe{gap:9px}
+ #probe b{font-size:15px}
+ #probe small{font-size:13px}
+ #serial{font-size:18px}
+ .jumpMax{gap:10px}
+ .jumpMax button{padding-inline:10px}
+}
+.run{display:grid;grid-template-columns:1fr 1.16fr;gap:7%;align-items:center}
+.run img{width:100%;display:block}
+.run p{color:#ccdae0;margin:20px 0}
+.run h2{font-size:clamp(31px,3.15vw,50px)}
+.run .link{display:inline-block;margin-top:4px}
+.notes,.sources{border-top:1px solid var(--line);padding-top:38px;display:grid;grid-template-columns:1fr 2.1fr;gap:35px}
+.notes ul{padding-left:18px}
+.notes li{margin-bottom:11px;color:#d1dce0}
+.notes li::marker{color:var(--orange)}
+.sources{margin-top:32px}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}
+.docs a{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:12px 0;gap:10px}
+.docs a::after{content:'↗';font-family:system-ui,sans-serif;color:var(--orange)}
+footer{border-top:1px solid var(--line);color:var(--dim)}
+footer .wrap{padding-block:31px;gap:28px;font-size:15px}
+footer .brand img{width:115px}
+footer p{max-width:520px}
+@media(min-width:1900px){
+ .lead .wrap{padding-block:140px}.poster{width:1800px;margin:auto}.lead:after{background:linear-gradient(to right,#071016 calc(50% - 900px),transparent calc(50% + 50px),transparent calc(50% + 700px),#071016 calc(50% + 901px)),linear-gradient(0deg,#071016,transparent 28%)}
+}
+@media(max-width:1050px){
+ :root{--width:90vw}
+ .lead:after{background:linear-gradient(90deg,#071016 2%,#061015db 35%,transparent 76%),linear-gradient(0deg,#071016,transparent 30%)}
+ .where{gap:22px}
+ .head{align-items:flex-start;flex-direction:column;gap:14px}
+ .head .sub{max-width:560px}
+ .list button{gap:11px;padding:13px 6px}
+ .readout{gap:3%}
+ .hint{font-size:14px;margin-top:17px}
+}
+@media(max-width:800px){
+ .navlinks a:nth-child(2){display:none}
+ .lead p{width:66%}
+ .jump{gap:15px}
+ .where,.run,.notes,.sources,.readout{grid-template-columns:1fr;gap:26px}
+ .list{display:flex;gap:6px;flex-wrap:wrap;padding-block:4px 10px}
+ .list button{flex:none;width:auto;padding:10px;font-size:16px}
+ .hint{display:none}
+ .where{gap:13px;padding-top:10px}
+ .run{align-items:start}
+ .trio{grid-template-columns:1fr;gap:30px}
+ .scene{display:grid;grid-template-columns:48% 1fr;gap:18px;align-items:center}
+ .scene small{margin-top:0}
+ .numbers{grid-template-columns:1fr 1fr;row-gap:25px;padding-block:22px}
+ .numbers div:nth-child(3){padding-left:0;border-left:0}
+ .numbers b{font-size:33px}
+ .numbers span{display:block;font-size:15px}
+ .stats{border-top:1px solid #45606d;padding-top:26px}
+ .switch{flex-wrap:wrap}
+ .docs{gap:0 28px}
+}
+@media(max-width:600px){
+ .list button{gap:7px;padding:8px 7px;font-size:15px;min-height:43px}
+ .list button span{font-size:13px}
+ body{font-size:16px}
+ nav{min-height:65px}
+ .navlinks a:not(:last-child),footer .brand{display:none}
+ .brand>img{width:125px}
+ .brand{gap:8px;font-size:16px}
+ .navlinks{font-size:15px}
+ .poster{height:66vw;object-position:right top}
+ .lead:after{background:linear-gradient(180deg,transparent 9vw,#071016 63vw)}
+ .lead .wrap{padding:43vw 0 40px}
+ .lead p{width:100%;font-size:17px}
+ h1{font-size:clamp(39px,10.2vw,58px);margin-block:17px}
+ .kicker{font-size:12px;gap:10px}
+ .jump{margin-top:25px;gap:20px;align-items:flex-start;flex-direction:column}
+ .numbers div{padding-right:7px}
+ .scene{display:block}
+ .scene small{margin-top:17px}
+ figcaption{grid-template-columns:1fr;gap:16px}
+ figcaption .switch{grid-row:1;width:max-content}
+ .switch button{padding:9px 13px;min-height:42px}
+ .reportlinks{gap:17px}
+ .docs{grid-template-columns:1fr}
+ .readout{padding-block:23px}
+ .rating dt{max-width:70%}
+ .rating dd{font-size:19px}
+ footer .wrap{align-items:flex-start;flex-direction:column;gap:18px}
+}
+@media print{
+ .poster,.lead:after,.jump,.switch,.navlinks,.docs a::after{display:none}
+ .lead .wrap{padding:24px 0}
+ body,.band,header,.lead{background:white;color:black}
+ body *{color:black!important}
+ .trio,.run,.readout,figure{break-inside:avoid}
+ .lead p{width:100%}
+}
+</style>
+</head>
+<body id="top">
+<header>
+<nav class="wrap" aria-label="Разделы отчёта">
+ <a class="brand" href="#top"><img src="assets/wordmark.svg" alt="VOIDWAKE">4.0</a>
+ <div class="navlinks"><a href="#decks">Секторы</a><a href="#timing">Скорость</a><a href="#checks">Проверки</a><a href="#sources">Материалы</a></div>
+</nav>
+</header>
+<main>
+<section class="lead">
+ <img class="poster" src="assets/art/porthole.png" alt="">
+ <div class="wrap">
+  <div class="kicker">Последний горизонт · 4.0</div>
+  <h1>За пределами<br>чёрного неба</h1>
+  <p>Пять секторов станции «Эос» в двух версиях игры. Сравните скафандры, палубы и бои в одинаковых условиях.</p>
+  <div class="jump"><a class="cta" href="gallery/index.html">Смотреть сравнения<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 10H18M11 3L18 10L11 17"/></svg></a>
+  <a class="link" href="#play">Как запустить</a></div>
+ </div>
+</section>
+<div class="wrap">
+ <div class="numbers" aria-label="Состав галереи">
+  <div><b>60</b><span>пар кадров</span></div><div><b>42</b><span>совмещённых ракурса</span></div>
+  <div><b>15</b><span>контактных листов</span></div><div><b>4</b><span>видео без звука</span></div>
+ </div>
+ <article id="decks">
+  <div class="head"><div><div class="kicker">01 · Палубы</div><h2>Путь по станции</h2></div>
+  <p class="sub">Смените сектор и переключайте версии под снимком. Камера, положение героя и код маршрута совпадают.</p></div>
+  <div class="where">
+   <div><div class="list" id="list" role="group" aria-label="Сектор">
+    <button aria-pressed="true"><span>01</span>Карантин</button>
+    <button aria-pressed="false"><span>02</span>Подлёдная станция</button>
+    <button aria-pressed="false"><span>03</span>Сад прилива</button>
+    <button aria-pressed="false"><span>04</span>Мёртвый мегакомплекс</button>
+    <button aria-pressed="false"><span>05</span>За гранью</button>
+   </div><p class="hint">Нажмите на кадр, чтобы открыть его в галерее с ползунком. Клавиша C в галерее возвращает исходный ракурс версии 3.0.</p></div>
+   <figure>
+    <a class="frame" id="frame" href="gallery/index.html#0-battle-hall"><img id="shot" src="gallery/frames/0-battle-hall-40.webp" alt="Карантин · 4.0"></a>
+    <figcaption>
+     <p id="legend" aria-live="polite">На стыках керамики видны следы износа. У края пролёта белая разметка отделяет настил от пустоты.</p>
+     <div class="switch" id="version" role="group" aria-label="Версия на снимке"><button aria-pressed="false">3.0</button><button aria-pressed="true">4.0</button></div>
+    </figcaption>
+   </figure>
+  </div>
+  <div class="trio">
+   <a class="scene" href="gallery/index.html#suit-2"><img src="gallery/frames/suit-2-40.webp" alt="Скафандр Титана в ангаре"><div><small>Экипаж</small><strong>Шесть скафандров</strong><p>У Титана тяжёлые плечи и короткий визор. Положение кистей меняется вместе с оружием.</p></div></a>
+   <a class="scene" href="gallery/index.html#boss-1"><img src="gallery/frames/boss-1-40.webp" alt="Второй страж и ледяные лепестки"><div><small>Обитатели</small><strong>16 видов и пять стражей</strong><p>У Матери туманности ледяные пластины расходятся вокруг светящегося ядра.</p></div></a>
+   <a class="scene" href="gallery/index.html#watch-hammer"><img src="gallery/frames/storm-3-40.webp" alt="Удары стража в горячем цехе"><div><small>Бой</small><strong>11 видов оружия</strong><p>В ролике с молотом проследите за хватом, переносом веса и постановкой ног после удара.</p></div></a>
+  </div>
+ </article>
+</div>
+<div class="band">
+ <article class="wrap" id="timing">
+  <div class="head">
+   <div><div class="kicker">02 · Apple M3</div><h2>Время кадра</h2></div>
+   <div class="switch" id="metric" role="group" aria-label="Показатель диаграммы">
+    <button aria-pressed="true">Вход</button><button aria-pressed="false">Рендер</button><button aria-pressed="false">Память</button>
+   </div>
+  </div>
+  <div class="readout">
+   <div class="speed" aria-live="polite">
+    <h3 id="sceneName">До первой отрисовки</h3>
+    <div class="bar"><strong>3.0</strong><i><b></b></i><output></output></div>
+    <div class="bar new"><strong>4.0</strong><i><b></b></i><output></output></div>
+    <p id="note"></p>
+   </div>
+   <dl class="stats">
+    <div class="rating"><dt>Стенд · 101 отсек</dt><dd>20 мин 11 с</dd></div>
+    <div class="rating"><dt>Средняя частота</dt><dd>59,94 FPS</dd></div>
+    <div class="rating"><dt>Наибольший p95 по отсекам</dt><dd>16,8 мс</dd></div>
+    <div class="rating"><dt>Наибольший интервал</dt><dd>200,0 мс</dd></div>
+    <div class="rating"><dt>Интервалы дольше 50 мс</dt><dd>15</dd></div>
+   </dl>
+  </div>
+  <div class="history">
+   <div class="charthead">
+    <h3 id="chartTitle">Самый долгий кадр каждого отсека</h3>
+   </div>
+   <div class="timelineTools">
+    <div class="switch" id="series" role="group" aria-label="Сценарий проверки">
+     <button aria-pressed="true">Стенд · 101</button><button aria-pressed="false">Рейс Retina · 40</button>
+    </div>
+    <div class="jumpMax"><button id="maximum">К максимуму</button><button id="nextPeak">Ещё свыше 50 мс</button></div>
+   </div>
+   <p id="storyNote" aria-live="polite"></p>
+   <div class="yticks" aria-hidden="true">
+    <div class="ticklabels"><span id="topMs" style="bottom:100%"></span><span id="thresholdMs">50 мс</span><span style="bottom:0">0</span></div>
+    <div id="plot"><span class="line" id="threshold"></span><span id="needle"></span></div>
+   </div>
+   <div class="scrub"><input id="scrub" type="range" min="1" value="1" step="1" aria-labelledby="chartTitle" aria-describedby="probe"><div class="axis" aria-hidden="true"><span>01</span><span id="endBlock"></span></div></div>
+   <div id="probe" aria-live="polite" aria-atomic="true">
+    <span id="serial"></span><div><b id="region"></b><small id="weapon"></small></div>
+    <div><small>FPS</small><b id="fpsBlock"></b></div>
+    <div><small>p95</small><b id="p95Block"></b></div>
+    <div class="reading"><small>Максимум</small><b id="peakBlock"></b></div>
+   </div>
+  </div>
+  <div class="reportlinks"><p class="sub">При прямом входе после стража возможна пауза. При полной подготовке материалов на карте в 4.0 медиана первой отрисовки сократилась с 60,6 до 31,2 мс в отдельном опыте. Оба прогона выполнены в Chrome 159 на одном Mac.</p>
+   <a class="link" href="PERFORMANCE-4.0.md">Все замеры и условия</a>
+  </div>
+ </article>
+</div>
+<div class="wrap">
+ <article id="checks" class="run">
+  <div><div class="kicker">03 · Игровая проверка</div><h2>40 узлов до ядра</h2>
+  <p>Тестовый пилот прошёл все пять секторов, нашёл десять тайников и вернулся по пяти лифтам. В начале второго сектора он перезагрузил страницу. Продолжение и итоговая запись совпали с контрольными данными.</p>
+  <p>В отдельном сравнении 3.0 и 4.0 совпали 292 492 такта симуляции. Успешно прошли 419 тестов Node и 36 сценариев Chrome. Тестовые вкладки этих трёх серий работали без звука и внешних запросов.</p>
+  <a class="link" href="REGRESSION-4.0.md">Как сверяли механику</a></div>
+  <figure><a class="frame" href="tests/results/4.0/figures/bridge.webp"><img src="tests/results/4.0/figures/bridge.webp" alt="За шлюзом ледяного сектора открыт служебный мост"></a>
+  <figcaption><p class="sub">«ЛАБ-2» · Кадр из реального прохождения с автоматическим управлением мышью и клавиатурой.</p></figcaption></figure>
+ </article>
+ <article>
+  <div class="notes"><h3>Что осталось</h3><ul>
+   <li>В тесной группе шкалы врагов могут ненадолго пересекаться. Приоритет отдан видимости героя и границам удара.</li>
+   <li>При 1280 × 720 некоторые подписи уменьшаются до 12,4 CSS px. Для длительной игры лучше окно от 1440 × 810.</li>
+   <li>Скорость проверена на одном Mac. Восприятие цвета оценивалось по изображениям и имитациям в Chrome. Отдельных испытаний с участием игроков не было.</li>
+  </ul></div>
+  <div id="play" class="sources"><h3>Локальный запуск</h3><div>
+   <p>Откройте «Играть.command» в папке VOIDWAKE-3D-5.0. Здесь архивный отчёт 4.0, кнопки запуска открывают актуальную игру. Сервер работает на этом Mac. Оставьте его запущенным на время игры. Для галереи и этого отчёта сервер не требуется.</p>
+   <div class="jump"><a class="cta" href="http://127.0.0.1:8775/">Открыть игру<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M1 10H18M11 3L18 10L11 17"/></svg></a><a class="link" href="http://127.0.0.1:8775/studio/">Студия моделей</a></div></div></div>
+  <div id="sources" class="sources"><h3>Материалы выпуска</h3>
+   <div class="docs">
+    <a href="RELEASE-4.0.md">Сводный отчёт</a><a href="VISUAL_QA.md">Снимки и исправления</a>
+    <a href="ART_DIRECTION.md">Художественное направление</a><a href="ASSETS.md">Реестр и происхождение</a>
+    <a href="fonts/index.html">Лист VOIDGLYPH</a><a href="QA-4.0.md">Проверки в Chrome</a>
+    <a href="REGRESSION-4.0.md">Проверка правил</a><a href="PERFORMANCE-4.0.md">Скорость и память</a>
+    <a href="PROGRESS-4.0.md">Журнал работы</a><a href="DEVELOPMENT-4.0.md">Инструкции для стенда</a>
+   </div>
+  </div>
+ </article>
+</div>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top"><img src="assets/wordmark.svg" alt="VOIDWAKE"></a><p>Последний горизонт · 4.0 · 31 декабря 2026</p><a class="link" href="#top">Наверх</a></div></footer>
+<script>
+const $=id=>document.getElementById(id)
+const root='gallery/'
+// Keep test and alternate ports on their own copy of the game.
+if(location.protocol==='http:'){
+ for(const link of document.querySelectorAll('a[href^="http://127.0.0.1:8775/"]'))link.href=link.pathname
+}
+const locations=[
+ ['0-battle-hall',$('legend').textContent],
+ ['1-elite-slope','Ограждения повторяют наклон трапа. Наледь уходит под металл, а ботинки героя опираются на пандус.'],
+ ['2-battle-hall','По швам плит ползут корни. В просветах между настилом и ограждением видны нижние слои конструкции.'],
+ ['3-elite-entry','В тёплом свете печей проступают медные грани панелей. Под площадкой видны ряды оборудования.'],
+ ['4-elite-echo','Служебный мост к тайнику выдвинут. Золотые рёбра выступают из породы над разломом.']
+]
+let sector=0,version=1
+function update(){
+ const [id,caption]=locations[sector]
+ const zone=$('list').children[sector].lastChild.textContent
+ const era=version?'4.0':'3.0'
+ $('frame').href=root+'index.html#'+id
+ $('shot').src=root+(version?'frames/'+id+'-40':'aligned/'+id)+'.webp'
+ $('shot').alt=zone+' · '+era
+ $('legend').textContent=version?caption:zone+' · Версия 3.0 с камерой выпуска 4.0. Положение персонажа и направление взгляда сохранены.'
+}
+function select(id,apply){
+ const group=[...$(id).querySelectorAll('button')]
+ function set(i){
+  group.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)))
+  apply(i)
+ }
+ group.forEach((el,i)=>{
+  el.onclick=()=>set(i)
+  el.onkeydown=e=>{
+   if(!['ArrowLeft','ArrowRight','ArrowDown','ArrowUp','Home','End'].includes(e.key))return
+   e.preventDefault()
+   const next=e.key==='Home'?0:e.key==='End'?group.length-1:(i+(['ArrowLeft','ArrowUp'].includes(e.key)?-1:1)+group.length)%group.length
+   group[next].focus()
+   set(next)
+  }
+ })
+}
+select('list',i=>{sector=i;update()})
+select('version',i=>{version=i;update()})
+const metrics=[["До первой отрисовки", [23.6, 20.45], " мс", "Медиана 48 входов напрямую, без карты. От очистки старой сцены до конца первого вызова отрисовки, без ожидания вывода на экран."], ["Вызовы отрисовки за кадр", [145.4, 84.6], "", "Среднее по выборке кадров 16 одинаковых по сценарию отрезков. Объединение повторяющихся объектов уменьшает число отдельных команд рисования."], ["Память JavaScript", [14.04, 16.77], " МиБ", "Куча JavaScript после сборки мусора в конце 16 отрезков. Память графического процессора в этот показатель не входит."]]
+function graph(i){
+ const [title,values,suffix,description]=metrics[i]
+ $('sceneName').textContent=title
+ const scale=Math.max(...values)
+ document.querySelectorAll('.bar').forEach((el,j)=>{
+  el.querySelector('b').style.width=(values[j]/scale*100)+'%'
+  el.querySelector('output').textContent=String(values[j]).replace('.',',')+suffix
+ })
+ $('note').textContent=description
+}
+select('metric',graph)
+graph(0)
+const series=[[[200, 16.7, 59.08, "Карантин", "Бой · Авангард · «Полюс»"], [83.2, 16.8, 59.67, "Подлёдная станция", "Страж · Стрелок · «Вектор»"], [116.6, 16.8, 59.5, "Сад прилива", "Задание · Титан · «Наковальня»"], [100, 16.8, 59.58, "Мёртвый мегакомплекс", "Спасение · Призрак · «Раздвоение»"], [66.7, 16.8, 59.75, "За гранью", "Элита · Инженер · «Колодец»"], [16.8, 16.8, 60, "Карантин", "Бой · Проводник · «Каскад»"], [16.8, 16.7, 60, "Подлёдная станция", "Охота · Авангард · «Луч восхода»"], [16.8, 16.7, 60, "Сад прилива", "Задание · Стрелок · «Споровик»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Бой · Титан · «Гром»"], [33.4, 16.8, 59.92, "За гранью", "Страж · Призрак · «Пульсар»"], [83.4, 16.7, 59.67, "Карантин", "Задание · Инженер · «Перигей»"], [16.8, 16.8, 60, "Подлёдная станция", "Спасение · Проводник · «Полюс»"], [16.8, 16.7, 60, "Сад прилива", "Элита · Авангард · «Вектор»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Бой · Стрелок · «Наковальня»"], [16.8, 16.7, 60, "За гранью", "Охота · Титан · «Раздвоение»"], [16.8, 16.7, 60, "Карантин", "Задание · Призрак · «Колодец»"], [16.8, 16.7, 60, "Подлёдная станция", "Бой · Инженер · «Каскад»"], [16.8, 16.7, 60, "Сад прилива", "Страж · Проводник · «Луч восхода»"], [50, 16.7, 59.75, "Мёртвый мегакомплекс", "Задание · Авангард · «Споровик»"], [16.8, 16.7, 60, "За гранью", "Спасение · Стрелок · «Гром»"], [16.8, 16.7, 60, "Карантин", "Элита · Титан · «Пульсар»"], [16.8, 16.7, 60, "Подлёдная станция", "Бой · Призрак · «Перигей»"], [16.8, 16.8, 60, "Сад прилива", "Охота · Инженер · «Полюс»"], [33.3, 16.7, 59.92, "Мёртвый мегакомплекс", "Задание · Проводник · «Вектор»"], [16.8, 16.7, 60, "За гранью", "Бой · Авангард · «Наковальня»"], [33.2, 16.7, 59.89, "Карантин", "Страж · Стрелок · «Раздвоение»"], [66.7, 16.8, 59.75, "Подлёдная станция", "Задание · Титан · «Колодец»"], [16.8, 16.8, 60, "Сад прилива", "Спасение · Призрак · «Каскад»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Элита · Инженер · «Луч восхода»"], [16.8, 16.7, 60, "За гранью", "Бой · Проводник · «Споровик»"], [33.4, 16.7, 59.92, "Карантин", "Охота · Авангард · «Гром»"], [16.8, 16.7, 60, "Подлёдная станция", "Задание · Стрелок · «Пульсар»"], [16.8, 16.7, 60, "Сад прилива", "Бой · Титан · «Перигей»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Страж · Призрак · «Полюс»"], [66.6, 16.7, 59.67, "За гранью", "Задание · Инженер · «Вектор»"], [16.8, 16.7, 60, "Карантин", "Спасение · Проводник · «Наковальня»"], [33.3, 16.7, 59.92, "Подлёдная станция", "Элита · Авангард · «Раздвоение»"], [16.8, 16.7, 60, "Сад прилива", "Бой · Стрелок · «Колодец»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Охота · Титан · «Каскад»"], [16.8, 16.8, 60, "За гранью", "Задание · Призрак · «Луч восхода»"], [16.8, 16.7, 60, "Карантин", "Бой · Инженер · «Споровик»"], [16.8, 16.7, 60, "Подлёдная станция", "Страж · Проводник · «Гром»"], [66.7, 16.7, 59.75, "Сад прилива", "Задание · Авангард · «Пульсар»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Спасение · Стрелок · «Перигей»"], [16.8, 16.8, 60, "За гранью", "Элита · Титан · «Полюс»"], [16.8, 16.7, 60, "Карантин", "Бой · Призрак · «Вектор»"], [16.8, 16.8, 60, "Подлёдная станция", "Охота · Инженер · «Наковальня»"], [16.8, 16.8, 60, "Сад прилива", "Задание · Проводник · «Раздвоение»"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Бой · Авангард · «Колодец»"], [16.8, 16.8, 60, "За гранью", "Страж · Стрелок · «Каскад»"], [66.7, 16.8, 59.75, "Карантин", "Задание · Титан · «Луч восхода»"], [16.8, 16.7, 60, "Подлёдная станция", "Спасение · Призрак · «Споровик»"], [16.8, 16.7, 60, "Сад прилива", "Элита · Инженер · «Гром»"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Бой · Проводник · «Пульсар»"], [16.8, 16.8, 60, "За гранью", "Охота · Авангард · «Перигей»"], [33.2, 16.8, 59.92, "Карантин", "Задание · Стрелок · «Полюс»"], [16.8, 16.7, 60, "Подлёдная станция", "Бой · Титан · «Вектор»"], [16.8, 16.7, 60, "Сад прилива", "Страж · Призрак · «Наковальня»"], [50.1, 16.8, 59.75, "Мёртвый мегакомплекс", "Задание · Инженер · «Раздвоение»"], [16.8, 16.7, 60, "За гранью", "Спасение · Проводник · «Колодец»"], [33.4, 16.7, 59.92, "Карантин", "Элита · Авангард · «Каскад»"], [16.8, 16.7, 60, "Подлёдная станция", "Бой · Стрелок · «Луч восхода»"], [16.8, 16.7, 60, "Сад прилива", "Охота · Титан · «Споровик»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Задание · Призрак · «Гром»"], [33.3, 16.7, 59.92, "За гранью", "Бой · Инженер · «Пульсар»"], [33.2, 16.7, 59.92, "Карантин", "Страж · Проводник · «Перигей»"], [66.6, 16.8, 59.75, "Подлёдная станция", "Задание · Авангард · «Полюс»"], [16.8, 16.7, 60, "Сад прилива", "Спасение · Стрелок · «Вектор»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Элита · Титан · «Наковальня»"], [16.8, 16.7, 60, "За гранью", "Бой · Призрак · «Раздвоение»"], [16.8, 16.7, 60, "Карантин", "Охота · Инженер · «Колодец»"], [33.3, 16.8, 59.92, "Подлёдная станция", "Задание · Проводник · «Каскад»"], [16.8, 16.7, 60, "Сад прилива", "Бой · Авангард · «Луч восхода»"], [33.4, 16.8, 59.92, "Мёртвый мегакомплекс", "Страж · Стрелок · «Споровик»"], [66.7, 16.7, 59.75, "За гранью", "Задание · Титан · «Гром»"], [16.8, 16.7, 60, "Карантин", "Спасение · Призрак · «Пульсар»"], [16.8, 16.8, 60, "Подлёдная станция", "Элита · Инженер · «Перигей»"], [33.4, 16.7, 59.92, "Сад прилива", "Бой · Проводник · «Полюс»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Охота · Авангард · «Вектор»"], [16.8, 16.7, 60, "За гранью", "Задание · Стрелок · «Наковальня»"], [16.8, 16.7, 60, "Карантин", "Бой · Титан · «Раздвоение»"], [16.8, 16.7, 60, "Подлёдная станция", "Страж · Призрак · «Колодец»"], [66.8, 16.8, 59.75, "Сад прилива", "Задание · Инженер · «Каскад»"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Спасение · Проводник · «Луч восхода»"], [16.8, 16.7, 60, "За гранью", "Элита · Авангард · «Споровик»"], [16.8, 16.7, 60, "Карантин", "Бой · Стрелок · «Гром»"], [16.8, 16.7, 60, "Подлёдная станция", "Охота · Титан · «Пульсар»"], [16.8, 16.7, 60, "Сад прилива", "Задание · Призрак · «Перигей»"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Бой · Инженер · «Полюс»"], [16.8, 16.8, 60, "За гранью", "Страж · Проводник · «Вектор»"], [66.7, 16.8, 59.75, "Карантин", "Задание · Авангард · «Наковальня»"], [16.8, 16.7, 60, "Подлёдная станция", "Спасение · Стрелок · «Раздвоение»"], [16.8, 16.7, 60, "Сад прилива", "Элита · Титан · «Колодец»"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Бой · Призрак · «Каскад»"], [16.8, 16.7, 60, "За гранью", "Охота · Инженер · «Луч восхода»"], [16.8, 16.7, 60, "Карантин", "Задание · Проводник · «Споровик»"], [16.8, 16.7, 60, "Подлёдная станция", "Бой · Авангард · «Гром»"], [16.8, 16.7, 60, "Сад прилива", "Страж · Стрелок · «Пульсар»"], [50, 16.8, 59.84, "Мёртвый мегакомплекс", "Задание · Титан · «Перигей»"], [16.8, 16.8, 60, "За гранью", "Спасение · Призрак · «Полюс»"], [33.4, 16.7, 59.92, "Карантин", "Элита · Инженер · «Вектор»"]],[[33.3, 16.7, 59.96, "Карантин", "Бой · 24,6 с · 2880 × 1645"], [16.8, 16.8, 60, "Карантин", "Тайник · 7,8 с · 2880 × 1645"], [16.8, 16.7, 60, "Карантин", "Сигнал · 9,2 с · 2880 × 1645"], [16.8, 16.7, 60, "Карантин", "Лазарет · 6,1 с · 2880 × 1645"], [16.8, 16.7, 60, "Карантин", "Бой · 26,6 с · 2880 × 1645"], [16.8, 16.8, 60, "Карантин", "Разлом · 10,0 с · 2880 × 1645"], [16.8, 16.7, 60, "Карантин", "Лазарет · 7,1 с · 2880 × 1645"], [233.2, 16.8, 59.34, "Карантин", "Страж · 19,6 с · 2880 × 1645"], [16.8, 16.7, 60, "Подлёдная станция", "Элита · 30,3 с · 2880 × 1645"], [16.8, 16.8, 60, "Подлёдная станция", "Разлом · 9,9 с · 2880 × 1645"], [16.8, 16.8, 60, "Подлёдная станция", "Сигнал · 10,0 с · 2880 × 1645"], [16.8, 16.7, 60, "Подлёдная станция", "Обменник · 7,1 с · 2880 × 1645"], [16.8, 16.8, 60, "Подлёдная станция", "Задание · 17,2 с · 2880 × 1645"], [16.8, 16.7, 60, "Подлёдная станция", "Элита · 32,8 с · 2880 × 1645"], [16.8, 16.8, 60, "Подлёдная станция", "Лазарет · 6,0 с · 2880 × 1645"], [16.8, 16.7, 60, "Подлёдная станция", "Страж · 24,8 с · 2880 × 1645"], [16.8, 16.8, 60, "Сад прилива", "Элита · 53,4 с · 2880 × 1645"], [16.8, 16.7, 60, "Сад прилива", "Архив · 8,1 с · 2880 × 1645"], [16.8, 16.8, 60, "Сад прилива", "Сигнал · 9,5 с · 2880 × 1645"], [16.8, 16.7, 60, "Сад прилива", "Лазарет · 6,0 с · 2880 × 1645"], [16.8, 16.7, 60, "Сад прилива", "Бой · 51,8 с · 2880 × 1645"], [16.8, 16.7, 60, "Сад прилива", "Разлом · 9,1 с · 2880 × 1645"], [16.8, 16.8, 60, "Сад прилива", "Обменник · 6,1 с · 2880 × 1645"], [16.8, 16.7, 60, "Сад прилива", "Страж · 19,8 с · 2880 × 1645"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Элита · 38,1 с · 2880 × 1645"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Сигнал · 9,9 с · 2880 × 1645"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Сигнал · 9,4 с · 2880 × 1645"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Обменник · 7,1 с · 2880 × 1645"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Бой · 49,9 с · 2880 × 1645"], [16.8, 16.7, 60, "Мёртвый мегакомплекс", "Разлом · 9,5 с · 2880 × 1645"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Обменник · 6,1 с · 2880 × 1645"], [16.8, 16.8, 60, "Мёртвый мегакомплекс", "Страж · 24,3 с · 2880 × 1645"], [16.8, 16.8, 60, "За гранью", "Элита · 43,0 с · 2880 × 1645"], [16.8, 16.7, 60, "За гранью", "Сигнал · 9,2 с · 2880 × 1645"], [16.8, 16.7, 60, "За гранью", "Сигнал · 9,8 с · 2880 × 1645"], [16.8, 16.7, 60, "За гранью", "Обменник · 6,1 с · 2880 × 1645"], [16.8, 16.7, 60, "За гранью", "Спасение · 48,4 с · 2880 × 1645"], [16.8, 16.8, 60, "За гранью", "Разлом · 9,9 с · 2880 × 1645"], [16.8, 16.8, 60, "За гранью", "Лазарет · 6,0 с · 2880 × 1645"], [16.8, 16.7, 60, "За гранью", "Страж · 25,5 с · 2880 × 1645"]]]
+const notes=[
+ 'Сбалансированный профиль, 1440 × 810. Частота посчитана по 72 448 интервалам без пауз между отсеками. Стенд меняет помещение без экрана карты.',
+ 'Высокий профиль, 1470 × 840 при 2×. 43 502 интервалов, в среднем 59,98 FPS. В каждом отсеке исключены первые 0,5 с. Время в меню и на карте пропущено.'
+]
+let blocks=[],bars=[],peakIndex=0,maxY=100,index=0,threshold=50
+const pct=x=>(100*x/maxY)+'%'
+const show=(n,p=1)=>n.toFixed(p).replace('.',',')
+const plot=$('plot'),scrub=$('scrub')
+function chooseSeries(n){
+ bars.forEach(b=>b.remove())
+ blocks=series[n]
+ $('storyNote').textContent=notes[n]
+ index=0
+ const drawMax=Math.max(...blocks.map(r=>r[0]))
+ peakIndex=blocks.findIndex(r=>r[0]===drawMax)
+ maxY=Math.max(60,25*Math.ceil(drawMax/25))
+ threshold=blocks.filter(row=>row[0]>50).length>1?50:25
+ $('nextPeak').textContent='Ещё свыше '+threshold+' мс'
+ $('thresholdMs').textContent=threshold+' мс'
+ $('topMs').textContent=maxY+' мс'
+$('thresholdMs').style.bottom=$('threshold').style.bottom=pct(threshold)
+$('endBlock').textContent=scrub.max=blocks.length
+bars=blocks.map(row=>{
+ const el=document.createElement('i')
+ el.style.height=pct(row[0])
+ if(row[0]>25)el.className=row[0]>50?'slow':'mid'
+ plot.append(el)
+ return el
+})
+ $('nextPeak').disabled=blocks.filter(r=>r[0]>threshold).length<2
+ move(peakIndex)
+}
+function move(i){
+ bars[index].classList.remove('on')
+ index=Math.min(blocks.length-1,Math.max(0,i))
+ bars[index].classList.add('on')
+ const [peak,p95,fps,region,subject]=blocks[index]
+ $('serial').textContent=String(index+1).padStart(2,'0')+' / '+blocks.length
+ $('region').textContent=region
+ $('weapon').textContent=subject
+ $('peakBlock').textContent=show(peak)+' мс'
+ $('p95Block').textContent=show(p95)+' мс'
+ $('fpsBlock').textContent=show(fps,2)
+ $('needle').style.left=((index+.5)/blocks.length*100)+'%'
+ scrub.value=index+1
+ scrub.setAttribute('aria-valuetext','Отсек '+(index+1)+' из '+blocks.length+', '+region+', '+show(peak)+' миллисекунд')
+}
+scrub.oninput=()=>move(Number(scrub.value)-1)
+$('maximum').onclick=()=>move(peakIndex)
+$('nextPeak').onclick=()=>{
+ for(let j=1;j<=blocks.length;j++){
+  const i=(index+j)%blocks.length
+  if(blocks[i][0]>threshold){move(i);break}
+ }
+}
+select('series',chooseSeries)
+function locate(e){
+ const r=plot.getBoundingClientRect()
+ move(Math.floor((e.clientX-r.left)*blocks.length/r.width))
+}
+plot.onpointerdown=e=>{plot.setPointerCapture(e.pointerId);locate(e)}
+plot.onpointermove=e=>{if(plot.hasPointerCapture(e.pointerId))locate(e)}
+chooseSeries(0)
+</script>
+</body>
+</html>

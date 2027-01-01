@@ -1,0 +1,40 @@
+PASS settings clear of footer
+PASS damage numbers switch
+PASS manual crosshair in 16:9
+real input [ 0, 18.4 ] [
+  -1.0986049764758299,
+  15.872328344470388,
+  1.9808244221596951,
+  3,
+  3,
+  'rifle'
+]
+PASS run and shoot independently
+PASS camera lead keeps cursor centered
+reload frame [ 0.4513888888888903, true, 2.2166666666666637 ]
+PASS reticle reload timing
+PASS timed reload using X
+PASS real keyboard dodge
+PASS battle freezes on Escape
+paused scene after resize and settings true true
+PASS paused scene drawn after resize and graphics changes without ticking
+PASS resume
+PASS map hides unvisited side room
+PASS map hints for discovered locked side room
+PASS expedition archive tracks current sector
+PASS pixel alignment 1212 x 900
+PASS pixel alignment 2180 x 950
+PASS pixel alignment 960 x 540
+intro [ 1.4333333333333331, 1, 0, 31, {}, 0 ]
+PASS boss visible during introduction
+beam [ 3.5333333333333257, 1, 1, 33, {}, 0.5099999999999986 ]
+reload [ 2.9833333333333276, 1, 0, 31, {}, 0.42666666666666525 ]
+PASS rebound reload at crosshair
+lens [ 1.7499999999999987, 1, 0, 45, { storm: 1 }, 0 ]
+PASS lens visible after single interception
+presses [ 4.033333333333324, 1, 3, 40, {}, 0 ]
+counter [ 4.266666666666662, 1, 0, 35, {}, 0 ]
+crit [ 3.9166666666666576, 0, 0, 37, { lock: 2, glass: 2 }, 0 ]
+hurt [ 3.299999999999993, 7, 5, 94, {}, 0 ]
+finish [ 3.599999999999998, 1, 0, 33, {}, 0 ]
+fan [ 3.7833333333333306, 1, 0, 46, {}, 0 ]

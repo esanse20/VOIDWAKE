@@ -1,0 +1,8 @@
+PASS second tab ready
+PASS idle title receives new checkpoint
+PASS active tab keeps its local checkpoint
+PASS pending wipe, toggles, import, primary and backup
+PASS conflict message leaves settings controls unobstructed
+PASS export from stale tab is available
+PASS local export, disk unchanged and reload of newer battle
+PASS comparison runs before clearing a slot, without an event

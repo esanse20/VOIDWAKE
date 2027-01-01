@@ -1,0 +1,19 @@
+PASS three starting weapons on new profile
+PASS risk switch
+PASS eligible room
+PASS risk level persisted
+PASS completed risk challenge
+PASS reward identical
+PASS starting weapon option
+PASS keyboard pickup changes equipment
+PASS old weapon retained
+PASS exchanged active module
+PASS exchange after page reload
+PASS 2.1 profile and settings migrated without changing the old route
+PASS v2 backup retained with original 25 modules
+PASS entire test armory available
+PASS lab weapon battle starts
+layouts {"cases":108,"problems":[]}
+PASS reward and event text, badges, cards and footer
+PASS only remaining 2.1 backup retained verbatim after two writes and reload
+Local requests {"permitted":1430,"blocked":0}

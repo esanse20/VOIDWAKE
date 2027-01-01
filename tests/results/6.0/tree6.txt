@@ -1,0 +1,3 @@
+PASS profile menu, 25 real purchases, details, modes, restart, refund and cancellation
+PASS rejected write, retry charged exactly once
+PASS new profile, risk victory, retirement, data, report, archive, return to deck and restart

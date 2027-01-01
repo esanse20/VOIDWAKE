@@ -1,0 +1,46 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><link rel="icon" href="../assets/sigil.svg"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Навигация · Последний протокол</title>
+<style>
+*{box-sizing:border-box}body{background:#050e14;color:#e9ffff;font:16px system-ui;margin:0}main{max-width:980px;margin:auto;padding:3vh 4vw}a,b{color:#7df2d7}header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}a{text-decoration:none}h1{font-size:clamp(24px,4vw,36px)}canvas{display:block;width:100%;margin:16px 0;border-radius:10px;background:#091921}button,select{background:#142934;color:inherit;font:inherit;border:1px solid #47707f;padding:10px;border-radius:5px}input{flex:1;accent-color:#7df2d7}p{color:#acc1ca;line-height:1.55}small{color:#f2bb75}button{cursor:pointer}
+</style><main><header><a href="../report.html">← Все изменения</a><small>VOIDWAKE &nbsp; / &nbsp; 08</small></header><h1>Повороты и переходы</h1>
+<div class="row"><select aria-label="Маршрут"></select><b></b></div>
+<canvas width="1400" height="730" aria-label="Запись движения по доступным отсекам сверху"></canvas>
+<footer><button>Пауза</button><input type="range" min="0" value="0" aria-label="Позиция в записи"><output></output></footer>
+<p>Бирюзовые огни показывают ближайшие шаги. Янтарным отмечен нужный шлюз, белой точкой — пилот. Контуры пройденных отсеков остаются на экране. Ползунок позволяет остановиться перед поворотом и проверить обход колонны.</p>
+<p>Это запись координат из симуляции после зачистки. Пилот двигался по первому отрезку рассчитанного маршрута. Двери и коллизии работали в штатном режиме. Показан каждый четвёртый такт.</p></main>
+<script src="traces.js"></script><script>
+const el=s=>document.querySelector(s),ctx=el('canvas').getContext('2d'),seek=el('input'),pick=el('select'),play=el('button')
+let n=0,run=!matchMedia('(prefers-reduced-motion: reduce)').matches,trace
+for(const x of traces)pick.add(new Option(x.title+'  ·  '+x.seed))
+function choose(){trace=traces[pick.selectedIndex];seek.max=trace.frames.length-1;n=0}
+choose();pick.onchange=choose;seek.oninput=()=>{run=false;n=+seek.value};play.onclick=()=>run=!run
+function ring(x,z,r,c){ctx.beginPath();ctx.arc(x,z,r,0,Math.PI*2);ctx.fillStyle=c;ctx.fill()}
+function draw(){
+ const i=Math.floor(n),f=trace.frames[i],c=trace.rooms[f.room]
+ seek.value=i;play.textContent=run?'Пауза':'Смотреть';el('b').textContent=f.label
+ el('output').textContent=c.name+' · '+f.y.toFixed(1)+' м'
+ ctx.resetTransform();ctx.clearRect(0,0,1400,730)
+ ctx.translate(700,365);ctx.rotate(-.93);ctx.scale(27,27);ctx.translate(-f.p[0],-f.p[1])
+ for(const k of new Set(trace.frames.slice(0,i+1).map(a=>a.room))){
+  const room=trace.rooms[k];ctx.globalAlpha=k===f.room?1:.32
+  for(const [x,z,y] of room.tiles){
+   ctx.fillStyle=y>0?'#344043':y<0?'#1f3551':'#19333e';ctx.fillRect(x-2.99,z-2.99,5.98,5.98)
+   ctx.fillStyle='#496670';ctx.fillRect(x-.1,z-.01,.2,.02);ctx.fillRect(x-.01,z-.1,.02,.2)
+  }
+  for(const [x,z,a,b,id] of room.edges){
+   ctx.strokeStyle=id?id===f.gate?'#ffc068':'#50837d':'#86a5b1';ctx.lineWidth=id?.26:.11
+   ctx.beginPath();ctx.moveTo(x-3*b,z-3*a);ctx.lineTo(x+3*b,z+3*a);ctx.stroke()
+  }
+  for(const [x,z,r] of room.obs){ring(x,z,r,'#6b8f9c');ring(x,z,r-.07,'#071519')}
+ }
+ ctx.globalAlpha=1
+ ctx.strokeStyle='#7ce3d6';ctx.lineWidth=.09;ctx.beginPath()
+ for(const {p} of trace.frames.slice(0,i+1))ctx.lineTo(...p)
+ ctx.stroke();ring(...f.p,.42,'#fff')
+ ctx.strokeStyle='#66ffdb';ctx.lineWidth=.14
+ for(const [x,z,a] of f.dots){
+  ctx.save();ctx.translate(x,z);ctx.rotate(-a);ctx.beginPath();ctx.moveTo(-.25,-.11);ctx.lineTo(0,.15);ctx.lineTo(.25,-.11);ctx.stroke();ctx.restore()
+ }
+ if(run)n=(n+.75)%trace.frames.length
+}
+draw();setInterval(draw,50)
+</script></html>

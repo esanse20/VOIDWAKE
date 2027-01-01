@@ -1,0 +1,6 @@
+NOTICE workbench {"page":"supply","visible":true,"message":"Оружие · Поперечина · −212 кр. · −2 дет. · Полюс","over":[],"ink":"rgb(138, 239, 218)","clipped":false,"volatile":false,"live":"status"}
+NOTICE full {"page":"supply","visible":true,"message":"Не удалось записать данные. Сохраните копию через настройки.","over":[],"ink":"rgb(255, 174, 114)","clipped":false,"volatile":true,"live":"status"}
+NOTICE retry {"page":"supply","visible":true,"message":"Полевой ремонт · −148 кр.","over":[],"ink":"rgb(138, 239, 218)","clipped":false,"volatile":false,"live":"status"}
+NOTICE other-tab {"page":"supply","visible":true,"message":"Профиль изменён в другой вкладке. Здесь прогресс остаётся в памяти. Сохраните копию через «Экспорт» и обновите страницу.","over":[],"ink":"rgb(255, 174, 114)","clipped":false,"volatile":true,"live":"status"}
+PASS supply notice bounds, failed sale write, retry, reload, stale tab
+Local requests {"permitted":581,"blocked":0}

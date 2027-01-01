@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Эхо погибшей станции · Сравнение 6.0 и 7.0 · VOIDWAKE</title>
+<link rel="icon" href="assets/sigil.svg">
+<link rel="stylesheet" href="guide/fonts.css">
+<link rel="stylesheet" href="guide/report7.css">
+<script defer src="guide/readings7.js"></script>
+<script defer src="guide/report7.js"></script>
+</head>
+<body>
+<header class="wrap">
+ <img src="assets/sigil.svg" width="32" height="32" alt="">
+ <img class="brand" src="assets/wordmark.svg" alt="VOIDWAKE">
+ <span class="edition">7.0</span>
+ <nav><a href="#test">Замеры</a><a href="guide/index.html">Справочник</a><a href="http://127.0.0.1:8790/" id="play">В игру ↗</a></nav>
+</header>
+<main class="wrap">
+ <h1>Эхо погибшей станции</h1>
+ <section class="viewer" aria-label="Снимки двух версий">
+  <div class="read">
+   <div class="kicker"><span class="pulse"></span> Сравнение версий</div>
+   <div id="scenes" role="group" aria-label="Выберите пару кадров"></div>
+   <div id="description" aria-live="polite" aria-atomic="true">
+    <h2 id="what"></h2>
+    <p id="change"></p>
+    <p class="try" id="try"></p>
+   </div>
+   <noscript>Для сравнения снимков включите JavaScript в браузере.</noscript>
+  </div>
+  <div class="screen">
+   <div class="source"><span id="seed"></span><span id="part"></span></div>
+   <div id="split" style="--at:40%" aria-busy="true">
+    <img id="after" alt="Версия 7.0" draggable="false">
+    <img id="before" alt="Версия 6.0" draggable="false">
+    <span id="line" aria-hidden="true"><span>‹ ›</span></span>
+    <input id="compare" type="range" min="0" max="100" step="1" value="40" aria-label="Доля кадра 6.0 слева">
+   </div>
+   <div id="missing" role="alert" hidden>Не удалось загрузить пару. Проверьте, что архив распакован целиком.</div>
+   <div class="ruler">
+    <button data-pos="100" aria-label="Показать 6.0 целиком">6.0</button>
+    <button data-pos="50">Сравнить</button>
+    <button data-pos="0" aria-label="Показать 7.0 целиком">7.0</button>
+    <span class="space"></span>
+    <a id="open6" target="_blank" rel="noopener">Оригинал 6.0 ↗</a>
+    <a id="open7" target="_blank" rel="noopener">Оригинал 7.0 ↗</a>
+   </div>
+  </div>
+ </section>
+ <div class="note">
+  <span>Двигайте границу мышью или стрелками. Слева 6.0, справа 7.0.</span>
+  <span>Chrome · 2 940 × 1 680 · одинаковый код и этап. Для комнат и стража использованы учебные сцены, время боя может отличаться.</span>
+ </div>
+ <section class="columns" id="test">
+  <div>
+   <div class="kicker">Chrome · Apple M3 · WebGL 2</div>
+   <h2>Проверка в игре</h2>
+   <table><thead><tr><th>Сценарий</th><th>6.0</th><th>7.0</th></tr></thead><tbody id="results"></tbody></table>
+   <p class="muted" id="timing"></p>
+   <a href="PERFORMANCE-7.0.md">Все замеры и условия ↗</a>
+  </div>
+  <div>
+   <div class="kicker">Клавиатура и мышь</div>
+   <h2>На что обратить внимание</h2>
+   <p>Автоматический пилот проверяет, можно ли завершить рейс, вовремя уйти от атаки и продолжить с сохранённой точки. На новом профиле Стрелок прошёл 40 узлов за 11 минут 32 секунды.</p>
+   <p>Попробуйте рейс <b>ЛАБ-2</b> Стрелком. Легко ли перевести прицел после рывка? Успеваете заметить атаку за укрытием? Хочется ли поменять оружие после первой награды?</p>
+   <p class="muted">Скорость чтения, интерес к повторной игре и комфорт звука требуют вашей оценки. При испытаниях вывод звука был отключён.</p>
+   <a href="guide/index.html#photos">Снимки игровых ситуаций ↗</a>
+  </div>
+ </section>
+</main>
+<footer class="wrap">
+ <span>VOIDWAKE &nbsp; / &nbsp; 07</span>
+ <a href="MIGRATION-7.0.md">Перенос из 6.0</a><a href="CHANGELOG-7.0.md">Изменения</a><a href="BALANCE-7.0.md">Баланс</a><a href="QA-7.0.md">Испытания</a><a href="ROADMAP-7.0.md">Ограничения</a>
+</footer>
+</body>
+</html>

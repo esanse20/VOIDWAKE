@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Экраны игры · VOIDWAKE 8.0</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../guide/fonts.css">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--base:#071017;--edge:#2d4856;--ink:#f3f8fa;--mist:#a8bec8;--signal:#8ef0d7;--gold:#ffbf87}
+body{margin:0;color:var(--ink);font:16px/1.45 system-ui,sans-serif;background:
+ radial-gradient(ellipse at 74% -140px,#163643,transparent 58rem),var(--base)}
+main{margin:auto;max-width:1640px;padding:0 clamp(16px,4vw,70px) 60px}
+header,footer,.line,nav,.tools,.tag{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,footer,.line{justify-content:space-between}
+header,footer{padding:18px 0;color:var(--mist)}
+header{border-bottom:1px solid var(--edge)}
+footer{margin-top:42px;border-top:1px solid var(--edge);font-size:14px}
+a{color:var(--signal);text-decoration:none}
+a:hover{text-decoration:underline}
+.brand{font:23px Glyph,system-ui;color:var(--ink);letter-spacing:.04em}
+.brand span{color:var(--signal);font-size:19px}
+.line{padding-top:clamp(23px,3vw,46px);gap:10px}
+h1{font:clamp(30px,4.35vw,64px)/1.06 Glyph,system-ui;margin:0}
+.meta{color:var(--mist);font:14px/1.5 ui-monospace,monospace}
+p{font-size:15px;margin:12px 0 22px;max-width:870px;color:#bed3db}
+button{color:inherit;font:inherit;background:#0c1c26;border:1px solid var(--edge);border-radius:5px;cursor:pointer;padding:9px 13px}
+button:hover{border-color:var(--signal);background:#122c36}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav,.tools{gap:7px;font-size:15px}
+nav button[aria-pressed=true]{background:var(--signal);border-color:var(--signal);color:#08211d;font-weight:600}
+label{color:var(--gold);cursor:pointer;padding:7px 4px;display:inline-flex;align-items:center;gap:7px}
+input{accent-color:var(--gold);width:18px;height:18px;margin:0}
+[hidden]{display:none!important}
+h2{display:flex;align-items:center;gap:14px;font:26px/1.2 Glyph,system-ui;margin:35px 0 14px}
+h2:after{content:'';flex:auto;background:var(--edge);height:1px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,355px),1fr));gap:16px}
+.frame{padding:0;display:flex;flex-direction:column;overflow:hidden;text-align:left;cursor:zoom-in}
+.frame img{width:100%;height:auto;display:block;aspect-ratio:16/9;background:#071219}
+.tag{padding:12px 14px;flex-wrap:nowrap;line-height:1.28;flex:auto;width:100%}
+.tag:after{content:'↗';margin-left:auto;color:var(--signal)}
+.num{font:14px ui-monospace,monospace;color:var(--signal)}
+dialog{background:var(--base);color:inherit;max-width:none;max-height:none;width:100%;height:100%;margin:0;border:0;padding:0}
+body:has(dialog[open]){overflow:hidden}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}
+.tools{padding:10px clamp(8px,2vw,24px);justify-content:center}
+.tools button{min-width:43px;min-height:42px}
+#caption{display:flex;gap:12px;align-items:center;margin-right:auto;font-size:16px}
+#caption span{color:var(--signal);white-space:nowrap;font:14px ui-monospace,monospace}
+#panel{min-width:0;overflow:auto;background:#020609;display:flex}
+#shot{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+#panel.wide #shot{width:max(1600px,132%);height:auto;flex:none;margin:auto;align-self:flex-start;cursor:zoom-out}
+@media(min-width:1480px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:850px){#caption{width:100%;justify-content:center}.tools{gap:5px}.tools button{padding:8px}.grid{gap:12px}}
+@media(max-width:460px){button{padding:8px 10px}.brand{font-size:18px}.frame{font-size:15px}header{font-size:14px}.hint{display:none}}
+@media(prefers-reduced-motion:no-preference){button{transition:background .12s,border-color .12s}}
+</style></head>
+<body><main id="top">
+<header><a href="../../report.html">← Все изменения</a><div class="brand">VOIDWAKE <span>8.0</span></div></header>
+<div class="line"><h1>Экраны игры</h1><div class="meta">Google Chrome · 1600 × 900</div></div>
+<p>Кадры из тестового профиля. Положения героев и счётчики выполненного контракта заданы для демонстрации. Сводка победы и история показывают результаты рейсов 7.0 в интерфейсе 8.0.</p>
+<nav aria-label="Разделы"><button data-group="" aria-pressed="true">Все</button>
+<button data-group="group0" aria-pressed="false">Меню и ангар</button>
+<button data-group="group1" aria-pressed="false">Подготовка</button>
+<button data-group="group2" aria-pressed="false">В бою</button>
+<button data-group="group3" aria-pressed="false">Экспедиция</button>
+<button data-group="group4" aria-pressed="false">Награды и обмен</button>
+<button data-group="group5" aria-pressed="false">Справочник</button>
+<button data-group="group6" aria-pressed="false">Итоги</button>
+<button data-group="group7" aria-pressed="false">Диалоги</button>
+<label><input id="reveal" type="checkbox" autocomplete="off">Показать финал</label></nav>
+<section id="group0"><h2>Меню и ангар</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="home.webp" alt="" width="1600" height="900" loading="eager"><span class="tag"><span class="num">01</span><strong>Главное меню</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="hangar.webp" alt="" width="1600" height="900" loading="eager"><span class="tag"><span class="num">02</span><strong>Ангар · Призрак в движении</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="academy.webp" alt="" width="1600" height="900" loading="eager"><span class="tag"><span class="num">03</span><strong>Дерево постоянного развития</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="locked.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">04</span><strong>Открытие костюма</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="paints.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">05</span><strong>Покрытия скафандра</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="merits.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">06</span><strong>Оружейные допуски</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="research.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">07</span><strong>Чертежи модулей</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="lab-items.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">08</span><strong>Модули полигона</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="lab.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">09</span><strong>Полигон · Инженер</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="notice.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">10</span><strong>Новые открытия и доступные улучшения</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="resume.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">11</span><strong>Продолжение рейса и новые записи</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="settings.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">12</span><strong>Настройки и управление</strong></span></button>
+</div></section>
+<section id="group1"><h2>Подготовка</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="new.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">13</span><strong>Подготовка · Стрелок</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="armory.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">14</span><strong>Оружейная</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="brief.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">15</span><strong>Выбор стиля</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="contract.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">16</span><strong>Контракт и две награды</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="rules.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">17</span><strong>Протоколы бездны</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="book.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">18</span><strong>Открытия экспедиции</strong></span></button>
+</div></section>
+<section id="group2"><h2>В бою</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="reactor.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">19</span><strong>Реактор · Трап второго яруса</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="cargo-deck.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">20</span><strong>Грузовой док · Укрытия</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="nest.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">21</span><strong>Заражённый блок · Гнездо</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="pause.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">22</span><strong>Пауза</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="shaft.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">23</span><strong>Охлаждение · Обход шахты</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="crowd.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">24</span><strong>Засада · 12 противников</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="guardian.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">25</span><strong>Страж · Мать туманности</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="survey.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">26</span><strong>Схема палуб после сканирования</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="legend.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">27</span><strong>Знаки на карте</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="chart-log.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">28</span><strong>Записи отсека</strong></span></button>
+</div></section>
+<section id="group3"><h2>Экспедиция</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="map.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">29</span><strong>Карта экспедиции</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="ledger.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">30</span><strong>Состояние станции</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="track.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">31</span><strong>Путь по станции</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="notes.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">32</span><strong>Принятые решения</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="journal.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">33</span><strong>Сборка · На костюме</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="kit-spare.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">34</span><strong>Сборка · Запасные модули</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="kit-links.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">35</span><strong>Сборка · Связи</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="kit-log.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">36</span><strong>Журнал находок</strong></span></button>
+</div></section>
+<section id="group4"><h2>Награды и обмен</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="payout.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">37</span><strong>Выплата за контракт · 50 кредитов</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="supply.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">38</span><strong>Терминал снабжения</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="recycle.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">39</span><strong>Разбор резерва</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="shop.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">40</span><strong>Обменник</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="forge.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">41</span><strong>Заказ модуля</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="repair.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">42</span><strong>Лазарет</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="signal.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">43</span><strong>Событие · Сигнал</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="anomaly.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">44</span><strong>Событие · Разлом</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="cache.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">45</span><strong>Событие · Тайник</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="ruin.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">46</span><strong>Событие · Архив</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="reward.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">47</span><strong>Выбор награды</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="distribution.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">48</span><strong>Правила выдачи</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="cargo.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">49</span><strong>Замена в заполненном резерве</strong></span></button>
+</div></section>
+<section id="group5"><h2>Справочник</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="lesson.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">50</span><strong>Обучение · Первая встреча</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="scout.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">51</span><strong>Свободная разведка</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="walk-end.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">52</span><strong>Итоги разведки</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="practice.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">53</span><strong>Практика · Сборка</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="debrief.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">54</span><strong>Итоги урока</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="codex.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">55</span><strong>Кодекс · Обитатели</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="collection.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">56</span><strong>Каталог артефактов</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="medals.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">57</span><strong>Знаки отличия</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="records.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">58</span><strong>Записи смены</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="fieldbook.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">59</span><strong>Справочник пилота</strong></span></button>
+</div></section>
+<section id="group6"><h2>Итоги</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="loss.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">60</span><strong>Потеря сигнала</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="last.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">61</span><strong>Последние секунды боя</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="win.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">62</span><strong>Победа · Сводка</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="rec-combat.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">63</span><strong>Показатели боя</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="rec-gear.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">64</span><strong>Снаряжение к финалу</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="rec-path.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">65</span><strong>Решения за рейс</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="rec-profile.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">66</span><strong>Открытия и данные</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="history.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">67</span><strong>История экспедиций</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="archive.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">68</span><strong>Архив завершённого рейса</strong></span></button>
+<button class="frame" aria-haspopup="dialog" data-ending hidden><img src="core.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">69</span><strong>Сердце разлома</strong></span></button>
+</div></section>
+<section id="group7"><h2>Диалоги</h2><div class="grid">
+<button class="frame" aria-haspopup="dialog"><img src="refund.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">70</span><strong>Возврат данных</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="reset-lessons.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">71</span><strong>Повтор уроков</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="reset.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">72</span><strong>Сброс прогресса</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="replace.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">73</span><strong>Перенос активного рейса 7.0</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="overwrite.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">74</span><strong>Замена активного рейса</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="abort.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">75</span><strong>Досрочное завершение</strong></span></button>
+<button class="frame" aria-haspopup="dialog"><img src="failed.webp" alt="" width="1600" height="900" loading="lazy"><span class="tag"><span class="num">76</span><strong>Провал задания</strong></span></button>
+</div></section>
+<footer><span id="count" aria-live="polite"></span><span class="hint">Листайте снимки клавишами ← и →. Для выхода нажмите Esc.</span><a href="#top">Наверх ↑</a></footer>
+</main>
+<dialog aria-labelledby="caption">
+<div class="tools"><div id="caption" aria-live="polite"><span></span><strong></strong></div>
+<button id="prev" aria-label="Назад" title="Предыдущий кадр">←</button>
+<button id="next" aria-label="Далее" title="Следующий кадр">→</button>
+<button id="zoom">Увеличить</button>
+<button id="exit" autofocus>Закрыть</button></div>
+<div id="panel"><img id="shot" alt=""></div>
+</dialog>
+<script>
+const el=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
+const dialog=el('dialog'),panel=el('#panel'),shot=el('#shot'),reveal=el('#reveal'),zoom=el('#zoom')
+const frames=all('.frame')
+let group='',current,items
+function filter(key){
+ group=key
+ for(const btn of all('nav button'))btn.setAttribute('aria-pressed',String(btn.dataset.group===key))
+ for(const s of all('section'))s.hidden=!!key&&s.id!==key
+ for(const b of frames)b.hidden=b.hasAttribute('data-ending')&&!reveal.checked
+ items=frames.filter(b=>!b.hidden&&!b.closest('section').hidden)
+ el('#count').textContent='Кадры · '+items.length+' из '+frames.length
+}
+function scale(large){
+ panel.classList.toggle('wide',large)
+ zoom.textContent=large?'Вписать':'Увеличить'
+ panel.scrollTo((panel.scrollWidth-panel.clientWidth)/2,(panel.scrollHeight-panel.clientHeight)/2)
+}
+function select(n){
+ current=(n+items.length)%items.length
+ const b=items[current]
+ el('#caption span').textContent=(current+1)+' / '+items.length
+ shot.alt=el('#caption strong').textContent=b.querySelector('strong').textContent
+ shot.src=b.querySelector('img').src
+ if(!dialog.open)dialog.showModal()
+ scale(false)
+}
+for(const btn of all('nav button'))btn.onclick=()=>filter(btn.dataset.group)
+for(const btn of frames)btn.onclick=()=>select(items.indexOf(btn))
+reveal.onchange=()=>filter(group)
+el('#exit').onclick=()=>dialog.close()
+el('#next').onclick=()=>select(current+1)
+el('#prev').onclick=()=>select(current-1)
+shot.onclick=zoom.onclick=()=>scale(!panel.classList.contains('wide'))
+dialog.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='Escape'){e.preventDefault();dialog.close();return}
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault()
+  select(current+(e.key==='ArrowRight'?1:-1))
+ }
+})
+filter('')
+</script>
+</body></html>

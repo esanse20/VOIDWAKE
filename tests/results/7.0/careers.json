@@ -1,0 +1,104 @@
+[
+ {
+  "total": 301,
+  "costs": 33
+ },
+ {
+  "strategy": "cadet",
+  "spending": "training",
+  "firstNode": {
+   "turn": 1,
+   "minutes": 11.5
+  },
+  "firstSuit": {
+   "turn": 2,
+   "minutes": 21.6
+  },
+  "allNodes": {
+   "turn": 7,
+   "minutes": 84.2
+  },
+  "fullCrew": {
+   "turn": 7,
+   "minutes": 84.2
+  },
+  "account": 359,
+  "spent": 334,
+  "total": 7,
+  "wins": 7,
+  "earnings": [
+   55,
+   56,
+   46,
+   46,
+   59,
+   47,
+   50
+  ]
+ },
+ {
+  "strategy": "tactical",
+  "spending": "crew",
+  "firstNode": {
+   "turn": 1,
+   "minutes": 10.5
+  },
+  "firstSuit": {
+   "turn": 1,
+   "minutes": 10.5
+  },
+  "allNodes": {
+   "turn": 7,
+   "minutes": 76.9
+  },
+  "fullCrew": {
+   "turn": 1,
+   "minutes": 10.5
+  },
+  "account": 368,
+  "spent": 334,
+  "total": 7,
+  "wins": 7,
+  "earnings": [
+   51,
+   53,
+   53,
+   51,
+   53,
+   51,
+   56
+  ]
+ },
+ {
+  "strategy": "salvage",
+  "spending": "alternate",
+  "firstNode": {
+   "turn": 1,
+   "minutes": 13.1
+  },
+  "firstSuit": {
+   "turn": 1,
+   "minutes": 13.1
+  },
+  "allNodes": {
+   "turn": 6,
+   "minutes": 72.9
+  },
+  "fullCrew": {
+   "turn": 3,
+   "minutes": 38.2
+  },
+  "account": 383,
+  "spent": 334,
+  "total": 6,
+  "wins": 6,
+  "earnings": [
+   62,
+   60,
+   58,
+   70,
+   67,
+   66
+  ]
+ }
+]

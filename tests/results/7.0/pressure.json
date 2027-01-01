@@ -1,0 +1,47 @@
+{
+ "before": {
+  "n": 320,
+  "win": 237,
+  "high": 210,
+  "median": 831,
+  "sent": 0
+ },
+ "after": {
+  "n": 320,
+  "win": 237,
+  "high": 24,
+  "median": 186,
+  "sent": 233
+ },
+ "scrapped": 17,
+ "floorBefore": {
+  "n": 7126,
+  "shut": 3,
+  "none": 8,
+  "other": 927,
+  "hazard": 338,
+  "dashBusy": 0,
+  "throat": 71,
+  "quiet": 1081
+ },
+ "floor": {
+  "n": 30200,
+  "shut": 0,
+  "none": 0,
+  "other": 2721,
+  "hazard": 0,
+  "dashBusy": 0,
+  "throat": 4,
+  "quiet": 477
+ },
+ "floorSame": {
+  "n": 7762,
+  "shut": 0,
+  "none": 0,
+  "other": 723,
+  "hazard": 0,
+  "dashBusy": 0,
+  "throat": 2,
+  "quiet": 136
+ }
+}

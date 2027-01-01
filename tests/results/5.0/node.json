@@ -1,0 +1,11 @@
+{
+ "command": "node --test tests/*.test.js",
+ "tests": 593,
+ "suites": 0,
+ "pass": 593,
+ "fail": 0,
+ "cancelled": 0,
+ "skipped": 0,
+ "todo": 0,
+ "duration_ms": 9967.975667
+}

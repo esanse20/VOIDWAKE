@@ -1,0 +1,51 @@
+PASS cold arrival 0 0 0
+ROOM vanguard {"n":1,"done":"reward","task":"grid","sec":15.88,"hp":128,"actions":0,"perfect":0,"quick":0,"links":{}}
+PASS cold reward 0 0 0
+PASS cold junction 4 0 0
+ROOM vanguard {"n":9,"done":"reward","task":"evac","sec":14.68,"hp":117,"actions":5,"perfect":0,"quick":0,"links":{}}
+ROOM vanguard {"n":16,"done":"reward","task":"boss","trial":"petals","sec":14.65,"hp":117,"actions":33,"perfect":0,"quick":0,"links":{"glass":4,"pierce":9}}
+ROOM vanguard {"n":17,"done":"reward","task":"echoes","sec":10.92,"hp":117,"actions":1,"perfect":0,"quick":0,"links":{}}
+ROOM vanguard {"n":25,"done":"reward","task":"survive","formation":"escort","sec":44.5,"hp":117,"actions":57,"perfect":4,"quick":0,"links":{"glass":11,"pierce":5}}
+ROOM vanguard {"n":33,"done":"reward","task":"evac","sec":16.75,"hp":128,"actions":8,"perfect":1,"quick":0,"links":{"pierce":1}}
+ROOM vanguard {"n":40,"done":"reward","task":"boss","trial":"horizon","sec":22.2,"hp":128,"actions":55,"perfect":1,"quick":0,"links":{"glass":6,"pierce":16}}
+RESULT vanguard true 40 5 81107  contract true credits 188 links [ 'glass', 'pierce' ] developed [ 'glass', 'pierce' ] moves 105
+PASS cold after-vanguard report 1 99
+PASS cold abyss 0 1 99
+ROOM sniper {"n":1,"done":"failed","task":"grid","sec":62.98,"hp":105,"actions":7,"perfect":0,"quick":0,"links":{}}
+ROOM sniper {"n":9,"done":"reward","task":"seal","sec":10.12,"hp":105,"actions":11,"perfect":0,"quick":1,"links":{"glass":2}}
+ROOM sniper {"n":17,"done":"reward","task":"survive","formation":"pack","sec":45.2,"hp":104,"actions":134,"perfect":1,"quick":10,"links":{"trace":35,"glass":23,"back":1}}
+ROOM sniper {"n":25,"done":"reward","task":"grid","sec":14.55,"hp":98,"actions":8,"perfect":0,"quick":0,"links":{"trace":2,"glass":1}}
+ROOM sniper {"n":33,"done":"reward","task":"grid","sec":17.3,"hp":98,"actions":11,"perfect":0,"quick":1,"links":{"trace":1,"glass":3,"pendulum":1}}
+RESULT sniper true 40 5 67239  contract true credits 92 links [ 'glass', 'trace', 'back', 'pendulum' ] developed [ 'glass', 'trace', 'pendulum', 'back' ] moves 101
+ROOM engineer {"n":1,"done":"reward","task":"grid","sec":26.92,"hp":111,"actions":6,"perfect":0,"quick":0,"links":{}}
+ROOM engineer {"n":9,"done":"reward","task":"clear","sec":28.52,"hp":111,"actions":28,"perfect":1,"quick":0,"links":{}}
+ROOM engineer {"n":16,"done":"reward","task":"boss","trial":"petals","sec":18.28,"hp":111,"actions":26,"perfect":0,"quick":0,"links":{"lock":11}}
+ROOM engineer {"n":17,"done":"reward","task":"echoes","sec":27.53,"hp":111,"actions":13,"perfect":0,"quick":0,"links":{"lock":2}}
+ROOM engineer {"n":23,"done":"reward","task":"boss","trial":"echo","sec":24.73,"hp":111,"actions":37,"perfect":1,"quick":0,"links":{"lock":15,"trace":3}}
+ROOM engineer {"n":25,"done":"reward","task":"echoes","sec":15.43,"hp":111,"actions":8,"perfect":0,"quick":0,"links":{"trace":2,"lock":1}}
+ROOM engineer {"n":33,"done":"reward","task":"grid","sec":26.58,"hp":111,"actions":7,"perfect":0,"quick":0,"links":{"lock":3,"trace":1}}
+ROOM engineer {"n":40,"done":"reward","task":"boss","trial":"horizon","sec":28.97,"hp":111,"actions":44,"perfect":2,"quick":0,"links":{"lock":18,"trace":1}}
+RESULT engineer true 40 5 81482  contract true credits 108 links [ 'lock', 'trace' ] developed [ 'lock', 'trace' ] moves 114
+PASS cold after-engineer report 3 242
+ROOM titan {"n":1,"done":"reward","task":"grid","sec":18.92,"hp":176,"actions":0,"perfect":0,"quick":0,"links":{}}
+ROOM titan {"n":9,"done":"reward","task":"survive","formation":"pack","sec":46.28,"hp":176,"actions":25,"perfect":1,"quick":0,"links":{}}
+ROOM titan {"n":17,"done":"reward","task":"survive","formation":"cross","sec":45.02,"hp":176,"actions":22,"perfect":1,"quick":0,"links":{"pierce":1}}
+ROOM titan {"n":25,"done":"reward","task":"precision","sec":42.55,"hp":176,"actions":14,"perfect":0,"quick":0,"links":{"pierce":1}}
+ROOM titan {"n":33,"done":"reward","task":"seal","sec":14.72,"hp":176,"actions":3,"perfect":0,"quick":0,"links":{}}
+RESULT titan true 40 5 107325  contract true credits 191 links [ 'pierce' ] developed [ 'pierce' ] moves 112
+ROOM ghost {"n":1,"done":"reward","task":"grid","sec":15.1,"hp":94,"actions":3,"perfect":0,"quick":0,"links":{}}
+ROOM ghost {"n":9,"done":"reward","task":"clear","formation":"cross","sec":23.98,"hp":94,"actions":28,"perfect":1,"quick":0,"links":{}}
+ROOM ghost {"n":17,"done":"reward","task":"survive","formation":"pack","sec":41.75,"hp":94,"actions":81,"perfect":3,"quick":0,"links":{"pierce":23,"pendulum":11}}
+ROOM ghost {"n":25,"done":"reward","task":"echoes","sec":7.13,"hp":94,"actions":2,"perfect":0,"quick":0,"links":{}}
+ROOM ghost {"n":33,"done":"reward","task":"clear","sec":36.12,"hp":94,"actions":50,"perfect":2,"quick":0,"links":{"pendulum":6,"pierce":29}}
+RESULT ghost true 40 5 79708  contract true credits 103 links [ 'pierce', 'pendulum' ] developed [ 'pierce', 'pendulum' ] moves 107
+ROOM conduit {"n":1,"done":"reward","task":"grid","sec":27.72,"hp":98,"actions":8,"perfect":0,"quick":0,"links":{}}
+ROOM conduit {"n":9,"done":"reward","task":"clear","formation":"cross","mutation":"relay","sec":23.08,"hp":93,"actions":30,"perfect":1,"quick":0,"links":{"storm":1}}
+ROOM conduit {"n":16,"done":"reward","task":"boss","trial":"petals","sec":21.95,"hp":94,"actions":44,"perfect":1,"quick":0,"links":{"storm":12,"lock":13,"guard":1}}
+ROOM conduit {"n":17,"done":"reward","task":"grid","sec":26.02,"hp":94,"actions":13,"perfect":0,"quick":0,"links":{"cloud":5,"lock":3}}
+ROOM conduit {"n":25,"done":"reward","task":"clear","formation":"escort","mutation":"drift","sec":44.33,"hp":90,"actions":64,"perfect":4,"quick":0,"links":{"storm":5,"lock":14,"cloud":22,"guard":1}}
+ROOM conduit {"n":33,"done":"reward","task":"grid","sec":28.25,"hp":95,"actions":15,"perfect":0,"quick":0,"links":{"storm":1,"cloud":5,"lock":2}}
+ROOM conduit {"n":40,"done":"reward","task":"boss","trial":"horizon","sec":38.87,"hp":67,"actions":90,"perfect":1,"quick":0,"links":{"storm":24,"lock":24,"cloud":2,"guard":1}}
+RESULT conduit true 40 5 88015  contract true credits 246 links [ 'storm', 'lock', 'guard', 'cloud' ] developed [ 'storm', 'lock', 'cloud', 'guard' ] moves 107
+PASS cold after-conduit report 6 425
+PASS campaigns 6 cold arrival,reward,junction,after-vanguard,abyss,after-engineer,after-conduit overview {"total":6,"wins":6,"roles":["vanguard","sniper","cryo","engineer","titan","ghost","conduit"],"catalog":{"links":["glass","pierce","trace","back","pendulum","lock","storm","guard","cloud"],"discoveries":["sample","hoist","petals","print","seam","horizon","lens","charted","memory","air","cover"],"done":["route","tuner","bridge","abyss","medic","master"],"research":["solar"],"records":{"salvage":{"attempts":1,"wins":1,"best":40},"shift":{"attempts":1,"wins":1,"best":40},"hounds+outage":{"attempts":1,"wins":1,"best":40},"outage":{"attempts":1,"wins":1,"best":40},"hounds+outage+salvage+shift":{"attempts":1,"wins":1,"best":40}},"dives":5,"depths":5},"records":6}

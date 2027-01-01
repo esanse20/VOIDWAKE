@@ -1,0 +1,181 @@
+/* A single line of telemetry above the eight stops. */
+section.starMap{padding-top:27px}
+.starMap header{height:85px;border:none;padding-bottom:4px}
+section.starMap:has(>header):before{display:none}
+.starMap .route{top:176px;transform:scaleY(.929);transform-origin:top left}
+.starMap .node span{max-width:158px;white-space:nowrap;letter-spacing:0;padding:2px 3px}
+.starMap .node.chosen span{font-size:16px}
+.starMap .node.closed button{background:#24232b;color:#eebba1;border:1px dashed #e2a688}
+.starMap .lineStrip,.vintage{display:flex;align-items:center;justify-content:space-between;width:100%;margin-top:5px;height:45px;padding:0 18px;font:16px var(--ui);border-color:#77fde334;background:linear-gradient(90deg,#122b36dd,#04131ceb);color:var(--fog);gap:8px;letter-spacing:0}
+.starMap .lineStrip strong,.lineStrip .openLog{color:var(--mint);display:flex;align-items:center;gap:8px}
+.lineStrip>span,.lineStrip>strong{display:flex;align-items:center;gap:7px;white-space:nowrap}
+.lineStrip b{color:var(--ivory);font-weight:500}.lineStrip .harm b{color:var(--red)}
+.cellSet{display:inline-flex;gap:3px}.cellSet i{width:7px;height:13px;border:1px solid #67808b;transform:skewX(-11deg)}
+.cellSet i.lit{background:var(--mint);border-color:var(--mint)}
+.starMap .flightPlan{grid-template-columns:172px minmax(0,1fr) auto}
+.flightPlan .destination small{letter-spacing:1px;display:block;margin-bottom:4px;line-height:1.2}
+.flightPlan .destination strong{font-size:22px;line-height:1.2}
+.flightPlan .destination p{white-space:normal;line-height:1.24;margin-top:5px}
+.flightPlan .offerText{border-left:1px solid var(--line);width:375px;padding:4px 0 4px 24px;font:17px/1.26 var(--ui);color:#eaf1ee}
+.offerText small,.offerText em{display:block;color:var(--amber);font-size:15px;letter-spacing:1.4px;margin-bottom:6px}
+.offerText em{letter-spacing:0;color:#d4beaf;font-style:normal;margin:5px 0 0}
+.rareTrial small{color:#d5b5fe}.flightPlan .riskSwitch.trialKey{width:390px}
+.eosLedger .ledgerBody{height:521px;margin-top:25px}
+.stateGrid,.logIntro{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.stateGrid article,.logIntro>div{background:linear-gradient(111deg,#0f2430ea,#0b1720ba);border:1px solid var(--line);padding:19px 24px}
+.stateGrid article{min-height:180px;border-top:2px solid #598d8c}
+.stateGrid h2{font-size:27px;margin:6px 0 8px}
+.ledgerBody p{font:18px/1.32 var(--ui);margin:7px 0 0;color:#cad9df}
+.logIntro{margin-top:18px;grid-template-columns:1fr 1fr}.logIntro small{color:var(--amber)}
+.logItem{display:flex;align-items:center;background:#091921ca;padding:16px 21px;margin-bottom:6px;border-left:2px solid #668398;gap:20px;font:18px/1.34 var(--ui)}
+.logItem b{flex:0 0 306px;font:18px/1.3 var(--font)}.logItem span{color:#b6cfd8}.logItem span+span{margin-left:auto;color:var(--amber)}
+.logStart{margin:100px auto;text-align:center;color:#c7dce0}
+
+.starMap .nextNote span{white-space:normal;line-height:1.45;text-wrap:balance}
+.eosLedger header .back{display:none}
+.starMap .lineStrip{font-size:17px}
+
+.storyPanel.triple{gap:17px}
+.storyPanel.triple p{font-size:22px;line-height:1.35}
+.storyPanel.triple .decisions{gap:9px}
+.storyPanel.triple .answer{min-height:96px;padding:12px 18px;gap:14px}
+.storyPanel.triple .answer b{font-size:20px}
+.storyPanel.triple .answer small{font-size:17px;line-height:1.23;margin-top:5px}
+.storyPanel.triple .answer:nth-child(3){border-left-color:var(--amber)}
+
+.storyLens img.shot1[src$="tape8.webp"]{width:218%;left:-116%;object-fit:fill}
+.storyLens img.shot0[src$="tape8.webp"]{width:195%;object-fit:fill}
+.art.newItem{background-image:url(../assets/modules5.webp);background-size:400% 400%}
+
+/* Staging uses the same helmet, weapon bench and navigation as the hangar. */
+.hangarBay .prepLink{font-size:18px;padding:12px 18px;border-color:#82dec99e;color:var(--mint)}
+.preparation header .back{display:none}.preparation header button{font-size:18px;padding:14px 18px}
+.dossier{display:grid;grid-template-columns:345px 1fr;gap:26px;margin-top:22px;height:535px}
+.briefSide{position:relative;background:linear-gradient(147deg,#163547d9,#06141dec);border:1px solid var(--line);border-top:2px solid #85cae1;padding:20px}
+.briefSide>div{display:flex;align-items:center;gap:16px}
+.briefSide>div:first-child{min-height:96px}.briefSide h2{font-size:25px;margin-top:8px;line-height:1.13}
+.briefSide>div:nth-child(2){height:89px;border-bottom:1px solid var(--line);border-top:1px solid var(--line);margin:10px 0 25px}
+.briefSide .gunView{display:block;width:135px;height:78px;object-fit:contain;pointer-events:none}.briefSide b{font-size:18px}.briefSide small{letter-spacing:1.2px;font-size:15px}.briefSide p{font-size:19px;line-height:1.32;margin:6px 0 21px}
+.briefSide .briefClear{position:absolute;bottom:18px;left:18px;right:18px}.briefClear button{font-size:17px;width:100%}
+.briefTiles{display:grid;gap:13px;grid-template-columns:1fr 1fr;grid-auto-rows:minmax(160px,1fr);height:535px}.briefTiles.b-style{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr)}
+.briefTile,.briefTiles article{background:#0b1c25ec;border:1px solid var(--line);padding:17px 24px;text-align:left;white-space:normal;display:flex;justify-content:space-between;align-items:center;gap:17px}
+.briefTile>svg{flex:none}.briefTile strong{display:block;font:24px/1.26 var(--font);margin:6px 0 4px;letter-spacing:0}
+.briefTile p,.briefTiles article p{color:#c6d6dc;font:18px/1.3 var(--ui);margin:0;letter-spacing:0}.briefTile.pick{box-shadow:inset 4px 0 var(--mint);background:linear-gradient(95deg,#13423f,#0c212a)}
+.briefTile.pick small,.briefTiles article small{color:var(--amber)}.briefTile small{font-size:15px;letter-spacing:1px}.briefTile:disabled{opacity:.68}
+.b-style .briefTile p{font-size:20px}.b-style .briefTile strong{font-size:27px}
+.b-book{display:block}.briefTiles article{display:block;margin-bottom:12px}.briefTiles article p{margin:8px 0}
+.preparation .logline{max-width:922px}
+.tuneChoices,.evolved,.evolutionCount{margin-top:13px;border-top:1px solid var(--line);padding-top:12px}
+.tuneChoices button{display:block;width:100%;margin-top:9px;padding:10px 15px;text-align:left;font:16px/1.26 var(--ui);white-space:normal}
+.tuneChoices strong{display:block;color:var(--amber);margin:0 0 3px}.evolutionCount{font:16px var(--ui);color:#89decf}.evolved small{color:var(--amber)}
+
+
+.starMap header button{font-size:18px;padding:12px 15px;gap:7px}.starMap header .row{gap:10px}
+.starMap header .money{font-size:20px;gap:9px}
+.starMap header>div:first-child{min-width:0}.starMap header h1{white-space:nowrap}
+.cargoChoice header .back,.supplyScreen header .back{display:none}
+.provisions,.overflowItems{height:525px;margin-top:27px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;grid-template-rows:repeat(3,minmax(0,1fr))}
+.provisions.workday{grid-template-rows:repeat(2,minmax(0,1fr))}
+.provisions .briefTile{padding:16px 27px;background:linear-gradient(112deg,#183346d9,#091820dc)}
+.provisions .briefTile:disabled{opacity:.74}.provisions .briefTile:disabled small{color:#e8c5a5}
+.provisions .briefTile strong{font-size:23px}
+.provisions .buy-raid{border-color:#e38652a0;background:linear-gradient(117deg,#472726ed,#171520dc)}
+.provisions .buy-guard{border-color:#8bf9df8b;background:linear-gradient(117deg,#153b3add,#0e2429dc)}
+.provisions .briefTile:hover:enabled,.provisions .briefTile:focus-visible{background:linear-gradient(130deg,#215357eb,#10222b);border-color:var(--mint)}
+.cargoRow{flex-direction:row;gap:17px;padding:13px 20px;white-space:normal;text-align:left;background:#0e202bdd}
+.cargoRow .art{width:93px;height:93px}.cargoRow>div{flex:1}
+.cargoRow strong{font:22px var(--font);display:block}.cargoRow p{margin:6px 0;font:17px/1.26 var(--ui)}
+.cargoRow em{color:var(--amber);font:16px var(--ui)}.supplyScreen footer button{font-size:17px}
+.supplyScreen .logline{max-width:620px}
+.compare5 .lootImage{height:138px;margin:6px 0 10px}.compare5 .lootImage .art{width:132px;height:132px}
+.compare5 h3{margin-bottom:7px}.compare5 .lootDetail{font-size:16px;color:#afd7dc;line-height:1.21}
+.compare5 p{line-height:1.23}.compare5 small{letter-spacing:0;font-size:16px}
+
+
+/* Training is kept in its own room and uses the same combat HUD. */
+.homeTop .schoolLink{background:#071922e6;color:var(--mint);border-color:#a8e8ed61;font-size:19px;min-height:49px;gap:11px}
+.homeTop .schoolLink:hover{background:#153942}
+.school{display:grid;grid-template-columns:422px 1fr;gap:32px;margin-top:30px}
+.lessons{display:grid;gap:10px}
+.lessons button{justify-content:flex-start;gap:23px;border-left:2px solid #5b7788;min-height:92px}
+.lessons .pick{border-left-color:var(--mint)}
+.lessons i{font:24px var(--ui);color:var(--fog);font-style:normal}
+.lessons small,.mateChoice small{display:block;letter-spacing:1.6px;font-size:14px}
+.lessons strong{display:block;font:22px var(--font);margin-top:7px}
+.lessons svg{margin-left:auto;color:var(--mint)}
+.lessonNotes,.drillWon{background:linear-gradient(112deg,#112938f5,#06131fee 72%);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:24px 48px;min-height:516px}
+.lessonNotes>div+div{width:100%}
+.training p{font:21px/1.48 var(--ui);margin:14px 0;color:#e3e5e3}
+.training h2{font-size:41px;margin-top:10px}
+.training .drillHelp,.lesson-link p+p,.mateChoice+p{font:18px/1.4 var(--ui);color:var(--fog)}
+.drillPreview,.drillDial,.mateChoice{display:flex;align-items:center;justify-content:center;gap:24px}
+.drillPreview{width:100%;height:171px;margin-bottom:26px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 160%,#1d646c88,transparent 71%)}
+.drillPreview .deckPrint{width:100%;height:100%;object-fit:cover;object-position:center}
+.drillPreview .gunView{width:420px;max-width:90%;height:151px;object-fit:contain;position:static}
+.reloadGuide{position:absolute;height:10px;width:62%;bottom:3px;background:linear-gradient(90deg,#6b858b 42%,#9dffe7 42% 70%,#6b858b 70%);box-shadow:0 3px 14px #7deaed55}
+.drillDial{width:136px;height:136px;color:var(--mint);border-radius:50%;border:5px solid currentColor;border-left-color:#447a78;box-shadow:0 0 0 10px #51848125,0 0 0 12px #80ffe925;transform:rotate(-20deg)}
+.drillDial svg{transform:rotate(20deg)}
+.lesson-dash .drillDial{color:var(--amber);border-left-color:#ff8b4930;background:#ff794428}
+.lesson-link .drillPreview{height:104px;margin-bottom:15px}
+.drillPreview .art,.drillPreview b{width:100px;height:100px}
+.drillPreview b{display:grid;place-items:center;font:38px var(--font);border:1px dashed #7badb6;color:var(--mint)}
+.mateChoice{gap:12px}
+.mateChoice button{width:50%;justify-content:flex-start}
+.mateChoice .art{width:48px;height:48px}
+.mateChoice small{color:#c4ced7;margin-top:4px}
+.drillWon{margin:57px 0 32px;min-height:414px;flex-direction:row;gap:65px}
+.drillWon .drillPreview{width:39%;flex-shrink:0;height:232px}
+.training .logline{font-size:18px}
+
+/* The route rail and analysis tabs share one row, also for 4.0 reports. */
+.debrief .recTabs:has([data-a="recTab:path"]) .routeTrace{gap:16px}
+.debrief .recTabs:has([data-a="recTab:path"]) .routeTrace i:not(:last-child){width:8px}
+.debrief .recTabs button{padding:10px 14px;min-width:114px;font-size:18px}
+.history header .row{gap:8px}
+.history header button{font:18px var(--ui);padding-left:16px;padding-right:16px}
+.history .entry small{letter-spacing:1px;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+.causal .expeditionReport{padding-right:10px;overflow:auto;scrollbar-gutter:stable}
+.expeditionReport:focus-visible{outline:2px solid #6fe3ce;outline-offset:3px}
+.reportDatum{padding:0 6px 11px 0;margin-bottom:12px;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.reportDatum strong{font:19px/1.26 var(--ui);color:var(--ivory)}
+.reportDatum.failed strong{color:var(--red)}
+.reportDatum.met strong{color:var(--mint)}
+.reportDatum p{margin:4px 0 0}
+.causal .recLine{font-size:17px}
+.causal .recLine+.reportDatum{margin-top:15px}
+.starMap footer .riskSwitch{padding:9px 16px;min-height:63px;width:489px}
+.starMap footer .riskSwitch b{font-size:19px}
+.starMap footer .riskSwitch em{font-size:16px;margin-top:3px}
+
+#focusHelp{position:absolute;z-index:65;max-width:385px;font:18px/1.39 var(--ui);border:1px solid #609498;border-left:3px solid var(--mint);background:linear-gradient(120deg,#162d39,#07151fee);color:#eafaf5;padding:13px 17px;box-shadow:0 10px 24px #0009;pointer-events:none;overflow-wrap:anywhere}
+#focusHelp[hidden]{display:none}
+.distributionGrid{display:grid;grid-template-columns:1fr 1.04fr;gap:50px;margin-top:27px}
+.distributionGrid>div{background:linear-gradient(100deg,#132739df,#0b1c28d9);border:1px solid var(--line);padding:24px 31px;min-height:503px}
+.distributionGrid p{font:19px/1.38 var(--ui);color:#d1dfe4;margin:12px 0 17px}
+.distributionGrid article{display:flex;align-items:center;gap:24px;padding-top:14px;border-top:1px solid var(--line)}
+.distributionGrid article p{margin:5px 0 13px;font-size:18px}
+.distributionGrid article :is(.art,.gunView,svg){width:78px;height:78px;flex-shrink:0;object-fit:contain}
+.distributionGrid article strong{font:22px var(--font);color:var(--mint)}
+.distributionGrid .oddsInfo p+small{margin-top:24px}
+.salvage .method{color:var(--mint);font-size:18px}
+#focusHelp.forCard{max-width:620px}
+
+#fieldbook{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;overflow:hidden;padding:0;border:0;margin:0;background:#071219}
+#fieldbook::backdrop{background:#071219}
+#fieldbook iframe{display:block;width:100%;height:100%;border:0}
+.pauseNav:has(button[data-a="abort"]) button:not(.primary){min-height:49px}
+.pauseNav:has(button[data-a="abort"]){padding-block:29px}
+
+/* Confirmations sit between the heading and the balance, above all six
+   offers. Longer storage warnings wrap inside the same free space. */
+.supplyScreen header .money{font-size:20px;gap:10px}
+body.supply #toast{
+ left:348px;top:78px;bottom:auto;max-width:364px;transform:translateY(calc(-50% + 6px));
+ padding:12px 15px;font:18px/1.26 var(--ui);text-wrap:balance
+}
+#game[data-volatile] #toast{color:var(--amber);background:#34251e}
+body.supply #game[data-volatile] #toast{
+ padding:8px 12px;font:16px/1.18 var(--ui)
+}
+body.supply #toast.visible{transform:translateY(-50%)}
+

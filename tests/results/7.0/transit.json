@@ -1,0 +1,1584 @@
+[
+ {
+  "warm": false,
+  "version": "7.0",
+  "quality": 1,
+  "landed": [
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 3.5,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 3.2,
+    "next": 16.7,
+    "tail": [
+     0.5,
+     0.5,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 25.1,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 3,
+    "next": 16.7,
+    "tail": [
+     0.5,
+     0.6,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 5.9,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 6.3,
+    "next": 16.7,
+    "tail": [
+     1.1,
+     1.7,
+     1.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 16.9,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 6.7,
+    "next": 16.7,
+    "tail": [
+     1.8,
+     1.5,
+     1.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 22.8,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 5.5,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 37,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 3.6,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 2.3,
+    "next": 16.6,
+    "tail": [
+     0.4,
+     0.5,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 13.4,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 5.3,
+    "next": 16.7,
+    "tail": [
+     0.7,
+     1.4,
+     1.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.2
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 12.5,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 6.5,
+    "next": 16.6,
+    "tail": [
+     1.4,
+     1.4,
+     1.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.2
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 32.2,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 6.9,
+    "next": 16.7,
+    "tail": [
+     0.7,
+     0.5,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 45,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 13.6,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 4.9,
+    "next": 16.7,
+    "tail": [
+     0.5,
+     1.2,
+     1.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 21,
+      "ms": 0.3
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 6.8,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 6.1,
+    "next": 16.7,
+    "tail": [
+     1.3,
+     1.7,
+     1.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 21,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0.1
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 18,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 5.7,
+    "next": 16.7,
+    "tail": [
+     0.8,
+     1.6,
+     1.8
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 21,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 9.4,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 4.1,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     0.7,
+     0.6
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 66,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 2.2,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 2.9,
+    "next": 16.6,
+    "tail": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 54,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 6.6,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 4.7,
+    "next": 16.7,
+    "tail": [
+     0.4,
+     0.4,
+     0.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 54,
+      "ms": 0.3
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 5.2,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 3.6,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     0.6,
+     0.6
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 54,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 4.2,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 2.2,
+    "next": 16.7,
+    "tail": [
+     0.4,
+     0.4,
+     0.2
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 9.6,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 2,
+    "next": 16.6,
+    "tail": [
+     0.4,
+     0.3,
+     0.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 4.5,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 5.2,
+    "next": 16.7,
+    "tail": [
+     1.4,
+     1.8,
+     1.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 16.7,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 6.7,
+    "next": 16.7,
+    "tail": [
+     1.6,
+     1.6,
+     1.7
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.3
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   }
+  ]
+ },
+ {
+  "warm": true,
+  "version": "7.0",
+  "quality": 1,
+  "landed": [
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 3.7,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 3.5,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     1.2,
+     1
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 23.5,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 2.5,
+    "next": 16.6,
+    "tail": [
+     0.5,
+     0.4,
+     0.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 4.5,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 5.8,
+    "next": 16.6,
+    "tail": [
+     1.1,
+     2,
+     1.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 2,
+    "sector": 2,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 17.4,
+    "plan": 3,
+    "tiles": 36,
+    "x": 0,
+    "z": 18,
+    "role": "titan",
+    "weapon": "hammer",
+    "first": 6.9,
+    "next": 16.6,
+    "tail": [
+     1.1,
+     1,
+     1.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 20,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 7.3,
+    "next": 16.7,
+    "tail": [
+     0.7,
+     0.7,
+     1.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 37,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 8.7,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 5.6,
+    "next": 16.7,
+    "tail": [
+     1.2,
+     1.5,
+     0.9
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 15.1,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 5.6,
+    "next": 16.7,
+    "tail": [
+     0.8,
+     0.6,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0.1
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 10,
+    "sector": 0,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 3.1,
+    "plan": 0,
+    "tiles": 30,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "disc",
+    "first": 2.2,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     0.6,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 11.6,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 3.5,
+    "next": 16.7,
+    "tail": [
+     0.4,
+     0.4,
+     0.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 45,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 9.6,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 3.9,
+    "next": 16.7,
+    "tail": [
+     0.9,
+     0.9,
+     1.1
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 21,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 5.6,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 4.2,
+    "next": 16.7,
+    "tail": [
+     0.5,
+     1.4,
+     1.7
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 21,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 18,
+    "sector": 3,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 16.6,
+    "plan": 10,
+    "tiles": 39,
+    "x": 6,
+    "z": 18.4,
+    "role": "vanguard",
+    "weapon": "bio",
+    "first": 5.6,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     1.3,
+     1.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 21,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 8,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 14.8,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 5,
+    "next": 16.7,
+    "tail": [
+     0.5,
+     0.5,
+     0.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 66,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0.2
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 5,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 11.8,
+    "next": 16.8,
+    "tail": [
+     1.6,
+     1.9,
+     1.7
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 54,
+      "ms": 0.2
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 14.2,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 10.9,
+    "next": 16.8,
+    "tail": [
+     1.2,
+     0.9,
+     0.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 54,
+      "ms": 0.3
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0.2
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 26,
+    "sector": 1,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 4.2,
+    "plan": 5,
+    "tiles": 33,
+    "x": 6,
+    "z": 18.4,
+    "role": "titan",
+    "weapon": "gravity",
+    "first": 3.6,
+    "next": 16.7,
+    "tail": [
+     0.4,
+     0.4,
+     0.3
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 54,
+      "ms": 0
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0.1
+     },
+     "useProgram": {
+      "n": 14,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 3,
+      "ms": 0
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "elite",
+    "sourceMs": 4.9,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 3.1,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     0.5,
+     0.6
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0.1
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "battle",
+    "task": "precision",
+    "prev": "boss",
+    "sourceMs": 12.8,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 3.9,
+    "next": 16.7,
+    "tail": [
+     0.6,
+     0.6,
+     1.2
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.1
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "elite",
+    "sourceMs": 8.3,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 6.6,
+    "next": 16.6,
+    "tail": [
+     1.5,
+     1.3,
+     1.4
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.2
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.1
+     }
+    },
+    "programs": 31
+   },
+   {
+    "index": 34,
+    "sector": 4,
+    "kind": "station",
+    "task": "destroy",
+    "prev": "boss",
+    "sourceMs": 16.7,
+    "plan": 3,
+    "tiles": 37,
+    "x": 0,
+    "z": 18,
+    "role": "engineer",
+    "weapon": "rifle",
+    "first": 6.8,
+    "next": 16.6,
+    "tail": [
+     1.4,
+     1.5,
+     1.5
+    ],
+    "profile": {
+     "bufferData": {
+      "n": 25,
+      "ms": 0.3
+     },
+     "texImage2D": {
+      "n": 1,
+      "ms": 0
+     },
+     "useProgram": {
+      "n": 10,
+      "ms": 0
+     },
+     "texSubImage2D": {
+      "n": 1,
+      "ms": 0.2
+     }
+    },
+    "programs": 31
+   }
+  ]
+ }
+]

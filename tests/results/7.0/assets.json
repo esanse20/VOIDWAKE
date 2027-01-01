@@ -1,0 +1,3089 @@
+[
+ {
+  "path": "AGENTS.md",
+  "bytes": 17955,
+  "format": "md",
+  "sha256": "17d57c2908c6a4c243416d14a4b0800e3a2a066ef268fae2578293778e550f55",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "ART.md",
+  "bytes": 6521,
+  "format": "md",
+  "sha256": "e960343306ddb8d3a9fb48c7d3ac8bef0f60370ee9e56725846b701d1fe07505",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "ART_DIRECTION.md",
+  "bytes": 19015,
+  "format": "md",
+  "sha256": "fb631e3e0c3aebb773e3358b1ac156575be116120b7e155cb77fa1a60e842550",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "ART_PROMPTS.md",
+  "bytes": 43860,
+  "format": "md",
+  "sha256": "4b5152d70014c6ff5e834ca85e5648dc26a76356a7064fe01a663288cde73970",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "ASSETS-3.0.md",
+  "bytes": 8681,
+  "format": "md",
+  "sha256": "f44f9c6ebd8a85302c582f5dc282fec4e0fefa9a6a9788959db8d7b55fd7fd4d",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "ASSETS.md",
+  "bytes": 15451,
+  "format": "md",
+  "sha256": "fc358262a4d87ee86bd929331bf90a8d69cc30a7eac463aa0f5b989907c3a783",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "AUDIO.md",
+  "bytes": 8012,
+  "format": "md",
+  "sha256": "2f87ea090c73ed89fe4dcb260272402c94bf98a46b7f199b38956e0008ba202a",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "BALANCE-4.0.md",
+  "bytes": 21757,
+  "format": "md",
+  "sha256": "4639abbdfdbf60a7b9c92d81de4f3a43a2ec81b28f782d60b8ae06794698bb07",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "BALANCE-5.0.md",
+  "bytes": 124797,
+  "format": "md",
+  "sha256": "78de4c089fb82c67a76d13093efed93d6ca4a9f96b1b56a924032c4790085aff",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "BALANCE-6.0.md",
+  "bytes": 4973,
+  "format": "md",
+  "sha256": "ca3622644484f0875c53b06a3da53baca4f6cac756996f1fb952efd656dc6fd8",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "BALANCE.md",
+  "bytes": 23063,
+  "format": "md",
+  "sha256": "ae4cb9f22d0a1814448c8bce48f0f419183f8f2914f8c24019ac21a1704a5aa6",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "BUILDS.md",
+  "bytes": 13238,
+  "format": "md",
+  "sha256": "6b44d8ead83df72a4ecda7f08f8ef75265b6ad119bca3271310da26cc9b5882c",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "CHANGELOG.md",
+  "bytes": 26500,
+  "format": "md",
+  "sha256": "d198f3b0ece973b4ec167864c8ef80afbdbbd61e8b5d6298d438624793b66e4b",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "DESIGN-5.0.md",
+  "bytes": 26430,
+  "format": "md",
+  "sha256": "9d45feced761be7aef109ab636003786237be3d07bd039786ccfd1a0e330032c",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "DEVELOPMENT-4.0.md",
+  "bytes": 33613,
+  "format": "md",
+  "sha256": "6a9f9460c7a5a8a277c0830a5a400d6d466f9db56b2da92ec06248c57f8788b5",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "DEVELOPMENT.md",
+  "bytes": 25893,
+  "format": "md",
+  "sha256": "20a3c3b3704a4e68a23e2299bc485f19792e53d5d97fa478cc72c6e4bdbf1958",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "DEVELOPMENT6.md",
+  "bytes": 17076,
+  "format": "md",
+  "sha256": "3e3867040c06ad5d675cf2aec406043a8e1fb85381bcc8d910e86dc18807f4a4",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "DEVELOPMENT7.md",
+  "bytes": 12855,
+  "format": "md",
+  "sha256": "cd6f17971ed6800325ae94938e3f9db6e3e88361921558d7ce60cc4c0fb0471a",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "FAUNA6.md",
+  "bytes": 11325,
+  "format": "md",
+  "sha256": "70fb3e2f8af9f1e71bad68bbdb60e00b52ef95ee418172b7bc712318730f8208",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "GEAR7.md",
+  "bytes": 74280,
+  "format": "md",
+  "sha256": "999d3e5f0a31e32f25091b78ee80f3f18c5d2199539eae4088719b2c842fcfd4",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "INTERACTION6.md",
+  "bytes": 45418,
+  "format": "md",
+  "sha256": "75264682b7533870b4abc0f3b3554c7b49a758bca67cec2cd35db0a359d31f9c",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "MIGRATION-5.0.md",
+  "bytes": 8755,
+  "format": "md",
+  "sha256": "395c58e5418017bf30d15b5b470f6647b1c7ee72354cbacd8723b5dde366aca0",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "MIGRATION-6.0.md",
+  "bytes": 3326,
+  "format": "md",
+  "sha256": "b3368a03c9251c44039918f2cd3069ac2a50bfce7b24c744c950842dabff7c78",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "MIGRATION.md",
+  "bytes": 5152,
+  "format": "md",
+  "sha256": "9bbb1e93e5b82adb43d9ee9f22408bc8e0299dc2de7d4963eb8f3b756c0e88f5",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "MISSIONS.md",
+  "bytes": 10037,
+  "format": "md",
+  "sha256": "013c63834a5585c6b46d85b477d0cb188874570729b7e25419d4b81c0dda40a7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PERFORMANCE-3.0.md",
+  "bytes": 40755,
+  "format": "md",
+  "sha256": "d1ac394b073f2d7a96c962ac7fc0cd7187e830f2de20a41526f8e6f39ef5f18a",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PERFORMANCE-4.0.md",
+  "bytes": 31378,
+  "format": "md",
+  "sha256": "1cbf80b60cdb46f443d00ec720924536a659a769d207e8bdd2fe3e002b4b36b1",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PERFORMANCE-5.0.md",
+  "bytes": 27613,
+  "format": "md",
+  "sha256": "67877562356b88f8b24532b097c005637a6958f2a36668ffae39415b6dc8586d",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PERFORMANCE-6.0.md",
+  "bytes": 12546,
+  "format": "md",
+  "sha256": "772f56b2909ee1e3dfa13a7fb3187008b98907fdc503ef05c034adf856c0b44e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "PERFORMANCE.md",
+  "bytes": 34588,
+  "format": "md",
+  "sha256": "c746dffb5ea7f8c48c39cee21a367b00a51d0d3a83457e4abcd7f5cf699f31bc",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "PILOTS6.md",
+  "bytes": 18129,
+  "format": "md",
+  "sha256": "36b46da2e6bbc525eded97f6e62db9f425da0e769192596b1383c9433aa0796c",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PLAN.md",
+  "bytes": 11234,
+  "format": "md",
+  "sha256": "9972feaf537e1569d5c26efafd2866bc26add44a5baf3f8308b6a95f355c28a0",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PRINCIPLES.md",
+  "bytes": 3982,
+  "format": "md",
+  "sha256": "5e8b4ad0fe1a6262fc1b30ae036cddb47f2c88d1ce5a4b84ce914a36fc31f80c",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PROGRESS-3.0.md",
+  "bytes": 82558,
+  "format": "md",
+  "sha256": "7f9915c9a4f739411a2df9c48765623a2b3d8a41aa4f018156504a29e77a11f1",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PROGRESS-4.0.md",
+  "bytes": 38506,
+  "format": "md",
+  "sha256": "69cee24d3d3a1eeb895fd9d70c271f0f9bd6f51555a9aec5f5b762a49bee2b5a",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PROGRESS-5.0.md",
+  "bytes": 33451,
+  "format": "md",
+  "sha256": "7e37f84797e9c4f4346bea4682b3b39b8fc476b8d934eb5583302f3ce7f13d07",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "PROGRESS-6.0.md",
+  "bytes": 5371,
+  "format": "md",
+  "sha256": "f4ca0ba09640d08efa0ca02834b1084bf8d26be5c1e024d4058686e12847ff9e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "PROGRESS.md",
+  "bytes": 48072,
+  "format": "md",
+  "sha256": "c04f05b4068659a3e01e03f95452ab6d13cd1305bcbee3f0a2505b747b87f414",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "QA-2.0.md",
+  "bytes": 9951,
+  "format": "md",
+  "sha256": "9214fce27745f0ebf9ec6e6218020a797f95adba33109a085b6042abe5317d23",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "QA-2.1.md",
+  "bytes": 8417,
+  "format": "md",
+  "sha256": "2c11e9a67040db0fd9b9d4e3caad0197e3dc8600b1c18fef21be94a1de807c19",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "QA-3.0.md",
+  "bytes": 33638,
+  "format": "md",
+  "sha256": "d6455d8cf36dfd4b9fc8a92d098d2c8990cbe49b8c3f82f332fd90e70a51b056",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "QA-4.0.md",
+  "bytes": 16692,
+  "format": "md",
+  "sha256": "797147d18a4d78c33d97b6263b77487feea433b4898984e820135062cd7c63e3",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "QA-5.0.md",
+  "bytes": 30407,
+  "format": "md",
+  "sha256": "0f9ee7ab171b2153366d512f8ba2bf6b785acde20816bab4ed23c874d5ca05a7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "QA-6.0.md",
+  "bytes": 13048,
+  "format": "md",
+  "sha256": "8e1fd791660bc3150c88c245d00511410d9ce2477a37d3356bce968bbe3936a9",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "QA.md",
+  "bytes": 37969,
+  "format": "md",
+  "sha256": "1cd1365931923a90ecf4303e8c786ddf70e6ef9c713b220c476563690e1b9a62",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "README-5.0.md",
+  "bytes": 27698,
+  "format": "md",
+  "sha256": "99cf823287ee6c8eae8c7cbb413c887cf94e29e6b6c0977da9352e9122fd5ddf",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "README-6.0.md",
+  "bytes": 5950,
+  "format": "md",
+  "sha256": "47343a3a31768b1f648ef2e33621a837539dbbbd06c4db960e5ac915a837b8f5",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "README.md",
+  "bytes": 7229,
+  "format": "md",
+  "sha256": "668fc84c547f021f1fe5cfa5f32ae0295b907f3fbfddc4d52c637565435104f5",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "REGRESSION-4.0.md",
+  "bytes": 17978,
+  "format": "md",
+  "sha256": "f3cc58a22cc1df666d2f92215ca7efe2a019132584dabbc34960f923a380d70b",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "REGRESSION.md",
+  "bytes": 15080,
+  "format": "md",
+  "sha256": "19bf2147ec25b1f105563e4828f84e27af0a3b20978b52b4c5cb30427b4eae94",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "RELEASE-4.0.md",
+  "bytes": 9084,
+  "format": "md",
+  "sha256": "79a20b79cdc2cc61a4dc2aced83c7d39531e808aa572591fd17c47e720a1d070",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "RELEASE-5.0.md",
+  "bytes": 8657,
+  "format": "md",
+  "sha256": "eef53871b3df9e6f27fd26a1acb4783f667c3d4aff8f0dcf53b041cf0e2d3884",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "RELEASE-6.0.md",
+  "bytes": 7449,
+  "format": "md",
+  "sha256": "22d221812d4f5b25b3d2744e57533ece6274ca709dc3f935b5b95cd414eef092",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "RELEASE.md",
+  "bytes": 4210,
+  "format": "md",
+  "sha256": "258c0c44e33cdda0ed5813f1eddb19463aa1876bd573efbc8e08c0e416e21de6",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "ROADMAP-5.0.md",
+  "bytes": 6095,
+  "format": "md",
+  "sha256": "cf5476a09d033c463104f0c1b01bcea36f8b2afcc39508ff14d55853d5e06957",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "ROADMAP-6.0.md",
+  "bytes": 1168,
+  "format": "md",
+  "sha256": "9f19a38c518e07a3fd928bbb469e0bdb6dbb7ed3ab03b6efe7dd969e3699e172",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "ROADMAP.md",
+  "bytes": 4686,
+  "format": "md",
+  "sha256": "93cfc8cdb29cae2a552556a7b849243c0dfceebcbdf2785ee32a96f9bd2faaef",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "THREATS.md",
+  "bytes": 22833,
+  "format": "md",
+  "sha256": "faa891cb921a9cc3d61fa1170438aabd6067f633f2e1aff86a108867d8f03c18",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "VISUAL_QA.md",
+  "bytes": 34914,
+  "format": "md",
+  "sha256": "abbe603e4f04108cc98429a9b6011e58ccca6758bae95fd23836049562e30925",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/ending0.webp",
+  "bytes": 279974,
+  "format": "webp",
+  "sha256": "4b613618345970f7f5e306b7cebd571f4c323693b29abdd889d0a74d202919d6",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/ending1.webp",
+  "bytes": 169820,
+  "format": "webp",
+  "sha256": "a8c5940674ab34c34039ba88f2407bfb287ce732cde6d283559b447cec84a125",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/ending2.webp",
+  "bytes": 275348,
+  "format": "webp",
+  "sha256": "e6a9134f04510620430bbee5d99485c96ff339d3493763e8afbad7885bf4103e",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/ending3.webp",
+  "bytes": 311766,
+  "format": "webp",
+  "sha256": "80667d7a5e87df7b441ca2dac147824445c9c82919f41529542266e76402e485",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/glass.webp",
+  "bytes": 183128,
+  "format": "webp",
+  "sha256": "d62df1c565f51ea101b9e0dfc12eb3ea5981c619e3095db453d38de8c7242bba",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/mode0.webp",
+  "bytes": 55052,
+  "format": "webp",
+  "sha256": "440fd50e99685b3694cde38dc8c83008fac4c190868f7cd6c8a8cd749e6c427b",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/mode1.webp",
+  "bytes": 67992,
+  "format": "webp",
+  "sha256": "bc5905fb61af7bfdc849e6236a2a3a27a899f12fe9d47af1dcf52f5292d7a19f",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/mode2.webp",
+  "bytes": 78278,
+  "format": "webp",
+  "sha256": "b6157b94391fa4ec7da542fdcd9ff1c30b5490fbb24ee1f6dbdefa5c211c912f",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/orbit0.webp",
+  "bytes": 157278,
+  "format": "webp",
+  "sha256": "54240a00c7960ebed2cc932cea0a263dadc83a451c663f769011984ef76e42f7",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/orbit1.webp",
+  "bytes": 145180,
+  "format": "webp",
+  "sha256": "5750f56695142b179aad99e95ea2eb4a3b328d118c0eca050857c74e1ffd6844",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/orbit2.webp",
+  "bytes": 135128,
+  "format": "webp",
+  "sha256": "a3a8f3b148e62c236edffcce2926dfa542eb4671aa89e1fe078f7fb3177e2bb8",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/orbit3.webp",
+  "bytes": 121552,
+  "format": "webp",
+  "sha256": "c291f7ff412cc3b7d17244203ce3652dd0d09192bb317fc3e44872a266178edc",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/orbit4.webp",
+  "bytes": 70242,
+  "format": "webp",
+  "sha256": "631b912cdbcc3c9884bb8b4d3b3e0f061a579b70b87826719a8b42a57f220e87",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/porthole.png",
+  "bytes": 2406118,
+  "format": "png",
+  "sha256": "87b4bd90a9dcf4249522b886aa6fab2c03d0b61f205d04ae380db599042a7e6b",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/silence.webp",
+  "bytes": 284096,
+  "format": "webp",
+  "sha256": "b16a55dc731cce6501dc50abcce5a6cf8f0129eb496c475fbf7e795b8d318f62",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape0.webp",
+  "bytes": 412758,
+  "format": "webp",
+  "sha256": "61321b1af9da3bf8224fbe82ca1ddb196a5552fad12d1d15c9fbd12996db7f4b",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape1.webp",
+  "bytes": 393984,
+  "format": "webp",
+  "sha256": "2bd48357ed74232cb64eed488c0c5fedf37975a17a7ba40f3503521b92ff7a38",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape2.webp",
+  "bytes": 384608,
+  "format": "webp",
+  "sha256": "b124d1e92188e64dd1a325f59af52fb13e30df7706900120ad40bcb09340731e",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape3.webp",
+  "bytes": 346826,
+  "format": "webp",
+  "sha256": "49e1ac6e744ac9531d13061cba1e6a62a534d30d97b7b80e6a7cb7e77da35a5f",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape4.webp",
+  "bytes": 362666,
+  "format": "webp",
+  "sha256": "3b6b7dc42910ab5a90c7f2f7a66aea41bd2266ac34d113295e36f48f0e92d5ae",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape5.webp",
+  "bytes": 413412,
+  "format": "webp",
+  "sha256": "4cb389963dd643e1c99bf8d05fcc1124b95fabc61d6970d9a783d30fe6d70bbb",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape6.webp",
+  "bytes": 339828,
+  "format": "webp",
+  "sha256": "e5d7f66c6381b36a36f36513adc4bc4ceb4c0da7b744809dcf38784b705f3808",
+  "origin": "ImageGen",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape7.webp",
+  "bytes": 496182,
+  "format": "webp",
+  "sha256": "21b7f89597941f323385f490419f56fb477572e6c8e6055acbb0e7dfc9297b3c",
+  "origin": "ImageGen · 5.0",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape8.webp",
+  "bytes": 416182,
+  "format": "webp",
+  "sha256": "ceb0dfe8a873e356553861dbb7ad7ba4b7ceabc9d05f6fc8493cbb701a1d3482",
+  "origin": "ImageGen · 5.0",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/art/tape9.webp",
+  "bytes": 369298,
+  "format": "webp",
+  "sha256": "51113321a4bc5db94ae35110b29d6129f2b09336756ed8eb271b0f850694df5f",
+  "origin": "ImageGen · 5.0",
+  "terms": "OpenAI ImageGen",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/air-belt.ogg",
+  "bytes": 120074,
+  "format": "ogg",
+  "sha256": "d982801ea1ea6f52a722a5ca901e7501c1b1268ddec266c67cef4ec10d66d427",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/air-edge.ogg",
+  "bytes": 184346,
+  "format": "ogg",
+  "sha256": "98af132232cb5d7a755dec58ac05df9da05897b37838c7a2ac2016c6515f96f4",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/air-grid.ogg",
+  "bytes": 161209,
+  "format": "ogg",
+  "sha256": "dd80504a14efe039b754c63df7910c0046c22b671c55e7546eec5a79178efd7e",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/air-mist.ogg",
+  "bytes": 93078,
+  "format": "ogg",
+  "sha256": "8d269c6d3d9e23c5a7c3fcf67ae163d30a803e54c3938afd1545dee766837e08",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/air-rift.ogg",
+  "bytes": 250964,
+  "format": "ogg",
+  "sha256": "d9fb8f75c9bce654175a1506dfdd6a212d7dd1451e29faa46dce296b969b1bd6",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/belt.ogg",
+  "bytes": 1021375,
+  "format": "ogg",
+  "sha256": "bec72d5bfe9cbc61db924e31db8c90b0611b853d34098f847e066dfcb70abf36",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/boss.ogg",
+  "bytes": 1367485,
+  "format": "ogg",
+  "sha256": "db44a137a3f2a071b82e1f08a1c5b21f02f01ca2ed214912701967e24058a8c4",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/breach.ogg",
+  "bytes": 1167233,
+  "format": "ogg",
+  "sha256": "0b8ee6af7dc9d3a1c53461c83ce2acb21e42b9fea71bb73a5925cd1bf7fa6c47",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/edge.ogg",
+  "bytes": 1167430,
+  "format": "ogg",
+  "sha256": "5f67c7391e2baca9c8bf224abf7dd9f9161e09eb386c8d4b9f2138d836f11ec8",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/foley.ogg",
+  "bytes": 582547,
+  "format": "ogg",
+  "sha256": "338def6755a868ca35d5fcc9b180747effb537fa67c03e312659d97f3f4fa40a",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/grid.ogg",
+  "bytes": 1231046,
+  "format": "ogg",
+  "sha256": "5ee1bb443db64849aaa7336c77bd65c1d8a1d5d1500cbfe3e5ee88196a028aa1",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/hangar.ogg",
+  "bytes": 1003441,
+  "format": "ogg",
+  "sha256": "79ee8291bb9d83accc1a25b5eb57d281977a94ad62802b817fd65bb2d5c31cbc",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/heart.ogg",
+  "bytes": 1312655,
+  "format": "ogg",
+  "sha256": "cc2fd8095c54d6764dfd1f945958564bb8018b3daf9312d98899ab401d5f8d10",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/horizon.ogg",
+  "bytes": 1687309,
+  "format": "ogg",
+  "sha256": "8e1fead287486d3225401019e98929fc3d2987555c09cbac1fc39f2e6ea2a79f",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/menu.ogg",
+  "bytes": 1050727,
+  "format": "ogg",
+  "sha256": "3b8f9aff60e666ce7d21cce9a2212e6acb5432ecdff4362aa890daaf0cff0ed3",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/mist.ogg",
+  "bytes": 1084042,
+  "format": "ogg",
+  "sha256": "fd4cf7b6e18c39f0b066be940e87cb90d65ff192e4fd36b8d6dbfccb2aae0352",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/mother.ogg",
+  "bytes": 1392495,
+  "format": "ogg",
+  "sha256": "599dc9fac48f3ff2874bf3764e46d0208d2e512db39ca5296b8dbe9300d4bb46",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/remnant.ogg",
+  "bytes": 1429544,
+  "format": "ogg",
+  "sha256": "cc9513419dd0318a1259bf2a500d29f70cb01eba39063c819a60fe4404d7d3c6",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/rift.ogg",
+  "bytes": 1313181,
+  "format": "ogg",
+  "sha256": "dda78bf79c99d5c35a16dd09e168a990144b601e43bdf1f89a9b983741c3aff6",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/salvo.ogg",
+  "bytes": 148944,
+  "format": "ogg",
+  "sha256": "facb0daf2bcf7b7636d8f395f8d44dfb3546792d5170286f048c464dbbe3e8b2",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/survey.ogg",
+  "bytes": 778901,
+  "format": "ogg",
+  "sha256": "5e953531261ee334e38bd6cfcafb8b6cdcbe9f82e7517fa380a06d1185fa0ae7",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/audio/victory.ogg",
+  "bytes": 875830,
+  "format": "ogg",
+  "sha256": "595641b3a7b7a0170a56b71d948a6f9c7c3422453d7d80760524f576a95a1702",
+  "origin": "Sound · 3.0",
+  "terms": "Sound · 3.0",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-beacon.png",
+  "bytes": 189695,
+  "format": "png",
+  "sha256": "dd7e9d8a4d88a3586af54ae4c3daa85ff831f695905eae01863574dced2bf180",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-conduit.png",
+  "bytes": 200938,
+  "format": "png",
+  "sha256": "b69cd769f5bd904285718077798252e3210f8f54e8f274200d045c2fd02416f2",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-cryo.png",
+  "bytes": 176819,
+  "format": "png",
+  "sha256": "113f8585e3745f02ec8b3cfa81a5ecb42af9edef4526b2d362054e7503179584",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-diver.png",
+  "bytes": 200791,
+  "format": "png",
+  "sha256": "893ffe40a18887f8c4db24118fb4b0d75ea2fb32e9247c65d951ae3053242235",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-engineer.png",
+  "bytes": 192115,
+  "format": "png",
+  "sha256": "f4e0dee181ce9decc9de5221485bd2cb8e0b3af910eefd7e2e8660bbd521d82f",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-ghost.png",
+  "bytes": 159009,
+  "format": "png",
+  "sha256": "afeef8ed6252a9abdb7a2bed9f57f047419d7229213bfee66a3c6b07a1337a19",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-marrow.png",
+  "bytes": 202145,
+  "format": "png",
+  "sha256": "72125369b6c4685aa554e14c0e3e90724d0e5ce1e0ed472210e32e7d742677ea",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-sniper.png",
+  "bytes": 180684,
+  "format": "png",
+  "sha256": "7f3e7cae8a4596931f3e85efe5a1383f7d6cc9c0785a7c857d2e52b15f9dc773",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-titan.png",
+  "bytes": 185881,
+  "format": "png",
+  "sha256": "7df9698702e3c4f9513c79dbdaf727ddcabb62844afefd2b759ff65c4938f40d",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/h-vanguard.png",
+  "bytes": 178346,
+  "format": "png",
+  "sha256": "995b598c502c8d9e24a60a993b052966d3525664d64c18fa3d205f4d5337e4dc",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/specimens.webp",
+  "bytes": 244232,
+  "format": "webp",
+  "sha256": "13476dac75953306ffcbacb24111294569d2ac80c734cfbe75d0145d375903c4",
+  "origin": "VOIDWAKE 6.0 · Chrome",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-arc.png",
+  "bytes": 213864,
+  "format": "png",
+  "sha256": "829a8acd42227cea5eaeb032959a805485f1cc6224b43bdae2591355de7959cb",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-bio.png",
+  "bytes": 199665,
+  "format": "png",
+  "sha256": "a3e55b2eadaea79687f896448540c26d725a16ecad9a58d05dc72f777471856a",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-blade.png",
+  "bytes": 93130,
+  "format": "png",
+  "sha256": "6362a0f5c924a2d20186c4335b1b6dd77e41e5aaa2cfbf1959f192843dbb8b2c",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-disc.png",
+  "bytes": 199985,
+  "format": "png",
+  "sha256": "e4cdee996add98950d9f6c05b8b855eac04a3ea17f34510373ce45d3a610b701",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-gravity.png",
+  "bytes": 157627,
+  "format": "png",
+  "sha256": "e933e3ad517833ece1882491795462012c1e3b6866ce6239d9e0a0738db7f9eb",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-hammer.png",
+  "bytes": 153075,
+  "format": "png",
+  "sha256": "1269dec204b9b50d44168daf49f4261e33de891293e6016be9cff98c34c4117c",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-plasma.png",
+  "bytes": 227034,
+  "format": "png",
+  "sha256": "a566340941a67d58d47ad391eddc0a51eb34dd670a115d356e770018e3e7c274",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-rail.png",
+  "bytes": 160112,
+  "format": "png",
+  "sha256": "6f648df37826865dbf4a08367cd74c910342f4e0aec204c19efaf6edd582c7f2",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-rifle.png",
+  "bytes": 160066,
+  "format": "png",
+  "sha256": "397fa663f61ce4e51685fba727f67ecbebe00a38f480bec42650ace04a9a5da5",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-scatter.png",
+  "bytes": 191711,
+  "format": "png",
+  "sha256": "5c3e9f303f8d53bb65842cfe21ede54cf79a601f1d0ab4ba91ccf7bf16d2b49f",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/catalog/w-twins.png",
+  "bytes": 192085,
+  "format": "png",
+  "sha256": "bd40759d40ea1bfa629bc17c252d6924d0bdd9b73d17479863cb5ceba943948a",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/logo-on-dark.svg",
+  "bytes": 31882,
+  "format": "svg",
+  "sha256": "4e213ad0406784345636c197232f3835a8c3ca24abf7c8b5abcacc5fb51b7e75",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/logo-on-light.svg",
+  "bytes": 31882,
+  "format": "svg",
+  "sha256": "249fe92ef3d647a7e965b08319828d92a9ff9eb42903c9725d6e4b66bd151ffb",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/logo.svg",
+  "bytes": 677,
+  "format": "svg",
+  "sha256": "d58f508aef1bc971bb18099251cb41999354941703291bf3e257503044d82b56",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/modules.webp",
+  "bytes": 984166,
+  "format": "webp",
+  "sha256": "afb1b4f0375eb3206610def9fd0140aec29e9240e6b5e57bfc491f7fc6359f4b",
+  "origin": "Кадр",
+  "terms": "VOIDWAKE / материалы сцены",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/modules5.webp",
+  "bytes": 316124,
+  "format": "webp",
+  "sha256": "a69ba89f7ab960002490103d042dde30a74dea4e86e2784fda39556a48f54a24",
+  "origin": "16 рендеров из Chrome · 5.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/deck0.webp",
+  "bytes": 285826,
+  "format": "webp",
+  "sha256": "d13b17523af8b361decf0ebbdba7b80ceadc7aee47fffa220ce3b60568515ff4",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/deck1.webp",
+  "bytes": 320844,
+  "format": "webp",
+  "sha256": "7ba0b6a438385f8f69e412d2af1f6050c93a388721d11178ebc9ae88fcfc2017",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/deck2.webp",
+  "bytes": 296094,
+  "format": "webp",
+  "sha256": "f8050840f10b18400f3fb2114e10af1c7571b55b291db634e5e0ec642f643ffb",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/deck3.webp",
+  "bytes": 307802,
+  "format": "webp",
+  "sha256": "26ca9263181c110b08c62a2e0a5958bb02068318c030c5a142b49c154c454ae0",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/deck4.webp",
+  "bytes": 280430,
+  "format": "webp",
+  "sha256": "6180717df49287ce499712c22fd41cba1c72002b1c12c27e66c7a8e79ea8eccc",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/normal0.webp",
+  "bytes": 141990,
+  "format": "webp",
+  "sha256": "79884d99e12ba18e5e14a435ac9b1265762e66d46a436c0085e0471ac56dbc84",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/normal1.webp",
+  "bytes": 182672,
+  "format": "webp",
+  "sha256": "2f4d9a63f02c9105f600d86b55f539dc00136bedd743589cfd639351717084e3",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/normal2.webp",
+  "bytes": 173566,
+  "format": "webp",
+  "sha256": "8d96d3637ad988e2bd19f636976e44dfa3ba0ef3413af43cd0eb0445edd69fe7",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/normal3.webp",
+  "bytes": 188270,
+  "format": "webp",
+  "sha256": "9361640c20dd34fec8d6d6d7ad5cc86e028cfa9ca11c277de54a1c9e1d005cec",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/normal4.webp",
+  "bytes": 133040,
+  "format": "webp",
+  "sha256": "8888e88b0f2aea075336af8be68ee8055cdbe9bccb3fb382b0c6e9c9b21c7fc0",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/surface0.webp",
+  "bytes": 183172,
+  "format": "webp",
+  "sha256": "87f19500ffcaea9fb4f88950982c29f14be38cade6e9b944d6ada3727dd18237",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/surface1.webp",
+  "bytes": 200228,
+  "format": "webp",
+  "sha256": "11e03a8bcd0e143929c2269baf00b3a98411cb12c02c17650d3d175a6bc02a79",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/surface2.webp",
+  "bytes": 196130,
+  "format": "webp",
+  "sha256": "167af3fd737dd69193d814a09665aea4ba80fbbd827c0d4f6f82aec9bf74d1b5",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/surface3.webp",
+  "bytes": 193046,
+  "format": "webp",
+  "sha256": "733552452a959c76f54275f2dfa93b0666bc06bc631bbf92641aeca3cd6ea237",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/plates/surface4.webp",
+  "bytes": 161340,
+  "format": "webp",
+  "sha256": "9249322c6ebf6523f70d2e5ba24d3e1faf21619ce8ef2df9ad3ff20f415fff7b",
+  "origin": "Рендер текстуры · tests/browser/plate-art.js",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/sigil.svg",
+  "bytes": 302,
+  "format": "svg",
+  "sha256": "a411af64934a6df11a0efc1857a1055c16b6c4f276a2841cdfeda7ea40bc38e4",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "assets/wordmark.svg",
+  "bytes": 951,
+  "format": "svg",
+  "sha256": "bc0a7e2ca3b1ed69f2919dd0e138a80629548d2bb8bb53caeece2c9259ef8424",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/academy.js",
+  "bytes": 7271,
+  "format": "js",
+  "sha256": "c7129fa733fd542bbd21ce18720fccef6c2caed8ded67eb26b8d2ea7d94543bc",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "data/beasts.js",
+  "bytes": 6507,
+  "format": "js",
+  "sha256": "699ddb85808d875427ba0f386fcb1da91e1e6c0fa23677446ee162598cb271cb",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/circuits.js",
+  "bytes": 6075,
+  "format": "js",
+  "sha256": "fbcded07de4edc00f843a368b96eadfd65e63142c3c45ca0ef636ef119e6c523",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "data/coatings.js",
+  "bytes": 1918,
+  "format": "js",
+  "sha256": "55f36db0cad0c3b9f051e334305000d0f5fb7620608ffa3f653e26f40e31c568",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/depots.js",
+  "bytes": 1040,
+  "format": "js",
+  "sha256": "2b8b206789b858dfd64107bf93242282ce7f6d344ee10bfe40f6d7629b058fcc",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/equipment7.js",
+  "bytes": 10605,
+  "format": "js",
+  "sha256": "c58e8af2b20ee5d2758c6994a7e01fb0634223a6b53e3d6168fa433094a6ac3e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "data/events.js",
+  "bytes": 7993,
+  "format": "js",
+  "sha256": "7878a9cdc12e00fe5a251875444bd737c12d62203e13facd48b5a92e926b0840",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/expedition.js",
+  "bytes": 6532,
+  "format": "js",
+  "sha256": "33d97b7a96e338dc7e6e9674e4afe99fb4c911c4377b831ae72a12bed1c5b9d6",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/fieldcraft.js",
+  "bytes": 13680,
+  "format": "js",
+  "sha256": "b26c67b5005bcc24b1da7137b9a83d9b17b0aa7b766e49e51b330610f0542a8d",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "data/gear.js",
+  "bytes": 14053,
+  "format": "js",
+  "sha256": "cd1ebf3c1ae8255835e7aa885746284adc17ec652cf03239050c807039399d65",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "data/missions.js",
+  "bytes": 1736,
+  "format": "js",
+  "sha256": "42a86cd5f8e6d94c7de3d27d04c80d4ec6da5fe11fc610d6d7823277191a4886",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/perks.js",
+  "bytes": 4673,
+  "format": "js",
+  "sha256": "761ab93b584584c9b645070377eaee04a844c5ee1b852767bf8a7a95210cadab",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/signals.js",
+  "bytes": 7127,
+  "format": "js",
+  "sha256": "693b9f3fb00a6ac481160825c5a36e1b4772efe98db27b3df7702ab505517598",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/styles.js",
+  "bytes": 14373,
+  "format": "js",
+  "sha256": "2dd60d529e98d061bb166be8f6ec6d4568aa5865fb61de948ea20648a4bfbc03",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "data/suits.js",
+  "bytes": 1240,
+  "format": "js",
+  "sha256": "a8f8a998f9b1b8063e70263603520708b00d6ca8fe018bf99586d4733f123993",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/threats.js",
+  "bytes": 3111,
+  "format": "js",
+  "sha256": "2dd86b42b49c2dad4bdb829ac8f67bb5af979ce30258e059ba4ee3aaebfdb281",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/transmissions.js",
+  "bytes": 4185,
+  "format": "js",
+  "sha256": "ea07bb121e62add409767cf231fdab196b31f68bc9bbe6eedbc63216f3e025cd",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "data/watch.js",
+  "bytes": 3572,
+  "format": "js",
+  "sha256": "e3ef2722b324a6bcac4765b95812266dc79e8913657d4da5098b446ca89629e1",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "data/world.js",
+  "bytes": 4041,
+  "format": "js",
+  "sha256": "d9969f219533a1b43051a95d394238e4a7df9fa107be62bbfa37d2c3c6d1e8b1",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/README.md",
+  "bytes": 5331,
+  "format": "md",
+  "sha256": "8b8b8b02f1c66eec29f443082cd848d0b63786c94249b5a9d61abc48c16a89a8",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/VOIDGLYPH-UI.ttf",
+  "bytes": 24408,
+  "format": "ttf",
+  "sha256": "9d09c48a324f5fe3a25740e37071f793bbc6b09a49505eb1430fed23f3331261",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/VOIDGLYPH-UI.woff2",
+  "bytes": 9828,
+  "format": "woff2",
+  "sha256": "d84085990bfba1918ebccf7a7276e4e50a1543a9badcd3f69ca246ac0a4d575d",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/VOIDGLYPH.ttf",
+  "bytes": 24672,
+  "format": "ttf",
+  "sha256": "8ead1a0df31b10ef53845a414e3c03912c0ad921d2f8330134f10794cfa89eb9",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/VOIDGLYPH.woff2",
+  "bytes": 10212,
+  "format": "woff2",
+  "sha256": "dd9b63226e31351fe1127ac22bbcd1152792a79cb1fa8dcdc215e3a75cb583b1",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/build.py",
+  "bytes": 6317,
+  "format": "py",
+  "sha256": "b7b1018fea9661944699b3569acd4940d056789a7510106ef36054937630af10",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/index.html",
+  "bytes": 12103,
+  "format": "html",
+  "sha256": "417de0f9cab9552a54444d1563be0b6ebe362a1efbeff19c5698cd0e86c1172b",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/logos.py",
+  "bytes": 667,
+  "format": "py",
+  "sha256": "6bbdf15bbc8c43684bf987784bb183c5889be6e9a54232ba268936abb534d88d",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/outlines.py",
+  "bytes": 19327,
+  "format": "py",
+  "sha256": "cce623f3793df45104ed895a401fc9ae9ae184f3143d2feebddf20ee0d48f23b",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "fonts/repertoire.js",
+  "bytes": 893,
+  "format": "js",
+  "sha256": "2ab17fc6ba5d95cd3c1a6e156d4a241022f8d2aeddcbf6f981b3f9b73469c118",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "index.html",
+  "bytes": 1246,
+  "format": "html",
+  "sha256": "7760f0b50a6433a3f9d377235252c110f062ace64d5c422e99c69c5b4465a22d",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "package.json",
+  "bytes": 33,
+  "format": "json",
+  "sha256": "89c47db7851f89caec72da4f215ebc21cf1e294aeef3b45d2583562d846ab035",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "server.py",
+  "bytes": 5743,
+  "format": "py",
+  "sha256": "265e6fb73568316c8809cbd18291286ab9ba00cd43cfa4e219ee166fcf86b718",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/academy.css",
+  "bytes": 4235,
+  "format": "css",
+  "sha256": "c9407581c10fedfa881bf79fcacdd5ed6b16c135367798cc07d05e3b6a34fb10",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "src/academy.js",
+  "bytes": 6340,
+  "format": "js",
+  "sha256": "47448884862d1c0a5118d6435218f7b3423bb24c1f5e584adce8574c93fc31a1",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/academyUi.js",
+  "bytes": 5793,
+  "format": "js",
+  "sha256": "f49a98e32f67ee68b744c86b86345066a93b5b2a1313e56255a85f655aed7c03",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "src/afterflight.js",
+  "bytes": 6042,
+  "format": "js",
+  "sha256": "5893931fa1438bebe6e4d723c1793495103dbe466ab92cbf6d4f82c5bb470b06",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/ai.js",
+  "bytes": 13408,
+  "format": "js",
+  "sha256": "32204505cc54845ad8cf93889af37390b1462fea98aa41b7f8f2e69255e3475e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/airlockState.js",
+  "bytes": 2946,
+  "format": "js",
+  "sha256": "d7e4ff3460ecd5d68a2b67fd597803211adfd3a4de50c5cc5190f8ae63f56c50",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/annex.js",
+  "bytes": 1833,
+  "format": "js",
+  "sha256": "a16cf359edaee09fea789ac6d300fb60bd92cebe6935d9ffa2e33b481e79a1b9",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/archives.js",
+  "bytes": 5449,
+  "format": "js",
+  "sha256": "b956349abaed6cff80d6f6726b0f80a50cfee439cf413e9e3aa373fe0dbba670",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/atmosphere.js",
+  "bytes": 3237,
+  "format": "js",
+  "sha256": "171df49126a0906d1251fe6d13c2f7f87d4c7b19b68019cde929302e639fa016",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/audio.js",
+  "bytes": 20087,
+  "format": "js",
+  "sha256": "2489ef2552a1d942c7429cf2cab0087d6158e2b5e50213b25c87961575a39f81",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/beastModels.js",
+  "bytes": 70120,
+  "format": "js",
+  "sha256": "33ac339a5a5899f3688a1d4c165b4013cb3cf1779fca34ab4f3c392dfe12a3e5",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/bioMesh.js",
+  "bytes": 5183,
+  "format": "js",
+  "sha256": "2c66a3b35ffbefddb44c34b24a5962494648e75223669be6f3a957e17aa84d96",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/biomes.js",
+  "bytes": 26929,
+  "format": "js",
+  "sha256": "d55382f65b55a918700569c68fda6bec0c6571d98187429ae02e98cca9505824",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/blueprint.js",
+  "bytes": 4249,
+  "format": "js",
+  "sha256": "03c9e82ca019dd2a1940b7814aab1aa7c6fcc79bc6f4e17cb28a7adfcec7fa22",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/bossModels.js",
+  "bytes": 53310,
+  "format": "js",
+  "sha256": "4241f6926aa5029d71d68336388f16696d7e329cb9cd876c3836a38236cb996a",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/briefing.js",
+  "bytes": 8085,
+  "format": "js",
+  "sha256": "8e7265714bc56dfba3248e0559898c22bdcc8738c7a136bce4b9372d4057a8c7",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/ceramic.js",
+  "bytes": 6745,
+  "format": "js",
+  "sha256": "2ad98f7ede75f1f3e4366b8a096f6d70dc6e2c3e017bcdef3fd917e4070a0ad7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/coatingUi.js",
+  "bytes": 2165,
+  "format": "js",
+  "sha256": "dafa91a8e3e672bf060df868b3a9c298f0c04388c88086a75b1f318039eb16cb",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/combatHud.css",
+  "bytes": 9260,
+  "format": "css",
+  "sha256": "c80347aa30d0ef5a2f9e968c47a12893dc82e68330a8bc5b742d49b793fb5e7c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/combatHud.js",
+  "bytes": 13178,
+  "format": "js",
+  "sha256": "d551f167fd6188df78776e30784214e6ce7d49ca68b0ecd606bbf543cad10a55",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/combinations7.js",
+  "bytes": 1978,
+  "format": "js",
+  "sha256": "f8c21e59c13f150220a56936ed6a23dbdb83c2167014493dc807ba1ce82c8231",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/command.css",
+  "bytes": 22535,
+  "format": "css",
+  "sha256": "4feaa6e94b06e8175ba6b0d907504f3c51501dfd32bd91f3dd355af1a13ecfe3",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/commandUi.js",
+  "bytes": 15208,
+  "format": "js",
+  "sha256": "8cd97e4a7dd594144e0330a92e4ce31ea7cdb76e81eb41f0d76776765377959c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/compartments.js",
+  "bytes": 9007,
+  "format": "js",
+  "sha256": "c9bcf7f5e7e240c740fe92a62c2c615e46213ca448325073661c8ab607ce3715",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "src/components.js",
+  "bytes": 3985,
+  "format": "js",
+  "sha256": "1a5c44e1baf2b655a6ac3f981237333c6c1cb7f3c1ada701bafe88eb43a0cfdd",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/console.css",
+  "bytes": 13743,
+  "format": "css",
+  "sha256": "2ee3263496cf246cc38a12368f3d04b5ceaaba621b26364af94e424dce94a19a",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/contact.js",
+  "bytes": 3014,
+  "format": "js",
+  "sha256": "9d09b39aeee9d676437834ee4ee81a116af172d6ffd529d05911450c1bc8116e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/contour.js",
+  "bytes": 8726,
+  "format": "js",
+  "sha256": "a5a003341a475b010820310b5494a5cf23ea40f3083b3e041b27678e64e74484",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/controls.js",
+  "bytes": 1767,
+  "format": "js",
+  "sha256": "c6ac795cfbb7ab375ee66744e2ba82c12ed763a53e9ac9f913d0c18bada76a8d",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/cradle.js",
+  "bytes": 7147,
+  "format": "js",
+  "sha256": "f56b3fdde44f1ee84f42edcd40f5d1512527894d9336be0fc43f19d79a3afc2c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/deckKit.js",
+  "bytes": 8935,
+  "format": "js",
+  "sha256": "19f755781238bfb14dab6fa24beeeed030bfdb0f110efab78be41282634b7341",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/deckMarks.js",
+  "bytes": 5815,
+  "format": "js",
+  "sha256": "38d477061256789b00351bee7d0dfd1ee76987b8f00adc2eeccd265ec2a588e6",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/deckVista.js",
+  "bytes": 23622,
+  "format": "js",
+  "sha256": "db6600c417a62f3fc218873e6cc25b5f187b6d76490d6c83ee27573c9d2a563d",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/decks.js",
+  "bytes": 5264,
+  "format": "js",
+  "sha256": "2787c3ac33085365e5d16fc3cf4c07da283b90b0e834047fd77eae3153d4bccd",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/density.js",
+  "bytes": 2481,
+  "format": "js",
+  "sha256": "b8c43cf4eb3a0221ea23d73f4e8a02234bf1831c8a4165b1d31fa4d4bb63206e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "src/depots.js",
+  "bytes": 6496,
+  "format": "js",
+  "sha256": "a4244ca264f39f59438d4bbbdc112d6799ff78efbc6f76cab4813fcad936e7e1",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/developer.css",
+  "bytes": 3760,
+  "format": "css",
+  "sha256": "479e158ee759d961f5c912916403a0a2511121ceda4908b5003dbf6244ecaf4e",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/developer.js",
+  "bytes": 13066,
+  "format": "js",
+  "sha256": "e48dc74f27f9c699512b3594b1953cf4e23afa43d93832d972c629d428ab35ad",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/director7.js",
+  "bytes": 6643,
+  "format": "js",
+  "sha256": "b32ca964d51159888877050378eb0670cb55e3bc6211c03c019175181269f7dd",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/discharge.js",
+  "bytes": 19428,
+  "format": "js",
+  "sha256": "ca209b9ba41a835c8d065ee85b029b3eb116c5193085bc37bf17c4f3cdfad9e1",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/discovery.js",
+  "bytes": 7432,
+  "format": "js",
+  "sha256": "209dca3b1d6c91b713c153de1f14d32401bd4ca660a1a510baccb81af40b8de2",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/distribution.js",
+  "bytes": 3048,
+  "format": "js",
+  "sha256": "77ef0ba7a28dc6393c3a7c62f2345e8f3552dd1ecbf6d1edda4d3b2112c99251",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/drillUi.js",
+  "bytes": 6080,
+  "format": "js",
+  "sha256": "4d4d05349d942a9021803e2bbf4e8e62972624d1d2990ef42cb6f87f78a14d0a",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/echo.css",
+  "bytes": 6512,
+  "format": "css",
+  "sha256": "f1e226fb68edf117cbaf2588bb2378231e1344885ab7a04d6c8d1b75448d7bac",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/echoRoom.js",
+  "bytes": 12119,
+  "format": "js",
+  "sha256": "5d08d87794713572c2853d044b0aa8f47c6afd21d5ba720bed349a66bf6fec43",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/equipment.js",
+  "bytes": 7452,
+  "format": "js",
+  "sha256": "1c5d232c43f77223a69fbbb65fa40f06f51c1f45feef918c2a73aabf301e73ff",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/expedition.css",
+  "bytes": 14297,
+  "format": "css",
+  "sha256": "8537c3626518c630f292ca254a10eb59be7bad9bc985d3ad02c8be8e98ecd73f",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/faunaCores.js",
+  "bytes": 12558,
+  "format": "js",
+  "sha256": "6212982c249d862f7d70e87f50f56f6bcc1f0c86e2ac04be357f455ca8d11fbb",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/faunaGait.js",
+  "bytes": 2587,
+  "format": "js",
+  "sha256": "c5bc2c0cc1083ce1d95b385af031e9f78157fa2e463727556c1b1ebd014a2323",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/faunaOrgans.js",
+  "bytes": 17055,
+  "format": "js",
+  "sha256": "d59678121010070b368dc5502b7d22c0e4488a8de1df611632b2ebb65968d4f4",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/faunaSurface.js",
+  "bytes": 22626,
+  "format": "js",
+  "sha256": "e5218cdc0deb5fc1f2504d646de82ef9a7117379fca4f9d3e2c76e44e3650469",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/firearms.js",
+  "bytes": 4808,
+  "format": "js",
+  "sha256": "e0a9297f7c66f59ffa6b792855fc2dad897d4345dafc114aa62ce88e8f7af10a",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/fitting.js",
+  "bytes": 1244,
+  "format": "js",
+  "sha256": "15768509ea413b37886d75b9f83cbdb393a14e0f4889640b42ed73ea11d0e4f2",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/fittings7.js",
+  "bytes": 11989,
+  "format": "js",
+  "sha256": "be352be47d203c9d07355c0f81afda86b182abec8aa3d59e0ba770ca13aff849",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/flightHints.js",
+  "bytes": 4221,
+  "format": "js",
+  "sha256": "acf7e14f47643d793fed6caa41092bd8af54c18970571286d8f9b6bcf55249b0",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/flightLog7.js",
+  "bytes": 5586,
+  "format": "js",
+  "sha256": "acc94d84d48a1070025c91e571bdb8ac8a11596fe6705de6a2aea580e5fa06ff",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/flowUi.js",
+  "bytes": 9099,
+  "format": "js",
+  "sha256": "084e689f2fa424dfe7b6c135e5c2814c35c005d2e264b4c74e5c444cc0ac5595",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/formation7.js",
+  "bytes": 4949,
+  "format": "js",
+  "sha256": "2903735aca7c314e0f435ec3baf740d925465d077db173431be5594fbca4817d",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/handling.js",
+  "bytes": 2618,
+  "format": "js",
+  "sha256": "2422bb28d8f07cdc9121ffbacededbbeb1ad862c0785e10e39b3af4b8ca7280e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/hero.js",
+  "bytes": 6113,
+  "format": "js",
+  "sha256": "fd45c37aae9c531c46be5afd9f826a8bbb6f82fc798b4b22d7e738dc7afdd2de",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/icons.js",
+  "bytes": 4198,
+  "format": "js",
+  "sha256": "2593bad67f1f8ae42850421e0ac8a4efafe08ec5c42b2651b2225c1cfcf9199d",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/impactLayout.js",
+  "bytes": 3225,
+  "format": "js",
+  "sha256": "28ab7a039ac07b7d5bb0f413545c29209b2145f1bc4109bd9c3e101c81b2c0b3",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/incidents.js",
+  "bytes": 2107,
+  "format": "js",
+  "sha256": "ea734083033b6a43af80c6d6b91a07aa04b3e14a6a6b58f89b880252c61117ec",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/instruments.css",
+  "bytes": 11764,
+  "format": "css",
+  "sha256": "3b6193d0b72d71f7ec916227ee4fcd6762455465a7ce81435c8e956a4356f979",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/intents.js",
+  "bytes": 3473,
+  "format": "js",
+  "sha256": "364f31b3da05afe84013174b9707a078108f5afe5d4806329c7ced1e997c3e63",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/interior.js",
+  "bytes": 18484,
+  "format": "js",
+  "sha256": "a89e114e00f733b12ce74a38faab4c745eda393fa76dc817ed9c4744dab0b42b",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "src/keysHelp.js",
+  "bytes": 1980,
+  "format": "js",
+  "sha256": "e775cd96da13036238e8bbb62c65888abfc70cf533a7a1786c2bdbaeae4b4891",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/labPerf.js",
+  "bytes": 2072,
+  "format": "js",
+  "sha256": "9b9b2e5ea1d755d945742ece0e335c45b3d2b8621ecfb79e5a6d8196cda9c6a1",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/labScenario.js",
+  "bytes": 5500,
+  "format": "js",
+  "sha256": "49ed8a63618fe79f50f705453db8d2318f946b1fe92ed86274f82a756b642fa4",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/landmarks.js",
+  "bytes": 6111,
+  "format": "js",
+  "sha256": "d79193d3746f189f6c063e8316e2fac39a82e77260316704eeb6978f10087bfd",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/lightRig.js",
+  "bytes": 5379,
+  "format": "js",
+  "sha256": "6fb25843486d0c6123f0b85c9af23f47c68b5dfe7043a4f73edf161661ca1467",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/loadoutUi.js",
+  "bytes": 13247,
+  "format": "js",
+  "sha256": "ef315e723fb9705a7f0631f9fc620829e7c0f6007535c86e524b86613cdcfcdc",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/main.js",
+  "bytes": 34952,
+  "format": "js",
+  "sha256": "7639b1925d494676a34ca35e3bab3731824b272bbc556ecd3050ad1a708f61a4",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/map.js",
+  "bytes": 8597,
+  "format": "js",
+  "sha256": "6501912ff89a97aad86488d803b6da420352c200dd7cd784dbad88104929c92b",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/missions.js",
+  "bytes": 17602,
+  "format": "js",
+  "sha256": "68fdec5333e80ef32bb3572eb68b2f19531303b939b8c005c8e73d9539565e1c",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/missionsRender.js",
+  "bytes": 8700,
+  "format": "js",
+  "sha256": "8101feb40d2a04f5f2d64728b0a7a4b34e69fddfd57ec10d15e8fceea9c06631",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/monsters.js",
+  "bytes": 26223,
+  "format": "js",
+  "sha256": "16d5903022e880b930e7be9ed04875139f78d70563052045efc94784198434af",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/navigator.css",
+  "bytes": 5744,
+  "format": "css",
+  "sha256": "e9e1bb440335502d7430e4e1b25efc94158c0e8cdf3a4adfb8684b8465b64c7a",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/navigator.js",
+  "bytes": 25729,
+  "format": "js",
+  "sha256": "51a381d8d57f11843833725cca62c62ab59f6173067e3b03d57fd7d100f9a5c8",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/passages.js",
+  "bytes": 6962,
+  "format": "js",
+  "sha256": "8610f4c520227056131d8af43ebc83b46183600c529d4f9a1b65ed1b05aa207e",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/perimeter.js",
+  "bytes": 16126,
+  "format": "js",
+  "sha256": "1888b27c551bfd6856b6a6390ce898c93b209244ac243c8f18a65ffed27e167f",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/phosphor.js",
+  "bytes": 6726,
+  "format": "js",
+  "sha256": "ad3dbf70a0d88754020ab45ca05e1bc8e4dfdacf0ba89dd648ab8ed87b6c5830",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/pilot6.js",
+  "bytes": 8403,
+  "format": "js",
+  "sha256": "d793377cf76b7ea79137f79da9e23e77590d645254dafdc26d4f70116b337cb7",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "updated"
+ },
+ {
+  "path": "src/plans7.js",
+  "bytes": 4316,
+  "format": "js",
+  "sha256": "1565366e5e75ec1694df5a0b780a7ac8c04a7c5425b40fc826ec3777beba8f72",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/plating.js",
+  "bytes": 2675,
+  "format": "js",
+  "sha256": "e429a367ec01018fb70b3847143b6492c95f6d8c7f21ac76f0a7b0915b177051",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/practice.js",
+  "bytes": 4793,
+  "format": "js",
+  "sha256": "006a46cc384e2afb0fff7b24e4dad1617ef64e60cf1e61ec991e83b42c37e4a7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/preflight.js",
+  "bytes": 4952,
+  "format": "js",
+  "sha256": "6597a7cf5f35f1bd58a7ca930b27191b9e8cdd6467f5be4825406e8fd66efb7f",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/profileTransfer.js",
+  "bytes": 1650,
+  "format": "js",
+  "sha256": "23b448c30f9f68238c6ccfcf16b3f0b9669bea58eaefed9b15d41caa57af4adc",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/provisions.js",
+  "bytes": 5377,
+  "format": "js",
+  "sha256": "7c23a448b940b7ffe38383f48012cf255489057bcce0a9b59038ddb9c1840dad",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/reactions.js",
+  "bytes": 2850,
+  "format": "js",
+  "sha256": "e51f63e12f4511509c217cfc966f7100759a8a7f51d6c50afbe0bea7110c6b1c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/receipts7.js",
+  "bytes": 3081,
+  "format": "js",
+  "sha256": "8876fb4bd8904a4b776a056416c3dd7fe2aae3410a019b2ba5d9d4e7f6790b46",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/relicForge.js",
+  "bytes": 7958,
+  "format": "js",
+  "sha256": "1b01783c1de7767817cc1031641dcb09ce8deb85a403a5eef08a741e8660ef95",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/relics.js",
+  "bytes": 24905,
+  "format": "js",
+  "sha256": "edb06b94b1736fadd6823590fed4c6722c84fdff1f505ac3da4801561b2d2b6f",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/renderScale.js",
+  "bytes": 1128,
+  "format": "js",
+  "sha256": "9457f058f4640f6921cb040847ceca407a3a8935173e476d4ad9d1281c08b3ab",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/reports.js",
+  "bytes": 14603,
+  "format": "js",
+  "sha256": "d032988c8b9b39f92480d1c4c9a0d01f4f0548179680753cc1f1268b003510ed",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/rescue.js",
+  "bytes": 1619,
+  "format": "js",
+  "sha256": "7942b6492bf29f557e8cae844865bc6695ec64cafbb3ec9172dba8722c172a00",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/rhythm.js",
+  "bytes": 4433,
+  "format": "js",
+  "sha256": "b65f7181ea00bd539d887be8de4d4a60a0a90c8dbe1c720d96187367d54b955c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/room.js",
+  "bytes": 3540,
+  "format": "js",
+  "sha256": "d3ed466fc9d917a12aeeea01af336f57877b86b3941c6c4712dc09e9440de758",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/roomPrep7.js",
+  "bytes": 1906,
+  "format": "js",
+  "sha256": "690d3493576ad1b9ea0c28b027791acf69c8ac765a397ca3186d4b869f7b440d",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/routeUi.css",
+  "bytes": 30093,
+  "format": "css",
+  "sha256": "90dcd057640f20affec6a8cf711933eed05158fcd3ecd4227029dfbac80db4b4",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/routeUi.js",
+  "bytes": 12274,
+  "format": "js",
+  "sha256": "bd3a70a4990e6fde82ad3df5fb4635c354b512ab12e72cd05e57a863a82b5097",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/run.js",
+  "bytes": 11836,
+  "format": "js",
+  "sha256": "7ce69fc76b88bd84b7e766a698b7520eaef037b3796a9eb69c7592f8ebf52123",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/salvage.js",
+  "bytes": 8628,
+  "format": "js",
+  "sha256": "d4c62919756d5f15e68bab48cf012a4cd31fb61eb74b8c28b15acec8b748dcb6",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/save.js",
+  "bytes": 12959,
+  "format": "js",
+  "sha256": "bd9d8db940bf67d96b787291d80ec311e3a04339431661f0e89eb8716c0aee5e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/scenery.js",
+  "bytes": 9116,
+  "format": "js",
+  "sha256": "59800ff9353b20b394913d3af5468a84e3ab3344a87dbd20289fe324ae1f60f7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/scout.js",
+  "bytes": 5565,
+  "format": "js",
+  "sha256": "a6fd337048ffe909681ea58eb74f32de3d489df6d7d1d63c96db43050f72e9a2",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/seals.js",
+  "bytes": 2037,
+  "format": "js",
+  "sha256": "fbd32f94efb7dba3aa029a9325b1370e6d37c18fbfafa979c04c3f7be017a2eb",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/serviceBays.js",
+  "bytes": 25403,
+  "format": "js",
+  "sha256": "a5fa1751c5bebf60a988879413b9d93d1c3c88a2a9215c0a17a2e1f369644484",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/showcase.js",
+  "bytes": 6360,
+  "format": "js",
+  "sha256": "b2aa0a499b9d8f32f520ef980050e19edf48411a0e738bd173e29864b4fc850c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/sim.js",
+  "bytes": 37024,
+  "format": "js",
+  "sha256": "e62e3cd943f40ab771677d2a36e0c40d9f8d9c829758b2a45a39567c7ea55c91",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/stabilizer7.js",
+  "bytes": 2380,
+  "format": "js",
+  "sha256": "90d1462bcc131ca1111925e4fece314c1d47543bc6e0c9ea9c821e16d1a561ac",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/stationColumns.js",
+  "bytes": 9001,
+  "format": "js",
+  "sha256": "a5609ca93b596f311bf8f3a4533657ca419ad34b4c34e617fd28842d9f69d611",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationContact.js",
+  "bytes": 2809,
+  "format": "js",
+  "sha256": "238487cca1fde2de76e923074c388bfa8c17504d5d12acdbdd489befb17282bb",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationDoor.js",
+  "bytes": 5378,
+  "format": "js",
+  "sha256": "374d9ff85f115b7485b8afab4f47ee94dac995ed231ac990f03d8fef0ee7060c",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationEdges.js",
+  "bytes": 14778,
+  "format": "js",
+  "sha256": "479ab6be6d6b82233483b52849536a1f2759c28716ae5bce6b11c82d9cfa7870",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationFinish.js",
+  "bytes": 3554,
+  "format": "js",
+  "sha256": "408ec4916a338d667db9b075f732bacfb17e0ead0665f4de093dde38d5aa894a",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationForms.js",
+  "bytes": 3793,
+  "format": "js",
+  "sha256": "13c352956cd8f3f4ffd48bb0b71291a69ea211b8bba79979d51a3ea72e4bf4be",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationGoals.js",
+  "bytes": 9047,
+  "format": "js",
+  "sha256": "1441fba99173de22dd406a40511a6e4da6cf6d04eaf594f47c88fba1c222bcd0",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationHull.js",
+  "bytes": 6931,
+  "format": "js",
+  "sha256": "11279a71d201dffb938e3bc3d62dd03f82f14e11f81dea25b68b81b51b99ec1a",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationInstruments.js",
+  "bytes": 1444,
+  "format": "js",
+  "sha256": "b3a42eaee1b5d0aa16aa00f4e38fa975e0d95e77d31f8fc90ca02e7e4dd95063",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stationStage.js",
+  "bytes": 3912,
+  "format": "js",
+  "sha256": "29a6afe1e28bcff320e808ee2ee028051ce5b0015455f288e880fc6d391805a3",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/stockUi.js",
+  "bytes": 4722,
+  "format": "js",
+  "sha256": "d365d7b221631074cb0bca422def725516423ac24014f14d0eaa0fdecad37d8e",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/suitArms.js",
+  "bytes": 28668,
+  "format": "js",
+  "sha256": "47689752057b5bbd9767570afed96ec2a4b9cae8ca68e888098583ad82c694d4",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitClasses.js",
+  "bytes": 27496,
+  "format": "js",
+  "sha256": "574b0bc01500d3ced84acac2460e9a53aa526aa54d0f53dce07a65426b85e2d3",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitForge.js",
+  "bytes": 10137,
+  "format": "js",
+  "sha256": "f01c39cd38ec38e4968379c2bd1e73021fd0575ef6174baa27c6ba6cc5f2c480",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitHull.js",
+  "bytes": 19602,
+  "format": "js",
+  "sha256": "c1c168063541c2d2992944d1bbce3a856febb2ad2b84e34391d55682d90f10f7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitKit.js",
+  "bytes": 10688,
+  "format": "js",
+  "sha256": "b6611bdec6f2d65405fabe0e2962b6973a2a76b9021fcdbe5f21ae2675cd0f25",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitMasks.js",
+  "bytes": 17752,
+  "format": "js",
+  "sha256": "8988c710253aefc954dce4edf42eaf7c92e1366b62a0de4e97d9ad1b7b3cd435",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitMotion.js",
+  "bytes": 38399,
+  "format": "js",
+  "sha256": "62052f23fbc98bf3681e065ae131116ed0a121302ede3d2e7000e6071e2a3585",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/suitRefit.js",
+  "bytes": 5855,
+  "format": "js",
+  "sha256": "55a0a98a1d2830f0431f7aaa7836822080c1fd3a5755c26aab54008d1ee65aa7",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/suitShift.js",
+  "bytes": 11053,
+  "format": "js",
+  "sha256": "8102509a0f050166b119d34449120ff2e7146ee038129c7bbce37785c97e20cd",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "Project",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/systems.js",
+  "bytes": 13945,
+  "format": "js",
+  "sha256": "7fc8335848d68a33efe699cf4ff6f19c5f92c8e1151d408624dcc2477ad6668f",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/telegraph.js",
+  "bytes": 12792,
+  "format": "js",
+  "sha256": "0a9deb2ff223a0696493f89cd422e7ed66e23ceff6908a1237daaff7bc491835",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/threats.js",
+  "bytes": 8439,
+  "format": "js",
+  "sha256": "606b01503d6c4f033b2d3c554345dbc1d788b22ac6c05c58789037111ac6b6b3",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/threatsBoss.js",
+  "bytes": 7035,
+  "format": "js",
+  "sha256": "17af464c845d28765581326431a9a97bc30ff76c8dc5fc5d597c1ca4d764f045",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/threatsView.js",
+  "bytes": 3941,
+  "format": "js",
+  "sha256": "06608a897544c67d129e7a355016658b3f59473c0f256a4c024147820d0c083a",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/traces7.js",
+  "bytes": 5668,
+  "format": "js",
+  "sha256": "748243cb5cef35d70c93d4fc6c9c7d7a8a6f6117c6076b8ebcac0eb5253792df",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/ui.js",
+  "bytes": 18535,
+  "format": "js",
+  "sha256": "b9cf13e4be2a3c1b71e45f684de790d8865020fdd8d087f1b1a7f6d76c2f39a0",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/value7.js",
+  "bytes": 9087,
+  "format": "js",
+  "sha256": "5794b0c7420b9633d63042b617edfeb36909c567d3e29ca328ef7d913f17b847",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/verifyRun.js",
+  "bytes": 6583,
+  "format": "js",
+  "sha256": "c1b30f3f7ff7ce519fa39e543c718f2323bae1be397e06ed913351e7be22d70c",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/view.js",
+  "bytes": 25441,
+  "format": "js",
+  "sha256": "832c2e163c6b57696697007ea384ec4b5c0b4b38c562dbb34da6476d68fc30e2",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/vigil.js",
+  "bytes": 4196,
+  "format": "js",
+  "sha256": "388d5afe7af7c72604eea7414c7b9153821fb333b00f56c935cd771588a73589",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "Project",
+  "status": "added"
+ },
+ {
+  "path": "src/walking.js",
+  "bytes": 12290,
+  "format": "js",
+  "sha256": "c9aefded7206e1fc6af97db64be9a36416bf56f3488cac9e83715e4594ecae31",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/ward.js",
+  "bytes": 19298,
+  "format": "js",
+  "sha256": "30672e1608d487e5f4eb2e2dc4011106c92a1192d7a5e9920cc3be084b33e8f5",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "src/workshop.js",
+  "bytes": 3470,
+  "format": "js",
+  "sha256": "2fb282390dcb2afea0013159a7aa31b4f1c93f794228be2e5f753c8f1cb0d69d",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/workshopUi.js",
+  "bytes": 5234,
+  "format": "js",
+  "sha256": "9768b728a3ef98dd2ea986599bfcbbaaa3806682af21093333b6d5f415426265",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "src/world.js",
+  "bytes": 13747,
+  "format": "js",
+  "sha256": "549d487715cefcbb9e6596ff063caa750e67f9bf80cc0f5273273dfde66c04f6",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "studio/field.js",
+  "bytes": 5548,
+  "format": "js",
+  "sha256": "46cf3242283fb11dcadf20c2d2e71810543ab92a5f51c27a4a3e108740c6702d",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "studio/index.html",
+  "bytes": 3676,
+  "format": "html",
+  "sha256": "01f0d02313f2acf72e23dd6bd9c651eef814cd1f20f3a65169a1fcbda7cd990b",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "studio/options.js",
+  "bytes": 4941,
+  "format": "js",
+  "sha256": "d4cdc8b6c0f0a140e9236fb299dd31eb5fc1e0fa0f548fa7ea6fa556a3ee996f",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "studio/registry.js",
+  "bytes": 3491,
+  "format": "js",
+  "sha256": "39efe1765bb60e3137a5aec4c14fa051b56c9caff923cebd81d009cb3bbf9979",
+  "origin": "VOIDWAKE 6.0",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "studio/studio.css",
+  "bytes": 9926,
+  "format": "css",
+  "sha256": "93d80ddd315dfc94f5ddfddc8fbf711f3ba81fdf6221d30e896d6421bafcede8",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "studio/studio.js",
+  "bytes": 11440,
+  "format": "js",
+  "sha256": "0802283f5c591a06cd5cf3d6c970e42dc6f2170686bdc3e34e481fdae3f1d7b2",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "studio/viewport.js",
+  "bytes": 7766,
+  "format": "js",
+  "sha256": "3a023c75d2a0c087ffb539fba2d9e388629c942cfa7f9fccb39dc676dfcc20f2",
+  "origin": "Проект",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ },
+ {
+  "path": "style.css",
+  "bytes": 19858,
+  "format": "css",
+  "sha256": "58b87cca47768c89d634db8a99b3b01b30ff0e4558cac892e10e5f82bb9a36f4",
+  "origin": "VOIDWAKE 7.0",
+  "terms": "VOIDWAKE",
+  "status": "updated"
+ },
+ {
+  "path": "vendor/BufferGeometryUtils.js",
+  "bytes": 31794,
+  "format": "js",
+  "sha256": "a06c1c27c33a884ddf3218cb005ed6576f6d95920c4c7cff0a86a9360754db19",
+  "origin": "Three.js r174",
+  "terms": "MIT",
+  "status": "unchanged"
+ },
+ {
+  "path": "vendor/LICENSE-three.txt",
+  "bytes": 1081,
+  "format": "txt",
+  "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+  "origin": "Three.js r174",
+  "terms": "MIT",
+  "status": "unchanged"
+ },
+ {
+  "path": "vendor/RoundedBoxGeometry.js",
+  "bytes": 4641,
+  "format": "js",
+  "sha256": "f0cb82abfa308703be4e757129cc6a101c6ab6abacd9dd8678a8f8b10809f87b",
+  "origin": "Three.js r174",
+  "terms": "MIT",
+  "status": "unchanged"
+ },
+ {
+  "path": "vendor/three.core.min.js",
+  "bytes": 370199,
+  "format": "js",
+  "sha256": "5b48b9aeb135d530189b434a983ddf1d9483f67cf52f26adda8622a7bdd30708",
+  "origin": "Three.js r174",
+  "terms": "MIT",
+  "status": "unchanged"
+ },
+ {
+  "path": "vendor/three.module.min.js",
+  "bytes": 336654,
+  "format": "js",
+  "sha256": "55a51b908c29dfe6b9589d4556dba6fb870a14a118646f155b96b0d33e3e2bea",
+  "origin": "Three.js r174",
+  "terms": "MIT",
+  "status": "unchanged"
+ },
+ {
+  "path": "Играть.command",
+  "bytes": 72,
+  "format": "command",
+  "sha256": "ae4d3322355d1dcef8162a2af4beff4182fd487dc4b2dd53d49f15dabb8942e3",
+  "origin": "VOIDWAKE",
+  "terms": "VOIDWAKE",
+  "status": "unchanged"
+ }
+]

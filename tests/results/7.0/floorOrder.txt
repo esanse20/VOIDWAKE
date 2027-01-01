@@ -1,0 +1,13 @@
+FLOOR {"sector":0,"core":false,"cell":"out@0,-4","deck":1,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":30,"bytes":7401600,"changed":384,"max":1,"counts":[23540,28],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":0,"core":true,"cell":"core@-1,-1","deck":9,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":24,"bytes":7401600,"changed":21979,"max":3,"counts":[30888,39],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":1,"core":false,"cell":"out@0,-6","deck":1,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":30,"bytes":7401600,"changed":2588,"max":1,"counts":[23660,28],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":1,"core":true,"cell":"core@-1,-1","deck":9,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":24,"bytes":7401600,"changed":19291,"max":1,"counts":[33758,42],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":2,"core":false,"cell":"out@0,-5","deck":1,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":38,"bytes":7401600,"changed":1,"max":1,"counts":[23274,31],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":2,"core":true,"cell":"core@1,-1","deck":9,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":41,"bytes":7401600,"changed":840,"max":1,"counts":[32456,40],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":3,"core":false,"cell":"out@-3,-4","deck":1,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":30,"bytes":7401600,"changed":729,"max":1,"counts":[23564,28],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":3,"core":true,"cell":"core@-1,-1","deck":9,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":37,"bytes":7401600,"changed":1089,"max":22,"counts":[31334,40],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":4,"core":false,"cell":"out@-3,-4","deck":1,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":30,"bytes":7401600,"changed":655,"max":1,"counts":[23564,28],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+FLOOR {"sector":4,"core":true,"cell":"core@-1,-1","deck":9,"installedMask":true,"sample":255,"restoredDiff":0,"referenceDiff":24,"bytes":7401600,"changed":22177,"max":3,"counts":[35248,41],"gpu":true,"all":[],"median":[null,null],"lost":false,"visible":"visible"}
+CANDIDATE REJECT, different frame
+PASS 10 flat floors, production kept reference framebuffer
+Local requests {"permitted":381,"blocked":0}

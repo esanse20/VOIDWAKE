@@ -1,0 +1,101 @@
+{
+  "binaryFiles": {
+    "webp": 323,
+    "png": 18,
+    "ogg": 22,
+    "ttf": 2,
+    "woff2": 4,
+    "mp4": 4
+  },
+  "sections": {
+    "aligned": 42,
+    "atlas": 25,
+    "frames": 120,
+    "thumbs": 79
+  },
+  "dimensions": {
+    "1600x900": 162,
+    "1960x1334": 1,
+    "1920x2130": 4,
+    "1920x1980": 8,
+    "1344x528": 1,
+    "1476x578": 1,
+    "1302x942": 1,
+    "1542x1400": 1,
+    "1434x1288": 1,
+    "1320x972": 2,
+    "1629x1140": 1,
+    "1240x2160": 1,
+    "2356x2560": 1,
+    "1722x1160": 2,
+    "384x216": 60,
+    "648x441": 1,
+    "648x719": 2,
+    "648x668": 4,
+    "648x254": 1,
+    "648x469": 1,
+    "648x477": 1,
+    "648x582": 1,
+    "648x453": 1,
+    "648x1129": 1,
+    "648x704": 1,
+    "648x437": 1,
+    "397x223": 4
+  },
+  "video": {
+    "board": {
+      "width": 2560,
+      "height": 720,
+      "fps": 30,
+      "seconds": 7.0,
+      "frames": 210,
+      "codec": "avc1",
+      "audio": 0,
+      "tracks": 1
+    },
+    "hammer": {
+      "width": 2560,
+      "height": 720,
+      "fps": 30,
+      "seconds": 7.2,
+      "frames": 216,
+      "codec": "avc1",
+      "audio": 0,
+      "tracks": 1
+    },
+    "petals": {
+      "width": 2560,
+      "height": 720,
+      "fps": 30,
+      "seconds": 7.7,
+      "frames": 231,
+      "codec": "avc1",
+      "audio": 0,
+      "tracks": 1
+    },
+    "storm": {
+      "width": 2560,
+      "height": 720,
+      "fps": 30,
+      "seconds": 8.0,
+      "frames": 240,
+      "codec": "avc1",
+      "audio": 0,
+      "tracks": 1
+    }
+  },
+  "images": {
+    "webp": {
+      "VP8X": 323,
+      "ICCP": 323,
+      "VP8 ": 323,
+      "ALPH": 2
+    },
+    "png": {
+      "IHDR": 18,
+      "caBX": 1,
+      "IDAT": 751,
+      "IEND": 18
+    }
+  }
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "w": 320,
+    "h": 676,
+    "dpr": 1,
+    "scroll": 320,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 390,
+    "h": 844,
+    "dpr": 1,
+    "scroll": 390,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 600,
+    "h": 882,
+    "dpr": 1,
+    "scroll": 600,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 768,
+    "h": 960,
+    "dpr": 1,
+    "scroll": 768,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 810,
+    "h": 960,
+    "dpr": 1,
+    "scroll": 810,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 1024,
+    "h": 768,
+    "dpr": 1,
+    "scroll": 1024,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 1280,
+    "h": 720,
+    "dpr": 1,
+    "scroll": 1280,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 1470,
+    "h": 840,
+    "dpr": 2,
+    "scroll": 1470,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 2160,
+    "h": 1220,
+    "dpr": 1,
+    "scroll": 2160,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  },
+  {
+    "w": 1440,
+    "h": 810,
+    "dpr": 1,
+    "scroll": 1440,
+    "bad": [],
+    "wide": [],
+    "missing": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "stale": false,
+    "images": 8
+  }
+]

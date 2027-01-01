@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Визуальная студия · VOIDWAKE 7.0</title>
+<link rel="icon" href="../assets/sigil.svg">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<header>
+ <a class="brand" href="../" aria-label="Открыть VOIDWAKE"><img src="../assets/wordmark.svg" alt="VOIDWAKE"><span>7.0</span></a>
+ <div><h1>Визуальная студия</h1><p>Просмотр без доступа к сохранениям</p></div>
+ <div class="right"><a href="../fonts/" id="letters">Шрифт ↗</a><button type="button" id="capture">Снимок PNG</button></div>
+</header>
+<nav aria-label="Виды объектов" id="tabs"></nav>
+<main>
+ <aside class="library">
+  <label for="search"><span id="shelfName">Коллекция</span> <b id="found"></b></label>
+  <input type="search" autocomplete="off" placeholder="Найти по названию" id="search">
+  <div id="shelf" role="group" aria-labelledby="shelfName"></div>
+ </aside>
+ <section class="view">
+  <div id="frame">
+   <canvas id="plate" tabindex="0" aria-label="Трёхмерная сцена. Поворот стрелками или мышью, масштаб колёсиком, клавишами плюс и минус"></canvas>
+   <div class="bracket" aria-hidden="true"></div>
+   <div class="legend"><span id="slug"></span><h2 id="name"></h2></div>
+   <div class="reading" aria-hidden="true"><span id="angle"></span><span id="scale"></span></div>
+   <div class="quick"><button id="minus" aria-label="Отдалить">−</button><button id="plus" aria-label="Приблизить">+</button><button id="origin" title="Исходный ракурс" aria-label="Исходный ракурс">⌖</button><button id="wide" title="Развернуть сцену" aria-label="Развернуть сцену"></button></div>
+   <div id="error" role="alert" hidden></div>
+  </div>
+  <div class="transport">
+    <button id="run" aria-label="Воспроизведение"></button><button id="step" title="Один такт" aria-label="Один такт"></button>
+    <input id="frameSlide" type="range" min="0" max="480" step="1" value="0" aria-label="Кадр анимации">
+    <output id="time" for="frameSlide">0,00 с</output>
+    <select id="tempo" aria-label="Скорость анимации"><option value=".25">× 0,25</option><option value=".5">× 0,5</option><option value="1" selected>× 1</option><option value="2">× 2</option></select>
+  </div>
+ </section>
+ <aside id="tools">
+   <div id="details"></div>
+   <fieldset id="optics"><legend>Камера</legend>
+     <label class="inline"><input type="checkbox" id="spin">Вращать автоматически</label>
+     <label class="inline"><input type="checkbox" id="reduced">Ослабить эффекты</label>
+     <label for="zoom">Масштаб</label><input id="zoom" type="range" min="45" max="270" step="1" value="100">
+   </fieldset>
+   <p id="caption"></p>
+ </aside>
+</main>
+<footer><span id="keys">Тяните мышью для поворота · колёсико меняет масштаб · пробел ставит на паузу</span><span id="stats"></span></footer>
+<script>
+ if(location.protocol==='file:'){
+  const message=document.getElementById('error')
+  message.hidden=false
+  message.innerHTML='Для просмотра запустите «Играть.command» и откройте <a href="http://127.0.0.1:8790/studio/">локальную студию</a>.'
+ }
+</script>
+<script type="module" src="studio.js"></script>
+</body>
+</html>

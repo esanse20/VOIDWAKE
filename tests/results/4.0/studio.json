@@ -1,0 +1,18 @@
+{
+  "items": {
+    "crew": 6,
+    "arms": 11,
+    "beasts": 16,
+    "boss": 5,
+    "parts": 50,
+    "signs": 65,
+    "fx": 18,
+    "decks": 5
+  },
+  "steps": 1040,
+  "moves": 102,
+  "weapons": 66,
+  "forms": 257,
+  "plans": 60,
+  "rooms": 115
+}

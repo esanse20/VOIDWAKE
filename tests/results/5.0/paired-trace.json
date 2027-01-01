@@ -1,0 +1,26 @@
+{
+ "reference": true,
+ "pairs": 66,
+ "ticks": 32031,
+ "poses": 1135,
+ "volumes": 630,
+ "bosses": [
+  "sentinel/1",
+  "sentinel/2",
+  "sentinel/3",
+  "mother/1",
+  "mother/2",
+  "mother/3",
+  "remnant/1",
+  "remnant/2",
+  "remnant/3",
+  "heart/1",
+  "heart/2",
+  "heart/3",
+  "horizon/1",
+  "horizon/2",
+  "horizon/3"
+ ],
+ "shots": 1222,
+ "command": "VOIDWAKE3D_REFERENCE_PORT=18784 VOIDWAKE3D_PORT=18785 node tests/browser/visual-trace.mjs"
+}

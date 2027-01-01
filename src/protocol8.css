@@ -1,0 +1,114 @@
+@import url('./duty8.css');
+/* Эос 08. Glass instruments, titanium surfaces and amber controls. */
+:root{--ink:#071017;--ivory:#f2f6f7;--mint:#78f3dc;--amber:#ffc078;--line:#b8dcee30;--paper:#c7d7de;--fog:#abc6cf;--alloy:linear-gradient(112deg,#253844ed,#102330e8);--glass:linear-gradient(124deg,#112532f7,#08121bf7);--cut:polygon(0 0,100% 0,100% calc(100% - 9px),calc(100% - 9px) 100%,0 100%);--warning:#fc8367;--uiSize:19px}
+body{font-variant-numeric:tabular-nums}
+body.home{background:#030b11 url(../assets/art/orbit0.webp) 50% 50%/cover}
+body.home:before{display:none}
+body.home #world{visibility:visible}
+body.home:after{background:radial-gradient(ellipse 42% 85% at 50% 54%,#020a11ee 3%,#010a1291 43%,transparent 86%),linear-gradient(0deg,#02090ff7,transparent 28%,transparent 72%,#02090f98)}
+.home .homeBody,.home .homeBody.continued{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-bottom:24px;pointer-events:none}
+.home .brand{margin:0}.home .brand img{width:622px;margin:0;filter:drop-shadow(0 5px 22px #03131b)}
+.home .homeBody .sub{font:19px var(--ui);color:#e2ebe5;letter-spacing:8.4px;margin:12px 0 49px 8px;gap:15px}
+.home .sub:before,.home .sub:after{content:'';width:48px;height:1px;background:#d99661}
+.home .homeBody nav{pointer-events:auto;gap:4px;width:354px;align-items:stretch}
+.home .homeBody nav button{justify-content:center;gap:10px;font:23px var(--ui);letter-spacing:.7px;min-height:51px;height:auto;position:relative;inset:auto;width:auto;display:flex;border:0;border-bottom:1px solid #93d4e626;background:linear-gradient(90deg,transparent,#08172291 27% 73%,transparent);transition:color .16s,background .16s}
+.home .homeBody nav button:not(.primary):is(:hover,:focus-visible){transform:none;background:linear-gradient(90deg,transparent,#143948d9 20% 80%,transparent);color:var(--mint)}
+.home .homeBody nav button:not(.primary):before{display:none}
+.home .homeBody nav button.primary{color:#0e1b21;background:linear-gradient(106deg,#ffd496,#f8a45f);font:24px var(--font);margin-bottom:10px;min-height:61px;flex-direction:column;gap:3px;padding:12px;clip-path:var(--cut)}
+.home .homeBody nav button.primary:is(:hover,:focus-visible){background:#ffe5b1}
+.home .homeBody nav .beacon span{font:16px var(--ui);color:#3f352a}
+.home .homeTop{top:33px;left:45px;right:45px}
+.home .homeFoot{left:45px;right:45px;bottom:25px;height:52px;font:14px var(--ui)}
+.home .minor8{display:flex;gap:15px;position:absolute;left:50%;transform:translateX(-50%)}
+.home .minor8 button{min-height:44px;background:transparent;font:18px var(--ui);color:#c3d6de;padding:5px 12px;border-color:transparent;gap:9px}
+.home .minor8 button:hover{color:white;background:#193949}.minor8 svg{width:21px;color:var(--mint)}
+.home .homeTop .square{background:transparent;border-color:transparent}
+.home .index img{width:32px}.home .index{color:#cde2e6}
+body button:focus-visible,body input:focus-visible,body summary:focus-visible{outline:2px solid #ffcf8f;outline-offset:-3px}
+body button:not(:disabled):active{filter:brightness(.91)}
+@media(prefers-reduced-motion:reduce){*,*::after,*::before{transition:none!important;animation-duration:0s!important}}
+/* Shared instruments. Keep the 1440 × 810 design grid and the in-flight camera independent. */
+body:not(.inGame,.suit,.home){background:radial-gradient(ellipse at 74% -35%,#254654,transparent 71%),linear-gradient(112deg,#0d1c26,#040a11 86%)}
+body:not(.inGame,.suit,.home):before{opacity:.055}
+section:has(>header):before{width:76px;background:linear-gradient(90deg,var(--mint) 76%,transparent 76% 82%,var(--mint) 82% 90%,transparent 90% 95%,var(--mint) 95%)}
+section>header{border-image:linear-gradient(90deg,#9acacb59,transparent 60%,#718c9c40) 1}
+section>header h1{font-size:45px;letter-spacing:-.4px}
+section>header small{font-size:15px;letter-spacing:2.5px}
+section>footer{border-image:linear-gradient(90deg,#839da238,transparent 60%,#c2d8d85c) 1}
+button,.tag,input:not([type=range]){border-radius:1px}
+button.primary{background:linear-gradient(106deg,#ffd496,#f8a45f);clip-path:var(--cut)}
+button.primary:hover:not(:disabled),button.primary:focus-visible{background:#ffe5bd;box-shadow:inset 0 0 0 3px #fff3d3}
+button:disabled{opacity:.67}
+button.pick:not(.primary),button[aria-pressed=true]:not(.primary){box-shadow:inset 0 -3px 0 var(--mint);background:linear-gradient(135deg,#20434c,#0d252f);color:#afffea}
+header .row>button:not(.back,.primary,.pick),footer .row>button:not(.back,.primary,.pick,.quiet){background:#152832b5}
+header .row>button:hover:not(.back,.primary,:disabled),footer .row>button:hover:not(.back,.primary,:disabled){background:#224451}
+header .tag,.money{background:#050e16b3;border-color:transparent;padding:12px 16px}
+body #toast{color:#e5fffc;border-left:3px solid var(--mint);background:#091820f7;box-shadow:0 12px 35px #01070aaa}
+body :is(button,input,summary,a,select):focus-visible{outline:2px solid #fff4bc;outline-offset:-3px}
+body .danger{color:#ff998b}
+dialog::backdrop{background:#020911bb}
+body dialog{color:var(--ivory);border:1px solid #80aebf4a;border-top:2px solid var(--mint);background:var(--glass)}
+body .meter{background-color:#62757d49}
+@media(prefers-reduced-motion:reduce){.lessonFilm svg *{animation-duration:4.2s!important;animation-play-state:paused!important;animation-delay:-2.7s!important}}
+/* Suit / preparation */
+.suit .hangarBay .roleRail button:not(.pick){background:linear-gradient(90deg,#08141eae,#0918227a);border-bottom-color:#b9daef18}
+.suit .hangarBay .roleRail button.pick{box-shadow:inset 4px 0 var(--mint);background:linear-gradient(90deg,#1d4e54,#0b2637b0)}
+.suit .hangarBay .roleRail button:hover{background:#184052}
+.suit .hangarBay .roleInfo{padding:10px 12px 0 16px;max-height:538px;overflow:auto;background:linear-gradient(105deg,#05111b70,#050c12a8);border-top:2px solid var(--accent)}
+.hangarBay .roleInfo>small,.hangarBay .split small{letter-spacing:1.55px}
+.hangarBay .roleInfo h2{margin-bottom:13px;font-size:43px}
+.hangarBay .roleInfo p{font-size:18px;line-height:1.28}
+.hangarBay .roleInfo .split{border-color:#b8dcee33}
+.inspect8{margin:14px 0 8px}
+.inspect8 summary{cursor:pointer;background:#162732db;color:var(--mint);padding:11px 15px;font:18px var(--ui)}
+.inspect8 summary:hover{background:#234454}
+.inspect8 .stats{margin-bottom:0}
+.hangarBay .roleInfo button.primary{margin:8px 0}
+.hangarBay .turn{background:#08141ecc}
+.hangarBay .seed input{border-width:0 0 1px;color:#ffe1b4}
+.hangarBay .arsenalLink{border-left:2px solid var(--mint)}
+/* Dark alloy controls and glass lists */
+body :is(.briefSide,.trainDesk,.storyPanel,.activeKit,.destination,.brief,.logIntro article,.readings article,.briefWeapon,.store,.beast,.logStart,.loadHeading,.keys button,.tag):not(button){border-color:#9bbfcb38}
+body :is(.briefSide,.trainDesk,.logIntro article,.readings article,.brief,.logStart){background:var(--glass);box-shadow:inset 0 2px var(--mint)}
+body :is(.briefSide,.trainDesk){border-top:0}
+body :is(.slot,.answer,.card,.logItem,.offer,.keys button):not(.pick,:hover,:focus-visible){background:linear-gradient(110deg,#142632ce,#0a1720e6);border-color:#b5cfd024}
+body :is(.slot,.answer,.card,.logItem,.keys button):hover:not(:disabled){background:linear-gradient(112deg,#24444fef,#122936e6);border-color:#92edda99}
+body .keys button kbd,.briefSkill kbd{background:#223644;border:0;border-bottom:2px solid #6f9aa4;border-radius:2px;color:#f0ffff}
+body .setting[role=switch] b{letter-spacing:.7px;display:flex;align-items:center;gap:7px}
+body .setting[role=switch] b:before{content:'';height:9px;width:9px;border:1px solid currentColor;border-radius:50%}
+body .setting.enabled[role=switch] b:before{background:var(--mint);box-shadow:inset 0 0 0 2px #12262b}
+body #focusHelp{background:#06121afc;border:1px solid #6f9aa46b;border-left:3px solid var(--amber);color:#e4eff3}
+body #focusHelp.forCard{font:18px/1.35 var(--ui)}
+body .lootCard.compare7 p{font-size:20px;line-height:1.36}
+body .lootCard .lootImage{background:radial-gradient(ellipse at 50% 63%,#6190a22e,transparent 71%)}
+body .lootCard:is(:hover,:focus-visible) .lootImage{background:radial-gradient(ellipse at 50% 63%,#68d2c33b,transparent 76%)}
+body .slot .art,body .lootCard .art{filter:drop-shadow(0 6px 12px #02091388)}
+body .lootCard small{border-top-color:#c5e7ee2b}
+body .trainBranch{border-top-color:#aacae21f}
+body .trainLabel{border-left:2px solid var(--wire);padding-left:14px;align-self:center;gap:7px}
+body .trainBranch button.locked{background:#050e16b8;border-color:#7893a05c;color:#adc1cc}
+body .trainBranch button.ready{border:1px solid #dca670ac;background:linear-gradient(125deg,#433228,#1c1e1f);color:#ffe1bb}
+body .trainBranch button.live{border-color:transparent;box-shadow:inset 4px 0 var(--wire)}
+body .trainBranch button.selected{outline:2px solid #fef3df;outline-offset:1px;color:#fff;box-shadow:inset 4px 0 var(--wire)}
+body .trainDesk{box-shadow:inset 0 3px var(--wire)}
+body .reportDatum{border-color:#aac1cf36}
+body .reportDatum strong,.readings .recLine b{color:#f3f5ef}
+body .readings article small{color:var(--mint)}
+body .readings .recLine{border-bottom-color:#a4b9cc24}
+body .storyPanel .answer,body .logItem{border-left:2px solid #80b0b886}
+body .storyPanel .answer:hover,body .logItem:hover{border-left-color:var(--amber)}
+body .hud :is(.hudBase,.hudLeft,.hudRight,.skill,#fieldBag){background:linear-gradient(118deg,#050e18ed,#0b1b24bc);box-shadow:none}
+body .hud .gauge.hp{background-color:#2d3e48}
+body .hud .status strong,body .hud .vitalStats span{font-variant-numeric:tabular-nums}
+body .hud .skill kbd{border-radius:1px;border-bottom:2px solid #87a8b7}
+body .hud #altLine{color:#c6d9df;font-size:15px}
+body .hud #task{color:#f4faf8;text-shadow:0 1px 5px #030e14}
+body .hud #fieldBag:not([hidden]){border-left:2px solid var(--mint)}
+body .hudLeft:before,body .hudBase:before,body #fieldBag:before{height:1px}
+body .hud #count:empty{display:none}
+body .hud .pilotMark{opacity:.9}
+body :is(.stats,.money,.meter,.readings,.hud,.setting,.trainDesk,.rank) b{font-variant-numeric:tabular-nums}
+/* Each mark belongs to a specific unseen, actionable item. */
+button[data-notice]{position:relative}
+body button[data-notice]::after{content:'!';position:absolute;inset:1px 2px auto auto;display:grid;place-items:center;min-width:16px;height:17px;font:14px/1 var(--font);color:#18202a;background:#ffc374;clip-path:polygon(0 0,100% 0,100% 73%,73% 100%,0 100%);pointer-events:none}
+.home .homeBody nav button[data-notice]::after{right:18px;top:calc(50% - 9px)}

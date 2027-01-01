@@ -1,0 +1,313 @@
+[
+  {
+    "role": "vanguard",
+    "id": "blade",
+    "list": "needle phase loop",
+    "observations": 436,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 26.859,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 25.43,
+    "hp": 128,
+    "shots": 57,
+    "hits": 55,
+    "damage": 4451,
+    "perfect": 1,
+    "counters": 1,
+    "links": {
+      "back": 1
+    },
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "sniper",
+    "id": "rifle",
+    "list": "claw fang rapid",
+    "observations": 230,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 14.125,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 13.88,
+    "hp": 105,
+    "shots": 60,
+    "hits": 60,
+    "damage": 4452,
+    "perfect": 0,
+    "links": {
+      "pierce": 19
+    },
+    "reloads": 5,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "titan",
+    "id": "hammer",
+    "list": "impact shatter pulse",
+    "observations": 380,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 23.385,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 22.6,
+    "hp": 176,
+    "shots": 25,
+    "hits": 23,
+    "damage": 4452,
+    "perfect": 1,
+    "counters": 1,
+    "links": {},
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "ghost",
+    "id": "twins",
+    "list": "frost shatter wing",
+    "observations": 279,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 17.108,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 15.83,
+    "hp": 94,
+    "shots": 58,
+    "hits": 57,
+    "damage": 4452,
+    "perfect": 0,
+    "links": {
+      "glass": 5
+    },
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "engineer",
+    "id": "gravity",
+    "list": "coil link drone",
+    "observations": 227,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 13.983,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 13.83,
+    "hp": 111,
+    "shots": 23,
+    "hits": 23,
+    "damage": 4451,
+    "perfect": 0,
+    "links": {
+      "storm": 11,
+      "lock": 9
+    },
+    "reloads": 0,
+    "charge": 0,
+    "gpuLost": false
+  },
+  {
+    "role": "conduit",
+    "id": "arc",
+    "list": "coil relay void",
+    "observations": 265,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 16.315,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 16.2,
+    "hp": 98,
+    "shots": 37,
+    "hits": 37,
+    "damage": 4451,
+    "perfect": 1,
+    "counters": 1,
+    "links": {
+      "storm": 11
+    },
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "sniper",
+    "id": "rail",
+    "list": "scope twin fire",
+    "observations": 320,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 19.72,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 19.55,
+    "hp": 105,
+    "shots": 23,
+    "hits": 23,
+    "damage": 4452,
+    "perfect": 1,
+    "links": {
+      "trace": 2
+    },
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "conduit",
+    "id": "bio",
+    "list": "strain spore frost",
+    "observations": 334,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 20.545,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 20.42,
+    "hp": 98,
+    "shots": 54,
+    "hits": 53,
+    "damage": 4452,
+    "perfect": 0,
+    "links": {
+      "cloud": 1
+    },
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "ghost",
+    "id": "scatter",
+    "list": "claw fang phase",
+    "observations": 227,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 13.99,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 13.72,
+    "hp": 94,
+    "shots": 16,
+    "hits": 16,
+    "damage": 4451,
+    "perfect": 0,
+    "links": {
+      "pierce": 11
+    },
+    "reloads": 3,
+    "charge": 0,
+    "gpuLost": false
+  },
+  {
+    "role": "sniper",
+    "id": "plasma",
+    "list": "lava fire claw",
+    "observations": 198,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 12.126,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 12.07,
+    "hp": 105,
+    "shots": 101,
+    "hits": 100,
+    "damage": 4452,
+    "perfect": 0,
+    "links": {
+      "fuse": 6
+    },
+    "reloads": 1,
+    "charge": 1,
+    "gpuLost": false
+  },
+  {
+    "role": "vanguard",
+    "id": "disc",
+    "list": "anchor coil wing",
+    "observations": 307,
+    "phases": [
+      1,
+      2,
+      3
+    ],
+    "wall": 18.951,
+    "fire": false,
+    "won": true,
+    "dead": false,
+    "phase": 3,
+    "t": 18.78,
+    "hp": 128,
+    "shots": 27,
+    "hits": 27,
+    "damage": 4451,
+    "perfect": 2,
+    "counters": 2,
+    "links": {
+      "storm": 13
+    },
+    "reloads": 0,
+    "charge": 1,
+    "gpuLost": false
+  }
+]

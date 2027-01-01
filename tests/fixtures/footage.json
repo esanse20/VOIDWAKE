@@ -1,0 +1,6 @@
+[
+ {"id":"board","seed":"ПОЛЮС-0","role":"vanguard","weapon":"blade","sector":0,"kind":"elite","start":24,"frames":210,"delay":360,"charge":0},
+ {"id":"petals","seed":"ПОЛЮС-1","role":"vanguard","weapon":"blade","sector":1,"kind":"boss","start":0,"frames":231,"delay":300,"charge":0},
+ {"id":"hammer","seed":"ПОЛЮС-3","role":"titan","weapon":"hammer","sector":3,"kind":"elite","start":84,"frames":216,"delay":193,"charge":100},
+ {"id":"storm","seed":"СПЕКТР-44","role":"engineer","weapon":"gravity","sector":4,"kind":"boss","start":1840,"frames":240,"delay":520,"charge":100,"level":9}
+]

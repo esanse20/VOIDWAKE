@@ -1,0 +1,119 @@
+1 reward battle clear 9 128 40 0 0 62
+reload identical true
+2 event cache  0 128 9 0 0 21
+3 event signal  0 128 10 0 0 21
+4 shop shop  0 128 6 0 0 21
+5 reward rescue defend 29 128 44 0 10 67
+6 reward rescue escort 31 128 47 2 10 82
+7 shop shop  0 128 6 0 0 82
+8 reward boss boss 1 128 21 0 0 102
+9 reward elite clear 14 128 45 1 29 122
+10 event cache  0 128 8 0 0 122
+11 event signal  0 128 9 0 0 122
+12 shop shop  0 128 6 0 0 122
+13 reward rescue defend 23 128 43 2 11 131
+14 reward rescue escort 31 128 49 0 11 133
+15 shop shop  0 128 6 0 0 133
+16 reward boss boss 9 128 25 1 11 153
+17 reward battle clear 30 128 62 2 12 175
+18 event anomaly  0 128 10 0 0 175
+19 event signal  0 128 10 0 0 175
+20 repair repair  0 128 6 0 0 175
+21 reward battle precision 30 128 46 2 60 176
+22 reward rescue escort 24 128 49 4 33 178
+23 shop shop  0 128 6 0 0 178
+24 reward boss boss 1 128 28 2 14 193
+25 reward elite clear 22 124 63 5 120 209
+26 event ruin  0 128 9 0 0 209
+27 event signal  0 128 9 0 0 209
+28 reward elite clear 24 128 46 3 113 211
+29 reward rescue escort 21 128 49 1 38 211
+30 reward rescue escort 23 128 49 2 38 211
+31 shop shop  0 128 9 0 0 211
+32 reward boss boss 1 128 34 6 15 221
+33 reward elite clear 22 126 73 4 90 236
+34 event anomaly  0 128 10 0 0 236
+35 event signal  0 128 10 0 0 236
+36 shop shop  0 128 6 0 0 236
+37 reward battle clear 22 128 47 2 62 236
+38 reward rescue escort 17 128 47 4 35 237
+39 shop shop  0 128 6 0 0 237
+40 core boss boss 3 128 46 5 0 243
+epilogue reload identical
+READY [40,5,8,10,5,[true,true,true,true]]
+END 1 [true,0,40,5,5,true,1]
+PASS saved choice 1
+END 2 [true,1,40,5,5,true,1]
+PASS saved choice 2
+END 3 [true,2,40,5,5,true,1]
+PASS saved choice 3
+END 4 [true,3,40,5,5,true,1]
+PASS four choices from one unmodified checkpoint
+[
+  'report',
+  {
+    win: true,
+    echoes: [ 0, 1, 2, 3, 4 ],
+    stats: {
+      quick: 0,
+      combo: 150,
+      crits: 250,
+      shots: 1129,
+      hits: 1066,
+      perfect: 48,
+      resonances: 57,
+      streak: 14,
+      counters: 0,
+      ruptures: 8,
+      links: [Object],
+      sources: [Object],
+      charge: [Object],
+      blocked: 713.0859999999999,
+      reflected: 0
+    },
+    cargo: [
+      'capacitor', 'loop',   'strain',
+      'nest',      'auto',   'wing',
+      'pulse',     'blood',  'halo',
+      'prism',     'link',   'impact',
+      'wake',      'claw',   'coil',
+      'convert',   'echo',   'shatter',
+      'battery',   'saving', 'focus',
+      'plate'
+    ],
+    risk: 0,
+    tech: false,
+    pact: null,
+    harm: [ [Object], [Object] ],
+    milestones: [ 'return' ],
+    ending: 3,
+    startGun: 'blade',
+    bosses: 5,
+    secrets: 10,
+    seed: 'ЛАБ-2',
+    role: 'vanguard',
+    weapon: 'blade',
+    mods: [
+      'twin',   'fang',
+      'frost',  'last',
+      'scope',  'anchor',
+      'mirror', 'needle',
+      'phase',  'spark',
+      'drone',  'bomb'
+    ],
+    sector: 4,
+    kills: 387,
+    time: 1101,
+    damage: 146118,
+    source: '',
+    gain: 42,
+    difficulty: 0,
+    records: 5,
+    rescued: 8,
+    medals: [ 0, 5, 3, 7, 1, 2 ],
+    cleared: 40,
+    date: '29.12.2026',
+    daily: false
+  }
+]
+archive ending 5/5, codex and full report verified after reload

@@ -1,0 +1,155 @@
+[
+  {
+    "width": 1470,
+    "scroll": 1470,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "images": 266,
+    "pairs": 60,
+    "movies": 4,
+    "prints": 15,
+    "aligned": 42
+  },
+  {
+    "width": 320,
+    "scroll": 320,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 390,
+    "scroll": 390,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 688,
+    "scroll": 688,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 920,
+    "scroll": 920,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 1024,
+    "scroll": 1024,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 1280,
+    "scroll": 1280,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 1470,
+    "scroll": 1470,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 1920,
+    "scroll": 1920,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 2260,
+    "scroll": 2260,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  },
+  {
+    "width": 1470,
+    "scroll": 1470,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 0
+  },
+  [
+    [
+      "watch-board",
+      7,
+      4.55,
+      2560
+    ],
+    [
+      "watch-petals",
+      7.7,
+      5.005,
+      2560
+    ],
+    [
+      "watch-hammer",
+      7.2,
+      4.68,
+      2560
+    ],
+    [
+      "watch-storm",
+      8,
+      5.2,
+      2560
+    ]
+  ],
+  {
+    "width": 1470,
+    "scroll": 1470,
+    "bad": [],
+    "fonts": [
+      "loaded",
+      "loaded"
+    ],
+    "ratio": 178
+  }
+]

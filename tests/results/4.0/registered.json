@@ -1,0 +1,212 @@
+{
+  "suit-0": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "suit-1": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "suit-2": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "suit-3": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "suit-4": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "suit-5": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "lab-4": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "mob-0": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "mob-3": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "mob-6": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "mob-10": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "mob-15": {
+    "maximum": 0,
+    "original": "3.0",
+    "matched": true
+  },
+  "boss-0": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "boss-1": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "boss-2": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "boss-3": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "boss-4": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "battle-2-264": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "battle-0": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "battle-1": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "battle-3": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "battle-4": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "res-0": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "res-1": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "res-2": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "res-3": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "res-4": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "res-5": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "0-shop-door": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "1-repair-door": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "2-anomaly-door": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "3-cache-door": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "2-battle-hall": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "0-battle-hall": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "1-elite-slope": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "3-elite-entry": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "4-elite-echo": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "storm-0": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "storm-1": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "storm-2": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "storm-3": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  },
+  "storm-4": {
+    "maximum": 0.0,
+    "original": "3.0",
+    "matched": true
+  }
+}

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Атлас организмов · VOIDWAKE</title>
+<link rel="icon" href="../assets/sigil.svg">
+<style>
+@font-face{font-family:Glyph;src:url(../fonts/VOIDGLYPH.woff2)}
+@font-face{font-family:Body;src:url(../fonts/VOIDGLYPH-UI.woff2)}
+:root{color-scheme:dark;--text:#fff3dc;--line:#45606b7d;--a:#87efdc;--m:#ffb574;--muted:#a2b9c7;--panel:#0e1c27;--head:Glyph,system-ui}
+*{box-sizing:border-box;font-synthesis:none;scrollbar-color:#456476 #101e28;scrollbar-width:thin}
+html{background:#071019}
+body{margin:0 auto;color:var(--text);font:16px/1.35 Body,system-ui;max-width:1850px;padding:0 clamp(16px,3vw,60px) 15px;background:radial-gradient(ellipse at 38% -52%,#1d3b49 0%,transparent 71%)}
+a{text-decoration:none;color:inherit}
+button,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--a)}
+button{border:1px solid var(--line);border-radius:1px;background:#10212c;min-height:39px;padding:8px 14px}
+button:hover,a:hover{color:var(--a);border-color:#72e0d1}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid var(--m);outline-offset:-2px}
+button[aria-pressed=true]{border-color:#89d6be;background:#16403f;color:#b8fff0}
+h1,h2,p,figure{font-weight:400;margin:0}
+header,.brand,.channels,.heading,.switch,.tools,.pager,footer,.shelf,.labels,.hint,.cap{display:flex;align-items:center}
+header{height:81px;gap:23px;border-bottom:1px solid var(--line)}
+.brand{gap:14px;padding-right:24px;border-right:1px solid var(--line);height:44px;color:var(--m);font:16px var(--head)}
+.brand img{width:clamp(128px,13.3vw,236px)}
+h1{font:clamp(18px,1.48vw,25px)/1.14 var(--head);letter-spacing:.022em}
+.channel{margin-left:auto;color:var(--a);font-size:15px}
+main{display:grid;grid-template-columns:clamp(225px,19.5vw,328px) minmax(0,1fr);gap:clamp(16px,2.4vw,48px);margin-top:19px}
+aside{min-width:0;display:grid;grid-template-rows:auto minmax(0,1fr)}
+.shelf{justify-content:space-between;gap:14px;padding-bottom:11px;border-bottom:1px solid var(--line)}
+.shelf span,.position,.micro,.cap,footer{font-size:13px;letter-spacing:.063em;color:var(--muted);text-transform:uppercase}
+.shelf span{color:var(--m)}
+#group{font-size:14px;padding:5px 10px;min-height:33px}
+#list{height:clamp(475px,calc(100dvh - 195px),1090px);overflow-y:auto;overscroll-behavior:contain}
+#list button{display:flex;align-items:center;width:100%;text-align:left;gap:10px;padding:6px 6px 6px 3px;border:0;border-bottom:1px solid var(--line);background:transparent;font-size:15px;line-height:1.13}
+#list button[aria-current=true]{background:linear-gradient(90deg,#1c474a,#14323c);box-shadow:inset 3px 0 var(--a);color:var(--a)}
+#list img{height:clamp(39px,3.8vw,63px);width:clamp(39px,3.8vw,63px);object-fit:contain;flex-shrink:0}
+#list .num{font-family:var(--head);font-size:11px;color:var(--muted);min-width:22px;text-align:right}
+#list button.boss .num{color:var(--m)}
+#list button:hover{background:#203640}
+#display{min-width:0;display:flex;flex-direction:column;gap:15px}
+.heading{justify-content:space-between;gap:15px;min-height:60px}
+h2{font:clamp(20px,2.35vw,41px)/1.2 var(--head);letter-spacing:.017em}
+.position{color:var(--m);display:block;margin-bottom:5px}
+.pager,.switch,.tools{gap:5px}
+.pager button{font:20px/1 system-ui;width:46px;height:42px}
+.tools,.hint,footer{justify-content:space-between;gap:14px}
+.tools{flex-wrap:wrap}
+.switch{flex-wrap:wrap}
+#compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));position:relative;min-height:260px;max-height:896px;height:clamp(310px,min(36vw,calc(100dvh - 400px)),850px);outline:1px solid var(--line);background:linear-gradient(rgba(133,222,255,.042) 1px,transparent 1px),linear-gradient(90deg,rgba(133,222,255,.042) 1px,transparent 1px),#0b1924;background-size:38px 38px;isolation:isolate;overflow:hidden}
+figure{min-width:0;min-height:0;display:grid;place-items:center;position:relative;background:radial-gradient(ellipse at center,#3250649c,transparent 75%)}
+figure+figure{border-left:1px solid var(--line)}
+figure img{width:100%;height:100%;min-height:0;min-width:0;object-fit:contain;position:absolute;filter:drop-shadow(0 11px 8px #01081182)}
+figure::before{content:'';position:absolute;pointer-events:none;width:min(78%,48vh);aspect-ratio:1;border:1px solid #6c91a73d;border-radius:50%;box-shadow:0 0 0 12px #6588970c}
+.cap{position:absolute;left:15px;top:15px;padding:5px 8px;line-height:1.2;font-family:var(--head);font-size:14px;color:#cfdee3;background:#0a1823ec;z-index:3}
+.cap.after{left:auto;right:15px;background:#153c3c;color:var(--a)}
+#compare.split{display:block;--pct:50%}
+.split figure{position:absolute;inset:0;border:0;background-color:#0b1924}
+.split figure+figure{clip-path:inset(0 0 0 var(--pct))}
+#cut{position:absolute;left:var(--pct);top:0;bottom:0;width:1px;background:#cbeedeb0;pointer-events:none}
+#range{position:absolute;bottom:9px;left:0;width:100%;margin:0;z-index:2;display:none}
+.split #range{display:block}
+#compare:not(.split) #cut{display:none}
+.hint{align-items:flex-start;min-height:63px}
+#details{font-size:clamp(15px,1.18vw,21px);line-height:1.44;color:#d9e7e9;max-width:775px}
+#watch{color:var(--a);white-space:nowrap;margin-top:3px}
+#watch:hover{color:var(--text)}
+footer{margin-top:15px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;letter-spacing:.041em;text-transform:none}
+footer span+span{color:#86c5bc}
+[hidden]{display:none!important}
+@media(min-height:1050px) and (min-width:1000px){#compare{height:min(42vw,calc(100dvh - 393px))}}
+@media(max-width:1010px){
+  header{height:70px}main{grid-template-columns:190px minmax(0,1fr);gap:16px}
+  .shelf span{font-size:11px}#list button{font-size:14px;gap:5px}#group{font-size:13px;padding:4px 6px}
+  .hint{display:block}#watch{display:inline-block;margin-top:10px}.tools button{padding:7px 8px;font-size:14px}
+  #display{gap:11px}.position{font-size:12px}.cap{top:8px;left:8px}.cap.after{right:8px;left:auto}
+}
+@media(max-width:775px){
+  header{gap:13px;height:auto;padding:17px 0}.brand{gap:8px;height:33px;padding-right:12px}.brand img{width:117px}.brand span{display:none}
+  h1{font-size:16px}main{margin-top:14px;display:flex;flex-direction:column;gap:12px}.channel{display:none}
+  aside{display:flex;flex-direction:column}.shelf{padding-bottom:6px}
+  #list{height:auto;overflow:auto;display:flex;scroll-snap-type:x proximity;gap:6px;padding:6px 0}
+  #list button{width:auto;min-width:66px;display:block;padding:3px;scroll-snap-align:center;border:1px solid var(--line)}
+  #list img{width:54px;height:54px;display:block;margin:auto}#list .num,#list .label{display:none}
+  #list button[aria-current=true]{box-shadow:inset 0 -3px var(--a)}
+  #compare{height:clamp(183px,49vw,380px);min-height:0}#compare.split{height:clamp(255px,72vw,520px)}
+  .cap{font:12px var(--head);padding:3px 6px}
+  .heading{min-height:55px;gap:6px}.pager button{width:37px;min-height:38px;height:38px;padding:0}
+  h2{font-size:20px}footer{display:block}footer span+span{display:none}
+  .tools{gap:6px}.tools button{padding:5px 8px;min-height:36px;font-size:13px}.switch{gap:3px}
+}
+@media(max-width:380px){body{padding:0 10px 12px}.tools button{padding:5px 6px}h2{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+ <a class="brand" href="../" aria-label="Открыть VOIDWAKE"><img src="../assets/wordmark.svg" alt="VOIDWAKE"><span>6.0</span></a>
+ <h1>Атлас организмов</h1>
+ <a id="home" class="channel" href="../">Вернуться в игру ↗</a>
+</header>
+<main>
+ <aside>
+  <div class="shelf"><span>21 образец</span><button id="group">К стражам ↓</button></div>
+  <nav id="list" aria-label="Образцы"></nav>
+ </aside>
+ <section id="display" aria-labelledby="name">
+  <div class="heading">
+   <div aria-live="polite"><span id="position" class="position"></span><h2 id="name"></h2></div>
+   <div class="pager">
+    <button id="prev" aria-label="Предыдущий образец" title="Предыдущий образец">←</button>
+    <button id="next" aria-label="Следующий образец" title="Следующий образец">→</button>
+   </div>
+  </div>
+  <div class="tools">
+   <div class="switch" role="group" aria-label="Выбрать позу">
+    <button data-mode="0">Покой</button>
+    <button data-mode="1">Замах</button>
+    <button data-mode="2" id="third"></button>
+   </div>
+   <button id="overlay" aria-pressed="false">Наложение</button>
+  </div>
+  <div id="compare">
+   <figure><img id="old" alt=""></figure>
+   <figure><img id="current" alt=""></figure>
+   <span class="cap">5.0</span><span class="cap after">6.0</span>
+   <div id="cut"></div>
+   <input id="range" type="range" min="0" max="100" value="50" aria-label="Доля исходной модели 5.0">
+  </div>
+  <div class="hint">
+   <p id="details" aria-live="polite"></p>
+   <a id="watch" href="../studio/">В студию 3D ↗</a>
+  </div>
+ </section>
+</main>
+<footer><span>Одинаковые свет, ракурс и масштаб внутри каждой пары. Кадры сняты с игровых моделей.</span><span>← → &nbsp; Образец &nbsp; · &nbsp; 1 2 3 &nbsp; Поза</span></footer>
+<script>
+const animals=[
+ ['hound','Гончак','Зубчатые пластины на загривке поднимаются перед броском. Шагните вбок, когда расправится вторая пара.'],
+ ['orb','Фонарь','Каждая из трёх линз разворачивается отдельно. Пока раскрываются лепестки излучателей, смещайтесь по диагонали.'],
+ ['suit','Пустой сменщик','У заражённого плеча торчат три костяных крюка. Перед рывком они уходят вперёд, а дыхательная маска подскакивает.'],
+ ['shell','Фарфоровый краб','Полосатые замки подчёркивают стык половинок брони. После удара они расходятся и на две секунды открывают реактор.'],
+ ['spider','Прядильщик','Кристаллические вилки на прядильных органах клонятся вперёд. Между их зубцами натягивается ледяная нить.'],
+ ['leaper','Ледолом','Красные шарниры выделяют две толчковые лапы. Ледяные шпоры откидываются в прыжке. Выйдите за метку приземления.'],
+ ['mirror','Хрустальный скат','Второй ряд гранёных пластин складывается веером, когда скат готовит отражённый луч. Следите за просветом между линиями.'],
+ ['hive','Корневая матка','Три оболочки раскрываются одна за другой. Приоткрытый бутон предупреждает о выводке, а пустая оболочка остаётся отогнутой.'],
+ ['warden','Покровитель','Две дуги над спиной почти сходятся перед появлением защитного поля. Сам Покровитель остаётся уязвимым.'],
+ ['morph','Перелинь','После линьки раскрывается второй ряд челюстей. Прежний стрелок начинает преследовать героя на короткой дистанции.'],
+ ['cutter','Раскройщик','Защитные кожухи поворачиваются вместе с муфтами пил. Пока лезвия расходятся по дуге, зайдите за спину.'],
+ ['mortar','Шлакомёт','Два снаряда поочерёдно подаются к стволу. После первой отметки резко смените курс, чтобы уйти от второго удара.'],
+ ['coil','Дуга','Керамические изоляторы на встречных обмотках вытягиваются перед разрядом. Стойте между двумя поясами импульса.'],
+ ['shade','Ускользающий','Тёмные пластины за рогами вытягиваются в длинные крылья. У самого переноса они сжимаются, а осколок рога отделяется.'],
+ ['scribe','Картограф','Кромки циркуля меняют наклон по мере записи следов. Перед вспышками уходите с пройденного пути.'],
+ ['maw','Глотатель света','Жаберные щели по бокам распахиваются перед волной. Выходите из сектора залпа в сторону плавника.'],
+ ['sentinel','Смотритель карантина','Над дверцами реактора видны красные индикаторы замков. Перед сжатием тисков расходятся захваты, слева металлические, справа заражённые.'],
+ ['mother','Мать туманности','Второй ярус из шести светящихся завязей раскрывается по кругу. При атаке лепестками оставьте пространство вокруг колонии.'],
+ ['remnant','Тот, кто остался','С одной стороны шлема шевелятся оборванные шланги. На другом плече с каждой фазой растёт веер костяных крюков.'],
+ ['heart','Сердце мёртвой планеты','Четыре буровых захвата расходятся при выбросе жара. Трещины движутся вместе с плитами, а при замерзании кромки остывают.'],
+ ['horizon','Последний горизонт','На разрыве прицельные кольца у чёрного диска расходятся. Когда в центре появится светлый шов, атакуйте ядро.']
+]
+const elite=['Корона','След','Панцирь','Клещи','Призма','Скользящий','Смычка']
+const el=id=>document.getElementById(id)
+const pad=i=>String(i).padStart(2,'0')
+const options=[...document.querySelectorAll('[data-mode]')]
+const offline=location.protocol==='file:'
+let index=0,mode=1
+const chips=animals.map(([key,name],i)=>{
+ const btn=document.createElement('button')
+ btn.setAttribute('aria-label',name)
+ btn.title=name
+ if(i>=16)btn.className='boss'
+ btn.innerHTML='<span class="num">'+pad(i+1)+'</span><img alt="" src="plates/'+key+'-idle-6.webp"><span class="label">'+name+'</span>'
+ btn.onclick=()=>show(i)
+ el('list').append(btn)
+ return btn
+})
+function show(n,m=mode){
+ index=(n+animals.length)%animals.length
+ mode=m
+ const boss=index>=16,[id,name,note]=animals[index],pose=['idle','attack',boss?'weak':'move'][m]
+ el('old').src='plates/'+id+'-'+pose+'-5.webp'
+ el('current').src='plates/'+id+'-'+pose+'-6.webp'
+ el('name').textContent=name
+ el('group').textContent=boss?'К началу ↑':'К стражам ↓'
+ el('third').textContent=boss?'Уязвимость':'Элита'
+ const label=options[m].textContent
+ el('old').alt=name+' · 5.0 · '+label
+ el('current').alt=name+' · 6.0 · '+label
+ el('position').textContent=pad(index+1)+' / 21   ·   '+(boss?'Страж':'Противник')+
+  (m===2&&!boss?'   ·   '+elite[index%7]:boss&&m!==0?'   ·   Фаза 3':'')
+ el('details').textContent=note
+ el('watch').href='../studio/#'+(boss?'boss':'beasts')+'/'+id
+ options.forEach((b,j)=>b.setAttribute('aria-pressed',j===m))
+ chips.forEach((b,j)=>b.setAttribute('aria-current',j===index))
+ reveal()
+ const hash='#'+id+'/'+m
+ if(location.hash!==hash&&(location.hash||index||m!==1))history.replaceState(null,'',hash)
+}
+function reveal(){
+ const nav=el('list'),c=chips[index],v=nav.getBoundingClientRect(),a=c.getBoundingClientRect()
+ if(a.top<v.top||a.bottom>v.bottom)nav.scrollTop+=a.top-v.top-(v.height-a.height)/2
+ if(a.left<v.left||a.right>v.right)nav.scrollLeft+=a.left-v.left-(v.width-a.width)/2
+}
+addEventListener('resize',reveal)
+document.fonts.ready.then(reveal)
+function readHash(){
+ const [id,m]=location.hash.slice(1).split('/')
+ show(Math.max(0,animals.findIndex(a=>a[0]===id)),/^[0-2]$/.test(m)?Number(m):1)
+}
+el('overlay').onclick=()=>{
+ const on=el('compare').classList.toggle('split')
+ el('overlay').setAttribute('aria-pressed',on)
+}
+el('range').oninput=e=>el('compare').style.setProperty('--pct',e.target.value+'%')
+el('group').onclick=()=>show(index<16?16:0)
+el('prev').onclick=()=>show(index-1)
+el('next').onclick=()=>show(index+1)
+options.forEach((b,j)=>b.onclick=()=>show(index,j))
+addEventListener('keydown',e=>{
+ if(e.target.tagName==='INPUT'||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){
+  e.preventDefault()
+  show(index+(e.key==='ArrowRight'?1:-1))
+ }else if(/^[123]$/.test(e.key))show(index,+e.key-1)
+})
+if(offline){
+ el('home').hidden=el('watch').hidden=true
+ document.querySelector('.brand').removeAttribute('href')
+}
+addEventListener('hashchange',readHash)
+readHash()
+</script>
+</body>
+</html>

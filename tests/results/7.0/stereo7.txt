@@ -1,0 +1,28 @@
+FX {"name":"seal","x":-7,"z":0,"variant":5,"space":{"pan":-0.5073243966214782,"gain":0.8193363375665711},"voices":1,"left":1.5013414451670637,"right":0.2492948670214347,"total":9984,"peak":0.0498834066092968,"active":9535}
+FX {"name":"seal","x":7,"z":0,"variant":5,"space":{"pan":0.5073243966214782,"gain":0.8193363375665711},"voices":1,"left":0.2492948670214347,"right":1.5013414451670637,"total":9984,"peak":0.0498834066092968,"active":9535}
+FX {"name":"seal","x":0,"z":0,"variant":5,"space":{"pan":0,"gain":1},"voices":1,"left":1.3038916681096928,"right":1.3038916681096928,"total":9984,"peak":0.04648759961128235,"active":9634}
+FX {"name":"seal","x":0,"z":21,"variant":5,"space":{"pan":-0.2796018420212385,"gain":0.5245213742460005},"voices":1,"left":0.5112670447297762,"right":0.20619333686265812,"total":9984,"peak":0.02910986915230751,"active":9514}
+FX {"name":"seal","x":-1.2,"z":0,"variant":5,"space":{"pan":-0.20032391905117755,"gain":1},"voices":1,"left":1.7074472641887364,"right":0.9003361425521456,"total":9984,"peak":0.05319735035300255,"active":9630}
+FX {"name":"seal","x":-0.25,"z":0,"variant":5,"space":{"pan":-0.05306199046296073,"gain":1},"voices":1,"left":1.412444649051293,"right":1.1953386838021176,"total":9984,"peak":0.048384033143520355,"active":9634}
+FX {"name":"seal","x":-0.08,"z":0,"variant":5,"space":{"pan":-0.017846675471025832,"gain":1},"voices":1,"left":1.3404395574192995,"right":1.2673439324797235,"total":9984,"peak":0.04713461548089981,"active":9634}
+FX {"name":"seal","x":0.08,"z":0,"variant":5,"space":{"pan":0.017846675471025832,"gain":1},"voices":1,"left":1.2673439324797235,"right":1.3404395574192995,"total":9984,"peak":0.04713461548089981,"active":9634}
+FX {"name":"seal","x":0.25,"z":0,"variant":5,"space":{"pan":0.05306199046296073,"gain":1},"voices":1,"left":1.1953386838021176,"right":1.412444649051293,"total":9984,"peak":0.048384033143520355,"active":9634}
+FX {"name":"seal","x":1.2,"z":0,"variant":5,"space":{"pan":0.20032391905117755,"gain":1},"voices":1,"left":0.9003361425521456,"right":1.7074472641887364,"total":9984,"peak":0.05319735035300255,"active":9630}
+FX {"name":"hit","x":0,"z":0,"variant":"metal","space":{"pan":0,"gain":1},"voices":1,"left":0.7097873165873553,"right":0.7097873165873553,"total":5504,"peak":0.06010158732533455,"active":5210}
+FX {"name":"hit","x":0,"z":0,"variant":"plate","space":{"pan":0,"gain":1},"voices":1,"left":1.5016146397568593,"right":1.5016146397568593,"total":8576,"peak":0.09455867856740952,"active":8161}
+FX {"name":"hit","x":0,"z":0,"variant":"fiber","space":{"pan":0,"gain":1},"voices":1,"left":0.5835405961873638,"right":0.5835405961873638,"total":4992,"peak":0.03624676913022995,"active":4876}
+FX {"name":"hit","x":0,"z":0,"variant":"ice","space":{"pan":0,"gain":1},"voices":1,"left":0.5798436918466394,"right":0.5798436918466394,"total":7680,"peak":0.055155832320451736,"active":7339}
+FX {"name":"hit","x":0,"z":0,"variant":"spore","space":{"pan":0,"gain":1},"voices":1,"left":0.33802071329934147,"right":0.33802071329934147,"total":7040,"peak":0.03754466027021408,"active":6559}
+FX {"name":"terminal","x":0,"z":0,"variant":null,"space":{"pan":0,"gain":1},"voices":1,"left":2.2760421481260638,"right":2.2760421481260638,"total":9984,"peak":0.07174646109342575,"active":9596}
+FX {"name":"step","x":0,"z":0,"variant":null,"space":{"pan":0,"gain":1},"voices":1,"left":0.9313487055519442,"right":0.928090539482132,"total":17024,"peak":0.12695220112800598,"active":16901}
+FX {"name":"monsterStep","x":-7,"z":0,"variant":null,"space":{"pan":-0.5073243966214782,"gain":0.8193363375665711},"voices":1,"left":3.8928478174705012,"right":0.6651107996013693,"total":31616,"peak":0.04756026342511177,"active":30789}
+FX {"name":"tapping","x":0,"z":0,"variant":"coil","space":{"pan":0,"gain":1},"voices":1,"left":1.519232569870942,"right":1.519232569870942,"total":16128,"peak":0.058381009846925735,"active":12861}
+FX {"name":"dogs","x":5,"z":0,"variant":5,"space":{"pan":0.4502229493826971,"gain":0.8908685968819599},"voices":1,"left":1.1685912350927723,"right":5.503626523837507,"total":11776,"peak":0.09664753079414368,"active":11429}
+FX {"name":"hatch","x":0,"z":0,"variant":0,"space":{"pan":0,"gain":1},"voices":2,"left":7.013120021078273,"right":7.167233676172027,"total":43008,"peak":0.10373073071241379,"active":42886}
+FX {"name":"hatch","x":0,"z":0,"variant":1,"space":{"pan":0,"gain":1},"voices":2,"left":6.332840626896895,"right":6.471051256055136,"total":39168,"peak":0.10243714600801468,"active":39045}
+FX {"name":"hatch","x":0,"z":0,"variant":2,"space":{"pan":0,"gain":1},"voices":2,"left":20.86989075514906,"right":21.38488133887291,"total":60928,"peak":0.15783502161502838,"active":60838}
+FX {"name":"hatch","x":0,"z":0,"variant":3,"space":{"pan":0,"gain":1},"voices":2,"left":5.834385208764883,"right":5.95157708065298,"total":36096,"peak":0.09903822839260101,"active":36083}
+FX {"name":"hatch","x":0,"z":0,"variant":4,"space":{"pan":0,"gain":1},"voices":2,"left":18.789587164516234,"right":19.263636513778152,"total":55168,"peak":0.158780038356781,"active":55074}
+FX {"name":"hatch","x":0,"z":0,"variant":5,"space":{"pan":0,"gain":1},"voices":2,"left":22.683787734600728,"right":23.25615566915819,"total":66304,"peak":0.15857575833797455,"active":66228}
+PASS 26 local stereo measurements, warning reserve, voice release and silent sink [ 18, 24, 28, 28, 0 ]
+Local requests {"permitted":375,"blocked":0}

@@ -1,0 +1,1513 @@
+[
+  {
+    "round": 1,
+    "n": 176,
+    "heapMiB": 12.18,
+    "nodes": 1311,
+    "listeners": 85,
+    "counts": {
+      "crew": {
+        "items": 6,
+        "resources": {
+          "Buffer": {
+            "made": 657,
+            "freed": 0,
+            "peak": 657,
+            "inUse": 657
+          },
+          "Texture": {
+            "made": 6,
+            "freed": 0,
+            "peak": 6,
+            "inUse": 6
+          },
+          "Program": {
+            "made": 5,
+            "freed": 0,
+            "peak": 5,
+            "inUse": 5
+          },
+          "VertexArray": {
+            "made": 219,
+            "freed": 0,
+            "peak": 219,
+            "inUse": 219
+          },
+          "Renderbuffer": {
+            "made": 1,
+            "freed": 0,
+            "peak": 1,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 4,
+            "freed": 0,
+            "peak": 4,
+            "inUse": 4
+          }
+        }
+      },
+      "arms": {
+        "items": 11,
+        "resources": {
+          "Buffer": {
+            "made": 701,
+            "freed": 40,
+            "peak": 661,
+            "inUse": 661
+          },
+          "Texture": {
+            "made": 6,
+            "freed": 0,
+            "peak": 6,
+            "inUse": 6
+          },
+          "Program": {
+            "made": 16,
+            "freed": 10,
+            "peak": 6,
+            "inUse": 6
+          },
+          "VertexArray": {
+            "made": 230,
+            "freed": 10,
+            "peak": 220,
+            "inUse": 220
+          },
+          "Renderbuffer": {
+            "made": 1,
+            "freed": 0,
+            "peak": 1,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 4,
+            "freed": 0,
+            "peak": 4,
+            "inUse": 4
+          }
+        }
+      },
+      "beasts": {
+        "items": 16,
+        "resources": {
+          "Buffer": {
+            "made": 829,
+            "freed": 44,
+            "peak": 785,
+            "inUse": 785
+          },
+          "Texture": {
+            "made": 23,
+            "freed": 15,
+            "peak": 8,
+            "inUse": 8
+          },
+          "Program": {
+            "made": 18,
+            "freed": 11,
+            "peak": 7,
+            "inUse": 7
+          },
+          "VertexArray": {
+            "made": 262,
+            "freed": 11,
+            "peak": 251,
+            "inUse": 251
+          },
+          "Renderbuffer": {
+            "made": 1,
+            "freed": 0,
+            "peak": 1,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 4,
+            "freed": 0,
+            "peak": 4,
+            "inUse": 4
+          }
+        }
+      },
+      "boss": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 869,
+            "freed": 44,
+            "peak": 825,
+            "inUse": 825
+          },
+          "Texture": {
+            "made": 28,
+            "freed": 20,
+            "peak": 8,
+            "inUse": 8
+          },
+          "Program": {
+            "made": 18,
+            "freed": 11,
+            "peak": 7,
+            "inUse": 7
+          },
+          "VertexArray": {
+            "made": 272,
+            "freed": 11,
+            "peak": 261,
+            "inUse": 261
+          },
+          "Renderbuffer": {
+            "made": 1,
+            "freed": 0,
+            "peak": 1,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 4,
+            "freed": 0,
+            "peak": 4,
+            "inUse": 4
+          }
+        }
+      },
+      "parts": {
+        "items": 50,
+        "resources": {
+          "Buffer": {
+            "made": 1659,
+            "freed": 820,
+            "peak": 851,
+            "inUse": 839
+          },
+          "Texture": {
+            "made": 28,
+            "freed": 21,
+            "peak": 8,
+            "inUse": 7
+          },
+          "Program": {
+            "made": 20,
+            "freed": 11,
+            "peak": 9,
+            "inUse": 9
+          },
+          "VertexArray": {
+            "made": 1062,
+            "freed": 787,
+            "peak": 287,
+            "inUse": 275
+          },
+          "Renderbuffer": {
+            "made": 1,
+            "freed": 0,
+            "peak": 1,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 4,
+            "freed": 0,
+            "peak": 4,
+            "inUse": 4
+          }
+        }
+      },
+      "signs": {
+        "items": 65,
+        "resources": {
+          "Buffer": {
+            "made": 1919,
+            "freed": 1090,
+            "peak": 851,
+            "inUse": 829
+          },
+          "Texture": {
+            "made": 93,
+            "freed": 85,
+            "peak": 8,
+            "inUse": 8
+          },
+          "Program": {
+            "made": 85,
+            "freed": 75,
+            "peak": 10,
+            "inUse": 10
+          },
+          "VertexArray": {
+            "made": 1127,
+            "freed": 865,
+            "peak": 287,
+            "inUse": 262
+          },
+          "Renderbuffer": {
+            "made": 1,
+            "freed": 0,
+            "peak": 1,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 4,
+            "freed": 0,
+            "peak": 4,
+            "inUse": 4
+          }
+        }
+      },
+      "fx": {
+        "items": 18,
+        "resources": {
+          "Buffer": {
+            "made": 2905,
+            "freed": 1995,
+            "peak": 910,
+            "inUse": 910
+          },
+          "Texture": {
+            "made": 138,
+            "freed": 124,
+            "peak": 14,
+            "inUse": 14
+          },
+          "Program": {
+            "made": 186,
+            "freed": 165,
+            "peak": 21,
+            "inUse": 21
+          },
+          "VertexArray": {
+            "made": 1568,
+            "freed": 1070,
+            "peak": 498,
+            "inUse": 498
+          },
+          "Renderbuffer": {
+            "made": 19,
+            "freed": 17,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 22,
+            "freed": 17,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      },
+      "decks": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 3583,
+            "freed": 2598,
+            "peak": 1007,
+            "inUse": 985
+          },
+          "Texture": {
+            "made": 169,
+            "freed": 147,
+            "peak": 22,
+            "inUse": 22
+          },
+          "Program": {
+            "made": 228,
+            "freed": 204,
+            "peak": 25,
+            "inUse": 24
+          },
+          "VertexArray": {
+            "made": 1698,
+            "freed": 1187,
+            "peak": 515,
+            "inUse": 511
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 22,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 22,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      }
+    },
+    "idle": {
+      "Buffer": {
+        "made": 3583,
+        "freed": 2717,
+        "peak": 1007,
+        "inUse": 866
+      },
+      "Texture": {
+        "made": 169,
+        "freed": 152,
+        "peak": 22,
+        "inUse": 17
+      },
+      "Program": {
+        "made": 228,
+        "freed": 212,
+        "peak": 25,
+        "inUse": 16
+      },
+      "VertexArray": {
+        "made": 1698,
+        "freed": 1210,
+        "peak": 515,
+        "inUse": 488
+      },
+      "Renderbuffer": {
+        "made": 24,
+        "freed": 23,
+        "peak": 2,
+        "inUse": 1
+      },
+      "Framebuffer": {
+        "made": 27,
+        "freed": 23,
+        "peak": 5,
+        "inUse": 4
+      }
+    }
+  },
+  {
+    "round": 2,
+    "n": 176,
+    "heapMiB": 12.65,
+    "nodes": 1311,
+    "listeners": 85,
+    "counts": {
+      "crew": {
+        "items": 6,
+        "resources": {
+          "Buffer": {
+            "made": 3583,
+            "freed": 2717,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 169,
+            "freed": 152,
+            "peak": 22,
+            "inUse": 17
+          },
+          "Program": {
+            "made": 228,
+            "freed": 212,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 1698,
+            "freed": 1210,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 23,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 23,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "arms": {
+        "items": 11,
+        "resources": {
+          "Buffer": {
+            "made": 3627,
+            "freed": 2757,
+            "peak": 1007,
+            "inUse": 870
+          },
+          "Texture": {
+            "made": 169,
+            "freed": 152,
+            "peak": 22,
+            "inUse": 17
+          },
+          "Program": {
+            "made": 239,
+            "freed": 222,
+            "peak": 25,
+            "inUse": 17
+          },
+          "VertexArray": {
+            "made": 1709,
+            "freed": 1220,
+            "peak": 515,
+            "inUse": 489
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 23,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 23,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "beasts": {
+        "items": 16,
+        "resources": {
+          "Buffer": {
+            "made": 3627,
+            "freed": 2761,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 185,
+            "freed": 167,
+            "peak": 22,
+            "inUse": 18
+          },
+          "Program": {
+            "made": 239,
+            "freed": 223,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 1709,
+            "freed": 1221,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 23,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 23,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "boss": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 3627,
+            "freed": 2761,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 190,
+            "freed": 172,
+            "peak": 22,
+            "inUse": 18
+          },
+          "Program": {
+            "made": 239,
+            "freed": 223,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 1709,
+            "freed": 1221,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 23,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 23,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "parts": {
+        "items": 50,
+        "resources": {
+          "Buffer": {
+            "made": 4417,
+            "freed": 3537,
+            "peak": 1007,
+            "inUse": 880
+          },
+          "Texture": {
+            "made": 190,
+            "freed": 173,
+            "peak": 22,
+            "inUse": 17
+          },
+          "Program": {
+            "made": 239,
+            "freed": 223,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 2499,
+            "freed": 1997,
+            "peak": 515,
+            "inUse": 502
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 23,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 23,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "signs": {
+        "items": 65,
+        "resources": {
+          "Buffer": {
+            "made": 4677,
+            "freed": 3807,
+            "peak": 1007,
+            "inUse": 870
+          },
+          "Texture": {
+            "made": 255,
+            "freed": 237,
+            "peak": 22,
+            "inUse": 18
+          },
+          "Program": {
+            "made": 304,
+            "freed": 287,
+            "peak": 25,
+            "inUse": 17
+          },
+          "VertexArray": {
+            "made": 2564,
+            "freed": 2075,
+            "peak": 515,
+            "inUse": 489
+          },
+          "Renderbuffer": {
+            "made": 24,
+            "freed": 23,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 27,
+            "freed": 23,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "fx": {
+        "items": 18,
+        "resources": {
+          "Buffer": {
+            "made": 5631,
+            "freed": 4712,
+            "peak": 1007,
+            "inUse": 919
+          },
+          "Texture": {
+            "made": 291,
+            "freed": 272,
+            "peak": 22,
+            "inUse": 19
+          },
+          "Program": {
+            "made": 394,
+            "freed": 373,
+            "peak": 25,
+            "inUse": 21
+          },
+          "VertexArray": {
+            "made": 2780,
+            "freed": 2280,
+            "peak": 515,
+            "inUse": 500
+          },
+          "Renderbuffer": {
+            "made": 42,
+            "freed": 40,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 45,
+            "freed": 40,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      },
+      "decks": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 6300,
+            "freed": 5315,
+            "peak": 1007,
+            "inUse": 985
+          },
+          "Texture": {
+            "made": 313,
+            "freed": 282,
+            "peak": 31,
+            "inUse": 31
+          },
+          "Program": {
+            "made": 436,
+            "freed": 412,
+            "peak": 25,
+            "inUse": 24
+          },
+          "VertexArray": {
+            "made": 2908,
+            "freed": 2397,
+            "peak": 515,
+            "inUse": 511
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 45,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 45,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      }
+    },
+    "idle": {
+      "Buffer": {
+        "made": 6300,
+        "freed": 5434,
+        "peak": 1007,
+        "inUse": 866
+      },
+      "Texture": {
+        "made": 313,
+        "freed": 284,
+        "peak": 31,
+        "inUse": 29
+      },
+      "Program": {
+        "made": 436,
+        "freed": 420,
+        "peak": 25,
+        "inUse": 16
+      },
+      "VertexArray": {
+        "made": 2908,
+        "freed": 2420,
+        "peak": 515,
+        "inUse": 488
+      },
+      "Renderbuffer": {
+        "made": 47,
+        "freed": 46,
+        "peak": 2,
+        "inUse": 1
+      },
+      "Framebuffer": {
+        "made": 50,
+        "freed": 46,
+        "peak": 5,
+        "inUse": 4
+      }
+    }
+  },
+  {
+    "round": 3,
+    "n": 176,
+    "heapMiB": 13.16,
+    "nodes": 1311,
+    "listeners": 85,
+    "counts": {
+      "crew": {
+        "items": 6,
+        "resources": {
+          "Buffer": {
+            "made": 6300,
+            "freed": 5434,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 313,
+            "freed": 284,
+            "peak": 31,
+            "inUse": 29
+          },
+          "Program": {
+            "made": 436,
+            "freed": 420,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 2908,
+            "freed": 2420,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 46,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 46,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "arms": {
+        "items": 11,
+        "resources": {
+          "Buffer": {
+            "made": 6344,
+            "freed": 5474,
+            "peak": 1007,
+            "inUse": 870
+          },
+          "Texture": {
+            "made": 313,
+            "freed": 284,
+            "peak": 31,
+            "inUse": 29
+          },
+          "Program": {
+            "made": 447,
+            "freed": 430,
+            "peak": 25,
+            "inUse": 17
+          },
+          "VertexArray": {
+            "made": 2919,
+            "freed": 2430,
+            "peak": 515,
+            "inUse": 489
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 46,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 46,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "beasts": {
+        "items": 16,
+        "resources": {
+          "Buffer": {
+            "made": 6344,
+            "freed": 5478,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 329,
+            "freed": 299,
+            "peak": 31,
+            "inUse": 30
+          },
+          "Program": {
+            "made": 447,
+            "freed": 431,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 2919,
+            "freed": 2431,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 46,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 46,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "boss": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 6344,
+            "freed": 5478,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 334,
+            "freed": 304,
+            "peak": 31,
+            "inUse": 30
+          },
+          "Program": {
+            "made": 447,
+            "freed": 431,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 2919,
+            "freed": 2431,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 46,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 46,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "parts": {
+        "items": 50,
+        "resources": {
+          "Buffer": {
+            "made": 7134,
+            "freed": 6254,
+            "peak": 1007,
+            "inUse": 880
+          },
+          "Texture": {
+            "made": 334,
+            "freed": 305,
+            "peak": 31,
+            "inUse": 29
+          },
+          "Program": {
+            "made": 447,
+            "freed": 431,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 3709,
+            "freed": 3207,
+            "peak": 515,
+            "inUse": 502
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 46,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 46,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "signs": {
+        "items": 65,
+        "resources": {
+          "Buffer": {
+            "made": 7394,
+            "freed": 6524,
+            "peak": 1007,
+            "inUse": 870
+          },
+          "Texture": {
+            "made": 399,
+            "freed": 369,
+            "peak": 31,
+            "inUse": 30
+          },
+          "Program": {
+            "made": 512,
+            "freed": 495,
+            "peak": 25,
+            "inUse": 17
+          },
+          "VertexArray": {
+            "made": 3774,
+            "freed": 3285,
+            "peak": 515,
+            "inUse": 489
+          },
+          "Renderbuffer": {
+            "made": 47,
+            "freed": 46,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 50,
+            "freed": 46,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "fx": {
+        "items": 18,
+        "resources": {
+          "Buffer": {
+            "made": 8348,
+            "freed": 7429,
+            "peak": 1007,
+            "inUse": 919
+          },
+          "Texture": {
+            "made": 435,
+            "freed": 404,
+            "peak": 31,
+            "inUse": 31
+          },
+          "Program": {
+            "made": 602,
+            "freed": 581,
+            "peak": 25,
+            "inUse": 21
+          },
+          "VertexArray": {
+            "made": 3990,
+            "freed": 3490,
+            "peak": 515,
+            "inUse": 500
+          },
+          "Renderbuffer": {
+            "made": 65,
+            "freed": 63,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 68,
+            "freed": 63,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      },
+      "decks": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 9017,
+            "freed": 8032,
+            "peak": 1007,
+            "inUse": 985
+          },
+          "Texture": {
+            "made": 445,
+            "freed": 414,
+            "peak": 31,
+            "inUse": 31
+          },
+          "Program": {
+            "made": 644,
+            "freed": 620,
+            "peak": 25,
+            "inUse": 24
+          },
+          "VertexArray": {
+            "made": 4118,
+            "freed": 3607,
+            "peak": 515,
+            "inUse": 511
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 68,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 68,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      }
+    },
+    "idle": {
+      "Buffer": {
+        "made": 9017,
+        "freed": 8151,
+        "peak": 1007,
+        "inUse": 866
+      },
+      "Texture": {
+        "made": 445,
+        "freed": 416,
+        "peak": 31,
+        "inUse": 29
+      },
+      "Program": {
+        "made": 644,
+        "freed": 628,
+        "peak": 25,
+        "inUse": 16
+      },
+      "VertexArray": {
+        "made": 4118,
+        "freed": 3630,
+        "peak": 515,
+        "inUse": 488
+      },
+      "Renderbuffer": {
+        "made": 70,
+        "freed": 69,
+        "peak": 2,
+        "inUse": 1
+      },
+      "Framebuffer": {
+        "made": 73,
+        "freed": 69,
+        "peak": 5,
+        "inUse": 4
+      }
+    }
+  },
+  {
+    "round": 4,
+    "n": 176,
+    "heapMiB": 13.35,
+    "nodes": 1311,
+    "listeners": 85,
+    "counts": {
+      "crew": {
+        "items": 6,
+        "resources": {
+          "Buffer": {
+            "made": 9017,
+            "freed": 8151,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 445,
+            "freed": 416,
+            "peak": 31,
+            "inUse": 29
+          },
+          "Program": {
+            "made": 644,
+            "freed": 628,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 4118,
+            "freed": 3630,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 69,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 69,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "arms": {
+        "items": 11,
+        "resources": {
+          "Buffer": {
+            "made": 9061,
+            "freed": 8191,
+            "peak": 1007,
+            "inUse": 870
+          },
+          "Texture": {
+            "made": 445,
+            "freed": 416,
+            "peak": 31,
+            "inUse": 29
+          },
+          "Program": {
+            "made": 655,
+            "freed": 638,
+            "peak": 25,
+            "inUse": 17
+          },
+          "VertexArray": {
+            "made": 4129,
+            "freed": 3640,
+            "peak": 515,
+            "inUse": 489
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 69,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 69,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "beasts": {
+        "items": 16,
+        "resources": {
+          "Buffer": {
+            "made": 9061,
+            "freed": 8195,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 461,
+            "freed": 431,
+            "peak": 31,
+            "inUse": 30
+          },
+          "Program": {
+            "made": 655,
+            "freed": 639,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 4129,
+            "freed": 3641,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 69,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 69,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "boss": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 9061,
+            "freed": 8195,
+            "peak": 1007,
+            "inUse": 866
+          },
+          "Texture": {
+            "made": 466,
+            "freed": 436,
+            "peak": 31,
+            "inUse": 30
+          },
+          "Program": {
+            "made": 655,
+            "freed": 639,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 4129,
+            "freed": 3641,
+            "peak": 515,
+            "inUse": 488
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 69,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 69,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "parts": {
+        "items": 50,
+        "resources": {
+          "Buffer": {
+            "made": 9851,
+            "freed": 8971,
+            "peak": 1007,
+            "inUse": 880
+          },
+          "Texture": {
+            "made": 466,
+            "freed": 437,
+            "peak": 31,
+            "inUse": 29
+          },
+          "Program": {
+            "made": 655,
+            "freed": 639,
+            "peak": 25,
+            "inUse": 16
+          },
+          "VertexArray": {
+            "made": 4919,
+            "freed": 4417,
+            "peak": 515,
+            "inUse": 502
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 69,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 69,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "signs": {
+        "items": 65,
+        "resources": {
+          "Buffer": {
+            "made": 10111,
+            "freed": 9241,
+            "peak": 1007,
+            "inUse": 870
+          },
+          "Texture": {
+            "made": 531,
+            "freed": 501,
+            "peak": 31,
+            "inUse": 30
+          },
+          "Program": {
+            "made": 720,
+            "freed": 703,
+            "peak": 25,
+            "inUse": 17
+          },
+          "VertexArray": {
+            "made": 4984,
+            "freed": 4495,
+            "peak": 515,
+            "inUse": 489
+          },
+          "Renderbuffer": {
+            "made": 70,
+            "freed": 69,
+            "peak": 2,
+            "inUse": 1
+          },
+          "Framebuffer": {
+            "made": 73,
+            "freed": 69,
+            "peak": 5,
+            "inUse": 4
+          }
+        }
+      },
+      "fx": {
+        "items": 18,
+        "resources": {
+          "Buffer": {
+            "made": 11065,
+            "freed": 10146,
+            "peak": 1007,
+            "inUse": 919
+          },
+          "Texture": {
+            "made": 567,
+            "freed": 536,
+            "peak": 31,
+            "inUse": 31
+          },
+          "Program": {
+            "made": 810,
+            "freed": 789,
+            "peak": 25,
+            "inUse": 21
+          },
+          "VertexArray": {
+            "made": 5200,
+            "freed": 4700,
+            "peak": 515,
+            "inUse": 500
+          },
+          "Renderbuffer": {
+            "made": 88,
+            "freed": 86,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 91,
+            "freed": 86,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      },
+      "decks": {
+        "items": 5,
+        "resources": {
+          "Buffer": {
+            "made": 11734,
+            "freed": 10749,
+            "peak": 1007,
+            "inUse": 985
+          },
+          "Texture": {
+            "made": 577,
+            "freed": 546,
+            "peak": 31,
+            "inUse": 31
+          },
+          "Program": {
+            "made": 852,
+            "freed": 828,
+            "peak": 25,
+            "inUse": 24
+          },
+          "VertexArray": {
+            "made": 5328,
+            "freed": 4817,
+            "peak": 515,
+            "inUse": 511
+          },
+          "Renderbuffer": {
+            "made": 93,
+            "freed": 91,
+            "peak": 2,
+            "inUse": 2
+          },
+          "Framebuffer": {
+            "made": 96,
+            "freed": 91,
+            "peak": 5,
+            "inUse": 5
+          }
+        }
+      }
+    },
+    "idle": {
+      "Buffer": {
+        "made": 11734,
+        "freed": 10868,
+        "peak": 1007,
+        "inUse": 866
+      },
+      "Texture": {
+        "made": 577,
+        "freed": 548,
+        "peak": 31,
+        "inUse": 29
+      },
+      "Program": {
+        "made": 852,
+        "freed": 836,
+        "peak": 25,
+        "inUse": 16
+      },
+      "VertexArray": {
+        "made": 5328,
+        "freed": 4840,
+        "peak": 515,
+        "inUse": 488
+      },
+      "Renderbuffer": {
+        "made": 93,
+        "freed": 92,
+        "peak": 2,
+        "inUse": 1
+      },
+      "Framebuffer": {
+        "made": 96,
+        "freed": 92,
+        "peak": 5,
+        "inUse": 4
+      }
+    }
+  },
+  {
+    "changes": {
+      "Buffer": 0,
+      "Texture": 0,
+      "Program": 0,
+      "VertexArray": 0,
+      "Renderbuffer": 0,
+      "Framebuffer": 0
+    },
+    "checked": 704
+  }
+]

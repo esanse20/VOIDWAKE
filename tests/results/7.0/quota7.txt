@@ -1,0 +1,3 @@
+LIMIT 5158912 [[["voidwake.rift.3d.v7.before-v5","ok"],["voidwake.rift.3d.v7.previous","ok"],["voidwake.rift.3d.v7","QuotaExceededError"],["voidwake.rift.3d.v7.previous","ok"]],true,6,358]
+PASS real quota refusal after migration and rotation, all old strings, retry, cold process
+Local requests {"permitted":751,"blocked":0}

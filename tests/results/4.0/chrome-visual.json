@@ -1,0 +1,59 @@
+{
+  "suite": "visual",
+  "started": "2026-12-31T10:50:15.422Z",
+  "node": "v24.24.0",
+  "total": 7,
+  "checks": [
+    {
+      "scenario": "backdrop",
+      "code": 0,
+      "elapsedMs": 7365,
+      "local": 257,
+      "external": 0
+    },
+    {
+      "scenario": "studio",
+      "code": 0,
+      "elapsedMs": 34066,
+      "local": 271,
+      "external": 0
+    },
+    {
+      "scenario": "terminals",
+      "code": 0,
+      "elapsedMs": 10594,
+      "local": 276,
+      "external": 0
+    },
+    {
+      "scenario": "markers",
+      "code": 0,
+      "elapsedMs": 31183,
+      "local": 547,
+      "external": 0
+    },
+    {
+      "scenario": "readability",
+      "code": 0,
+      "elapsedMs": 16449,
+      "local": 268,
+      "external": 0
+    },
+    {
+      "scenario": "storm",
+      "code": 0,
+      "elapsedMs": 22988,
+      "local": 266,
+      "external": 0
+    },
+    {
+      "scenario": "visual-trace",
+      "code": 0,
+      "elapsedMs": 6098,
+      "local": 298,
+      "external": 0
+    }
+  ],
+  "elapsedMs": 128831,
+  "passed": 7
+}

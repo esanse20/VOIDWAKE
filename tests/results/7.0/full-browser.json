@@ -1,0 +1,130 @@
+{
+ "suite": "full",
+ "started": "2026-12-31T21:06:21.304Z",
+ "node": "v24.24.0",
+ "total": 24,
+ "checks": [
+  {
+   "scenario": "entry",
+   "code": 0,
+   "elapsedMs": 16590
+  },
+  {
+   "scenario": "hangar",
+   "code": 0,
+   "elapsedMs": 16948
+  },
+  {
+   "scenario": "screens",
+   "code": 0,
+   "elapsedMs": 17995
+  },
+  {
+   "scenario": "combat",
+   "code": 0,
+   "elapsedMs": 17289
+  },
+  {
+   "scenario": "sightlines",
+   "code": 0,
+   "elapsedMs": 8749
+  },
+  {
+   "scenario": "density",
+   "code": 0,
+   "elapsedMs": 4247
+  },
+  {
+   "scenario": "context",
+   "code": 0,
+   "elapsedMs": 7429
+  },
+  {
+   "scenario": "hud",
+   "code": 0,
+   "elapsedMs": 5361
+  },
+  {
+   "scenario": "salvage",
+   "code": 0,
+   "elapsedMs": 12534
+  },
+  {
+   "scenario": "workshop",
+   "code": 0,
+   "elapsedMs": 7446
+  },
+  {
+   "scenario": "paints",
+   "code": 0,
+   "elapsedMs": 12203
+  },
+  {
+   "scenario": "records",
+   "code": 0,
+   "elapsedMs": 7879
+  },
+  {
+   "scenario": "fonts",
+   "code": 0,
+   "elapsedMs": 3375
+  },
+  {
+   "scenario": "audio",
+   "code": 0,
+   "elapsedMs": 35304
+  },
+  {
+   "scenario": "developer",
+   "code": 0,
+   "elapsedMs": 11943
+  },
+  {
+   "scenario": "projections",
+   "code": 0,
+   "elapsedMs": 6421
+  },
+  {
+   "scenario": "explore",
+   "code": 0,
+   "elapsedMs": 72104
+  },
+  {
+   "scenario": "rescue",
+   "code": 0,
+   "elapsedMs": 6411
+  },
+  {
+   "scenario": "features",
+   "code": 0,
+   "elapsedMs": 9257
+  },
+  {
+   "scenario": "tabs",
+   "code": 0,
+   "elapsedMs": 3733
+  },
+  {
+   "scenario": "restart",
+   "code": 0,
+   "elapsedMs": 3660
+  },
+  {
+   "scenario": "expedition",
+   "code": 0,
+   "elapsedMs": 48805
+  },
+  {
+   "scenario": "expedition --archive",
+   "code": 0,
+   "elapsedMs": 52220
+  },
+  {
+   "scenario": "livekit",
+   "code": 0,
+   "elapsedMs": 205824
+  }
+ ],
+ "elapsedMs": 593791,
+ "passed": 24
+}

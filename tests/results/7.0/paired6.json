@@ -1,0 +1,535 @@
+[
+ {
+  "matrix": {
+   "price": 301,
+   "count": 120960,
+   "initial": 1.1232,
+   "stress": 1.14091,
+   "boosts": {
+    "basic": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "sealant": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "soft": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "responder": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "rib": {
+     "initial": 1.09929,
+     "combo": 1.13863,
+     "case": {
+      "suit": "ghost",
+      "field": null,
+      "pact": "voltage",
+      "mods": [
+       "ruin"
+      ]
+     }
+    },
+    "hot": {
+     "initial": 1.1016,
+     "combo": 1.10424,
+     "case": {
+      "suit": "marrow",
+      "field": "tide",
+      "pact": "haste",
+      "mods": [
+       "ruin",
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "vent": {
+     "initial": 1.09929,
+     "combo": 1.11613,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "trim": {
+     "initial": 1.09885,
+     "combo": 1.10453,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "deep": {
+     "initial": 1.1232,
+     "combo": 1.14091,
+     "case": {
+      "suit": "marrow",
+      "field": null,
+      "pact": "voltage",
+      "mods": [
+       "ruin"
+      ]
+     }
+    },
+    "parts": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "tender": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "clinic": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "salvager": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "energy": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "rush": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "keycard": {
+     "initial": 1.06875,
+     "combo": 1.07428,
+     "case": {
+      "suit": "ghost",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "ruin",
+       "plate"
+      ]
+     }
+    },
+    "current": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "fly": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "field": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "escort": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    },
+    "power": {
+     "initial": 1.09929,
+     "combo": 1.10497,
+     "case": {
+      "suit": "conduit",
+      "field": "solar",
+      "pact": "voltage",
+      "mods": [
+       "battery",
+       "saving",
+       "flow",
+       "edge"
+      ]
+     }
+    }
+   }
+  }
+ },
+ {
+  "role": "vanguard",
+  "seed": "ПОЛЮС-19",
+  "mode": "",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 128,
+  "time": 606,
+  "kills": 136,
+  "received": 145,
+  "data": 50,
+  "earned": 1193,
+  "spent": 1140,
+  "credits": 123,
+  "fails": 0
+ },
+ {
+  "role": "vanguard",
+  "seed": "ПОЛЮС-19",
+  "mode": "deep",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 133,
+  "time": 610,
+  "kills": 135,
+  "received": 176,
+  "data": 50,
+  "earned": 1223,
+  "spent": 1140,
+  "credits": 155,
+  "fails": 0
+ },
+ {
+  "role": "vanguard",
+  "seed": "ВЕГА-1",
+  "mode": "",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 122,
+  "time": 657,
+  "kills": 127,
+  "received": 203,
+  "data": 49,
+  "earned": 1542,
+  "spent": 1298,
+  "credits": 314,
+  "fails": 0
+ },
+ {
+  "role": "vanguard",
+  "seed": "ВЕГА-1",
+  "mode": "rib",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 128,
+  "time": 658,
+  "kills": 128,
+  "received": 169,
+  "data": 49,
+  "earned": 1550,
+  "spent": 1298,
+  "credits": 324,
+  "fails": 0
+ },
+ {
+  "role": "sniper",
+  "seed": "ПОЛЮС-19",
+  "mode": "",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 97,
+  "time": 599,
+  "kills": 138,
+  "received": 143,
+  "data": 49,
+  "earned": 1118,
+  "spent": 838,
+  "credits": 350,
+  "fails": 0
+ },
+ {
+  "role": "sniper",
+  "seed": "ПОЛЮС-19",
+  "mode": "deep",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 109,
+  "time": 601,
+  "kills": 140,
+  "received": 141,
+  "data": 50,
+  "earned": 1231,
+  "spent": 1147,
+  "credits": 156,
+  "fails": 0
+ },
+ {
+  "role": "sniper",
+  "seed": "ВЕГА-1",
+  "mode": "",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 78,
+  "time": 624,
+  "kills": 132,
+  "received": 226,
+  "data": 50,
+  "earned": 1669,
+  "spent": 1447,
+  "credits": 292,
+  "fails": 0
+ },
+ {
+  "role": "sniper",
+  "seed": "ВЕГА-1",
+  "mode": "rib",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 96,
+  "time": 625,
+  "kills": 131,
+  "received": 218,
+  "data": 49,
+  "earned": 1572,
+  "spent": 1447,
+  "credits": 197,
+  "fails": 0
+ },
+ {
+  "role": "cryo",
+  "seed": "ПОЛЮС-19",
+  "mode": "",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 110,
+  "time": 606,
+  "kills": 138,
+  "received": 175,
+  "data": 51,
+  "earned": 1185,
+  "spent": 886,
+  "credits": 369,
+  "fails": 0
+ },
+ {
+  "role": "cryo",
+  "seed": "ПОЛЮС-19",
+  "mode": "deep",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 114,
+  "time": 599,
+  "kills": 141,
+  "received": 72,
+  "data": 51,
+  "earned": 1193,
+  "spent": 886,
+  "credits": 379,
+  "fails": 0
+ },
+ {
+  "role": "cryo",
+  "seed": "ВЕГА-1",
+  "mode": "",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 110,
+  "time": 665,
+  "kills": 160,
+  "received": 234,
+  "data": 51,
+  "earned": 1542,
+  "spent": 1380,
+  "credits": 232,
+  "fails": 0
+ },
+ {
+  "role": "cryo",
+  "seed": "ВЕГА-1",
+  "mode": "rib",
+  "win": true,
+  "cleared": 40,
+  "bosses": 5,
+  "hp": 118,
+  "time": 665,
+  "kills": 169,
+  "received": 188,
+  "data": 51,
+  "earned": 1572,
+  "spent": 1267,
+  "credits": 377,
+  "fails": 0
+ },
+ {
+  "fresh": {
+   "runs": 6,
+   "wins": 6,
+   "cleared": 240,
+   "kills": 831,
+   "time": 3757,
+   "received": 1126,
+   "data": 300,
+   "earned": 8249,
+   "spent": 6989
+  },
+  "trained": {
+   "runs": 6,
+   "wins": 6,
+   "cleared": 240,
+   "kills": 844,
+   "time": 3758,
+   "received": 964,
+   "data": 300,
+   "earned": 8341,
+   "spent": 7185
+  }
+ }
+]

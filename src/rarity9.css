@@ -1,0 +1,19 @@
+/* Artifact quality, independently from the offer type. The rank is also
+   printed as text and counted in segments so hue alone is never required. */
+:root{--neutral9:#d3d9de;--sprout9:#84eda7;--cobalt9:#77b6ff;--iris9:#cd99ff;--solar9:#ffce68}
+.rank0,.art.a0{--rar:var(--neutral9);--measure:7px}
+.rank1,.art.a1{--rar:var(--sprout9);--measure:14px}
+.rank2,.art.a2{--rar:var(--cobalt9);--measure:21px}
+.rank3,.art.a3{--rar:var(--iris9);--measure:28px}
+.rank4,.art.a4{--rar:var(--solar9);--measure:35px}
+.art.matter9{background-image:url(../assets/matter9.png);background-size:800% 500%}
+.art[data-module]{filter:drop-shadow(0 3px 4px #01081796) drop-shadow(0 0 5px color-mix(in srgb,var(--rar) 17%,transparent))}
+.loadMarks .art[data-module],.planGlyph .art[data-module]{filter:none}
+.art[data-module]::after{content:'';position:absolute;inset:auto 21% 0;height:2px;background:linear-gradient(90deg,transparent,var(--rar),transparent);opacity:.9}
+.art[data-module]{position:relative}
+.lootCard.tone3{--rar:#95bbff}.lootCard.tone4{--rar:#ff9482}
+.lootCard.tone0{--rar:#81efd5}.lootCard.tone1{--rar:#83c8ff}
+.lootCard.module .notches{width:var(--measure);mask-image:repeating-linear-gradient(90deg,black 0 4px,transparent 4px 7px)}
+.lootCard.module .rank span{color:var(--rar);letter-spacing:.7px}
+.lootCard.module.rank4 .lootImage{background-image:radial-gradient(ellipse at center,#ffbd4424,transparent 69%)}
+.slot[class*="rank"] small,.slot[class*="rank"] strong{color:var(--rar)}

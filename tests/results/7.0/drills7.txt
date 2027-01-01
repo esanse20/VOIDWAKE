@@ -1,0 +1,21 @@
+room trials 206 completed 206/206 deaths 0
+vanguard runner crowd 2/2 boss 5/5 casts 60 proc 41
+vanguard fort crowd 2/2 boss 5/5 casts 61 proc 100
+sniper plot crowd 2/2 boss 5/5 casts 52 proc 117
+sniper kick crowd 2/2 boss 5/5 casts 54 proc 20
+titan breakwater crowd 2/2 boss 5/5 casts 43 proc 99
+titan march crowd 2/2 boss 5/5 casts 41 proc 118
+ghost counter crowd 2/2 boss 5/5 casts 52 proc 64
+ghost splice crowd 2/2 boss 5/5 casts 52 proc 79
+engineer crewman crowd 2/2 boss 5/5 casts 55 proc 55
+engineer skiff crowd 2/2 boss 5/5 casts 59 proc 105
+conduit catch crowd 2/2 boss 5/5 casts 51 proc 22
+conduit string crowd 2/2 boss 5/5 casts 45 proc 300
+cryo sleet crowd 2/2 boss 5/5 casts 64 proc 64
+cryo shelter crowd 2/2 boss 5/5 casts 66 proc 66
+marrow briar crowd 2/2 boss 5/5 casts 40 proc 40
+marrow bud crowd 2/2 boss 5/5 casts 41 proc 41
+diver ballast crowd 2/2 boss 5/5 casts 54 proc 54
+diver undertow crowd 2/2 boss 5/5 casts 48 proc 48
+beacon solo crowd 2/2 boss 5/5 casts 33 proc 33
+beacon repeater crowd 2/2 boss 5/5 casts 33 proc 33

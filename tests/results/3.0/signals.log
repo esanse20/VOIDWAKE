@@ -1,0 +1,148 @@
+RUN ЛАБ-2
+UI 2 map node:0-0 enter
+{"page":"battle","at":1,"sector":0,"room":"battle","task":"clear","field":{"relay":true,"bridge":true,"echo":true,"returned":true,"secrets":2,"visited":22},"quick":3,"won":true,"t":35.32,"hp":105,"shots":49,"hits":29,"kills":9,"dmg":707,"hurt":8,"perfect":0,"links":{},"res":1,"lost":false,"n":459,"elapsed":40,"after":"reward"}
+UI 41 reward take:tech
+UI 41 map node:1-1 enter
+{"page":"battle","at":2,"sector":0,"room":"cache","quick":0,"t":9.33,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":166,"elapsed":51,"after":"event"}
+UI 51 event answer:0
+UI 51 map node:2-0 enter
+{"page":"battle","at":3,"sector":0,"room":"signal","quick":0,"t":10.12,"hp":94,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":181,"elapsed":62,"after":"event"}
+UI 62 event answer:1
+UI 62 map node:3-0 enter
+{"page":"battle","at":4,"sector":0,"room":"shop","quick":0,"t":6.25,"hp":94,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":119,"elapsed":69,"after":"shop"}
+UI 69 shop buy:1
+UI 69 shop next
+UI 70 map node:4-0 enter
+{"page":"battle","at":5,"sector":0,"room":"rescue","task":"defend","field":{"powered":true,"docked":false,"hull":161},"quick":9,"won":true,"t":42.97,"hp":94,"shots":118,"hits":84,"kills":36,"dmg":4304,"hurt":28,"perfect":1,"links":{"trace":52},"res":3,"lost":false,"n":667,"elapsed":113,"after":"reward"}
+UI 113 reward take:pact-haste
+UI 113 map node:5-1 enter
+{"page":"battle","at":6,"sector":0,"room":"rescue","task":"escort","field":{"powered":true,"docked":true,"hull":167},"quick":6,"won":true,"t":41.95,"hp":94,"shots":116,"hits":63,"kills":27,"dmg":2810,"hurt":23,"perfect":0,"links":{"trace":49},"res":2,"lost":false,"n":458,"elapsed":156,"after":"reward"}
+UI 156 reward take:link
+UI 156 map node:6-0 enter
+{"page":"battle","at":7,"sector":0,"room":"shop","quick":0,"t":6.18,"hp":94,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":107,"elapsed":163,"after":"shop"}
+UI 163 shop buy:1
+UI 163 shop next
+UI 163 map node:7-0 enter
+{"page":"battle","at":8,"sector":0,"room":"boss","task":"boss","quick":2,"won":true,"t":13.07,"hp":94,"shots":51,"hits":50,"kills":1,"dmg":4451,"hurt":20,"perfect":0,"links":{"trace":15},"res":1,"lost":false,"n":202,"elapsed":177,"after":"reward"}
+UI 177 reward take:mirror
+PASS sector two checkpoint reload
+UI 178 map node:0-0 enter
+{"page":"battle","at":9,"sector":1,"room":"elite","task":"clear","field":{"relay":null,"bridge":true,"echo":true,"returned":true,"secrets":2,"visited":24},"quick":4,"won":true,"t":37.25,"hp":94,"shots":70,"hits":38,"kills":14,"dmg":2573,"hurt":0,"perfect":0,"links":{"trace":24},"res":1,"lost":false,"n":590,"elapsed":217,"after":"reward"}
+UI 217 reward take:loop
+UI 217 map node:1-1 enter
+{"page":"battle","at":10,"sector":1,"room":"cache","quick":0,"t":8.4,"hp":94,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":158,"elapsed":226,"after":"event"}
+UI 226 event answer:0
+UI 226 map node:2-0 enter
+{"page":"battle","at":11,"sector":1,"room":"signal","quick":0,"t":9.33,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":182,"elapsed":236,"after":"event"}
+UI 236 event answer:0
+UI 236 map node:3-0 enter
+{"page":"battle","at":12,"sector":1,"room":"shop","quick":0,"t":6.25,"hp":92,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":115,"elapsed":243,"after":"shop"}
+UI 243 shop buy:1
+UI 243 shop next
+UI 243 map node:4-0 enter
+{"page":"battle","at":13,"sector":1,"room":"rescue","task":"defend","field":{"powered":true,"docked":false,"hull":145},"quick":11,"won":true,"t":43.55,"hp":92,"shots":162,"hits":98,"kills":27,"dmg":5301,"hurt":15,"perfect":2,"links":{"trace":65},"res":3,"lost":false,"n":610,"elapsed":287,"after":"reward"}
+UI 287 reward take:guard
+UI 287 map node:5-1 enter
+{"page":"battle","at":14,"sector":1,"room":"rescue","task":"escort","field":{"powered":true,"docked":true,"hull":208},"quick":11,"won":true,"t":40.27,"hp":92,"shots":173,"hits":50,"kills":19,"dmg":2873,"hurt":0,"perfect":3,"links":{"trace":89},"res":2,"lost":false,"n":650,"elapsed":328,"after":"reward"}
+UI 328 reward reroll
+UI 328 reward take:drone
+UI 328 map node:6-0 enter
+{"page":"battle","at":15,"sector":1,"room":"shop","quick":0,"t":6.18,"hp":92,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":126,"elapsed":335,"after":"shop"}
+UI 335 shop buy:1
+UI 335 shop next
+UI 335 map node:7-0 enter
+{"page":"battle","at":16,"sector":1,"room":"boss","task":"boss","quick":5,"won":true,"t":16.52,"hp":92,"shots":73,"hits":70,"kills":4,"dmg":6876,"hurt":0,"perfect":1,"links":{"lock":8,"trace":15},"res":2,"lost":false,"n":252,"elapsed":352,"after":"reward"}
+UI 352 reward take:renew
+UI 353 map node:0-1 enter
+{"page":"battle","at":17,"sector":2,"room":"elite","task":"clear","field":{"relay":null,"bridge":true,"echo":true,"returned":true,"secrets":2,"visited":24},"quick":7,"won":true,"t":45.28,"hp":92,"shots":113,"hits":81,"kills":26,"dmg":7649,"hurt":0,"perfect":1,"links":{"trace":60,"lock":10},"res":3,"lost":false,"n":766,"elapsed":399,"after":"reward"}
+UI 399 reward reroll
+UI 399 reward take:coil
+UI 400 map node:1-1 enter
+{"page":"battle","at":18,"sector":2,"room":"anomaly","quick":0,"t":10.13,"hp":92,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":201,"elapsed":410,"after":"event"}
+UI 410 event answer:1
+UI 410 map node:2-0 enter
+{"page":"battle","at":19,"sector":2,"room":"signal","quick":0,"t":10,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":199,"elapsed":421,"after":"event"}
+UI 421 event answer:1
+UI 421 map node:3-0 enter
+{"page":"battle","at":20,"sector":2,"room":"repair","quick":0,"t":6.23,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":127,"elapsed":428,"after":"repair"}
+UI 428 repair answer:1
+UI 428 map node:4-0 enter
+{"page":"battle","at":21,"sector":2,"room":"battle","task":"precision","quick":9,"won":true,"t":36.03,"hp":105,"shots":126,"hits":78,"kills":29,"dmg":7235,"hurt":13,"perfect":3,"links":{"trace":63,"lock":13},"res":3,"lost":false,"n":578,"elapsed":465,"after":"reward"}
+UI 465 reward reroll
+UI 465 reward take:convert
+UI 465 map journal kit:spare swapSelect:convert swap:surge back
+UI 465 map node:5-1 enter
+{"page":"battle","at":22,"sector":2,"room":"rescue","task":"escort","field":{"powered":true,"docked":true,"hull":222},"quick":9,"won":true,"t":43.67,"hp":105,"shots":149,"hits":83,"kills":19,"dmg":5433,"hurt":0,"perfect":3,"links":{"trace":60,"lock":12},"res":3,"lost":false,"n":526,"elapsed":510,"after":"reward"}
+UI 510 reward reroll
+UI 510 reward take:edge
+UI 510 map node:6-2 enter
+{"page":"battle","at":23,"sector":2,"room":"shop","quick":0,"t":6.18,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":103,"elapsed":517,"after":"shop"}
+UI 517 shop forge plan:pierce order:pierce back
+UI 517 shop next
+UI 517 map journal kit:spare swapSelect:fang swap:rapid back
+UI 518 map node:7-0 enter
+{"page":"battle","at":24,"sector":2,"room":"boss","task":"boss","quick":6,"won":true,"t":17.45,"hp":105,"shots":65,"hits":60,"kills":1,"dmg":8610,"hurt":0,"perfect":1,"links":{"lock":9,"pierce":32,"trace":4},"res":1,"lost":false,"n":222,"elapsed":536,"after":"reward"}
+UI 536 reward reroll
+UI 536 reward take:gun-blade
+UI 536 map node:0-0 enter
+continuing 592 {"page":"battle","at":25,"sector":3,"room":"elite","task":"clear","field":{"relay":null,"bridge":true,"echo":true,"returned":true,"secrets":2,"visited":32},"keys":[],"tap":[],"quick":0,"fire":false,"won":true,"t":53.28,"hp":101,"shots":44,"hits":40,"kills":22,"dmg":8464,"hurt":78,"perfect":5,"links":{"lock":11,"pierce":10,"guard":1},"res":3,"lost":false,"pos":[6,-28.04],"aim":null,"remaining":0}
+{"page":"battle","at":25,"sector":3,"room":"elite","task":"clear","field":{"relay":null,"bridge":true,"echo":true,"returned":true,"secrets":2,"visited":32},"quick":0,"won":true,"t":54.12,"hp":101,"shots":44,"hits":40,"kills":22,"dmg":8464,"hurt":78,"perfect":5,"links":{"lock":11,"pierce":10,"guard":1},"res":3,"lost":false,"n":822,"elapsed":594,"after":"reward"}
+UI 594 reward reroll
+UI 594 reward take:gun-gravity
+UI 594 map node:1-1 enter
+{"page":"battle","at":26,"sector":3,"room":"ruin","quick":0,"t":8.77,"hp":101,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":162,"elapsed":603,"after":"event"}
+UI 603 event answer:1
+UI 603 map node:2-2 enter
+{"page":"battle","at":27,"sector":3,"room":"signal","quick":0,"t":9.3,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":167,"elapsed":613,"after":"event"}
+UI 613 event answer:1
+UI 613 map node:3-2 enter
+{"page":"battle","at":28,"sector":3,"room":"repair","quick":0,"t":6.2,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":118,"elapsed":620,"after":"repair"}
+UI 620 repair answer:1
+UI 620 map node:4-2 enter
+{"page":"battle","at":29,"sector":3,"room":"elite","task":"clear","quick":0,"won":true,"t":41.52,"hp":105,"shots":54,"hits":38,"kills":24,"dmg":7978,"hurt":0,"perfect":2,"links":{"trace":20,"lock":11,"pierce":9},"res":3,"lost":false,"n":625,"elapsed":662,"after":"reward"}
+UI 662 reward reroll
+UI 663 reward take:gun-bio
+UI 663 map node:5-1 enter
+{"page":"battle","at":30,"sector":3,"room":"rescue","task":"escort","field":{"powered":true,"docked":true,"hull":225},"quick":0,"won":true,"t":41.73,"hp":105,"shots":39,"hits":24,"kills":8,"dmg":2318,"hurt":0,"perfect":1,"links":{"lock":5,"pierce":10,"trace":14},"res":1,"lost":false,"n":512,"elapsed":705,"after":"reward"}
+UI 705 reward reroll
+UI 705 reward take:gun-scatter
+UI 705 map node:6-2 enter
+{"page":"battle","at":31,"sector":3,"room":"shop","quick":0,"t":8.97,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":156,"elapsed":715,"after":"shop"}
+UI 715 shop next
+UI 715 map node:7-0 enter
+{"page":"battle","at":32,"sector":3,"room":"boss","task":"boss","quick":6,"won":true,"t":26.63,"hp":105,"shots":36,"hits":35,"kills":1,"dmg":11453,"hurt":27,"perfect":5,"links":{"lock":16,"pierce":21,"trace":1},"res":2,"lost":false,"n":330,"elapsed":743,"after":"reward"}
+UI 743 reward reroll
+UI 743 reward take:gun-hammer
+UI 743 map node:0-0 enter
+continuing 799 {"page":"battle","at":33,"sector":4,"room":"elite","task":"clear","field":{"relay":true,"bridge":true,"echo":true,"returned":false,"secrets":2,"visited":36},"keys":[],"tap":[],"quick":0,"fire":false,"won":true,"t":55.35,"hp":105,"shots":26,"hits":20,"kills":22,"dmg":10100,"hurt":76,"perfect":10,"links":{"lock":12,"pierce":3},"res":3,"lost":false,"pos":[24.84,32.3],"aim":null,"remaining":0}
+{"page":"battle","at":33,"sector":4,"room":"elite","task":"clear","field":{"relay":true,"bridge":true,"echo":true,"returned":true,"secrets":2,"visited":37},"quick":0,"won":true,"t":56.18,"hp":105,"shots":26,"hits":20,"kills":22,"dmg":10100,"hurt":76,"perfect":10,"links":{"lock":12,"pierce":3},"res":3,"lost":false,"n":833,"elapsed":801,"after":"reward"}
+UI 801 reward reroll
+UI 801 reward take:gun-plasma
+UI 801 map node:1-1 enter
+{"page":"battle","at":34,"sector":4,"room":"anomaly","quick":0,"t":10,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":194,"elapsed":812,"after":"event"}
+UI 812 event answer:1
+UI 812 map node:2-0 enter
+{"page":"battle","at":35,"sector":4,"room":"signal","quick":0,"t":10.03,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":194,"elapsed":823,"after":"event"}
+UI 823 event answer:1
+UI 823 map node:3-0 enter
+{"page":"battle","at":36,"sector":4,"room":"shop","quick":0,"t":6.2,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":124,"elapsed":830,"after":"shop"}
+UI 830 shop buy:2
+UI 830 shop next
+UI 830 map node:4-0 enter
+{"page":"battle","at":37,"sector":4,"room":"battle","task":"clear","quick":0,"won":true,"t":35.23,"hp":105,"shots":208,"hits":129,"kills":22,"dmg":9053,"hurt":48,"perfect":1,"links":{"trace":110,"pierce":38,"lock":8},"res":3,"lost":false,"n":552,"elapsed":866,"after":"reward"}
+UI 866 reward reroll
+UI 866 reward take:gun-twins
+UI 866 map node:5-1 enter
+{"page":"battle","at":38,"sector":4,"room":"rescue","task":"escort","field":{"powered":true,"docked":true,"hull":190},"quick":0,"won":true,"t":39.62,"hp":105,"shots":9,"hits":9,"kills":11,"dmg":4203,"hurt":15,"perfect":8,"links":{"lock":3,"pierce":6},"res":2,"lost":false,"n":607,"elapsed":906,"after":"reward"}
+UI 906 reward reroll
+UI 907 reward take:energy
+UI 907 map node:6-2 enter
+{"page":"battle","at":39,"sector":4,"room":"shop","quick":0,"t":6.18,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"n":125,"elapsed":913,"after":"shop"}
+UI 913 shop next
+UI 914 map node:7-0 enter
+{"page":"battle","at":40,"sector":4,"room":"boss","task":"boss","quick":0,"won":true,"phase":3,"t":30.43,"hp":73,"shots":127,"hits":124,"kills":2,"dmg":15336,"hurt":61,"perfect":0,"links":{"lock":19,"pierce":66,"guard":1},"res":2,"lost":false,"n":515,"elapsed":948,"after":"core"}
+UI 949 core end:3
+MANUAL 6779 1203 1808 88
+REPORT 949 13800 {"win":true,"echoes":[0,1,2,3,4],"stats":{"quick":88,"combo":87,"crits":548,"shots":1808,"hits":1203,"perfect":47,"resonances":44,"streak":9,"counters":0,"ruptures":5,"links":{"trace":641,"lock":137,"pierce":195,"guard":2},"sources":{"skill":15833.214455466667,"direct":82699.99689888001,"chain":4146.4852,"device":13048.35155738667,"piercingDevice":3906.7759066666667,"breach":1584.672,"pulse":446,"return":220,"echo":746.8462800000001,"field":739.8232,"poison":142.42500000000035,"blast":3761.2274999999995,"thermal":425.5566816000001,"burn":35.43779999999987},"charge":{"Победа":1286,"Удар":766,"Серия":588,"Сброс":278,"Тайник":102,"Связка":621,"Уклонение":732},"blocked":370.08034999999995,"reflected":5},"cargo":["coil","surge","edge","rapid","lava"],"risk":0,"tech":true,"pact":"haste","harm":[{"name":"Последний горизонт","kind":"line","hp":3,"shield":28,"t":9,"room":40},{"name":"Последний горизонт","kind":"line","hp":31,"shield":0,"t":11,"room":40}],"milestones":["tempo","interlock","return"],"ending":3,"startGun":"rifle","bosses":5,"secrets":10,"seed":"ЛАБ-2","role":"sniper","weapon":"twins","mods":["twin","scope","link","pulse","mirror","loop","convert","fang","guard","drone","claw","renew"],"sector":4,"kills":324,"time":899,"damage":127737,"source":"","gain":40,"difficulty":0,"records":1,"rescued":7,"medals":[3,0,7,1,2],"cleared":40,"date":"29.12.2026","daily":false}
+PASS five signals, five return lifts, ending 4, shield transfers 7
+PASS real time expedition, 40 nodes, five bosses and history after reload

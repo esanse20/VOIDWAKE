@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Тёмная материя · Справочник пилота · VOIDWAKE 9.1</title>
+<link rel="icon" href="../assets/sigil.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="ui.css">
+<script defer src="deck.js"></script>
+<link rel="stylesheet" href="cards8.css"><script defer src="cards8.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div id="space"></div>
+<header>
+ <div class="top width">
+  <img src="../assets/sigil.svg" width="38" height="38" alt="">
+  <img src="../assets/wordmark.svg" class="brand" alt="VOIDWAKE">
+  <span class="edition">9.1</span>
+  <span class="title">Справочник пилота</span>
+  <div id="exit"></div>
+ </div>
+ <nav id="nav" class="width" aria-label="Разделы"></nav>
+</header>
+<main id="pages" class="width"><noscript>Для интерактивного справочника включите JavaScript в браузере.</noscript></main>
+<footer class="width">
+ <span>Эос &nbsp; / &nbsp; Станция 07</span>
+ <span id="status">Работает без сети. Справочник не меняет ваш рейс.</span>
+ <button data-k="top">Наверх ↑</button>
+</footer>
+<dialog id="viewer" aria-labelledby="pictureTitle">
+ <div class="viewerHead"><span id="photoNo"></span><span id="photoTag"></span><button data-k="dismiss" autofocus>Закрыть &nbsp; ×</button></div>
+ <div id="window"><img id="photo" alt=""></div>
+ <div class="viewerFoot"><button data-k="prev" aria-label="Предыдущий кадр">←</button><div><h2 id="pictureTitle"></h2><p id="caption"></p></div><button data-k="next" aria-label="Следующий кадр">→</button></div>
+</dialog>
+</body></html>

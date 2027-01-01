@@ -1,0 +1,53 @@
+body.academy{background:radial-gradient(ellipse at 68% 7%,#254654,#0c212a 57%,#071019)}
+body.academy:before{opacity:.08}
+.home nav button:not(.primary){min-height:44px;padding-block:6px}
+.home nav button .balance{font-size:17px;display:inline-flex;gap:4px;align-items:center;color:var(--amber)}
+.home nav button .balance svg{width:17px;color:inherit}
+.trainLayout{margin-top:22px;display:grid;grid-template-columns:872px 1fr;gap:26px;height:516px}
+.trainBranch,.trainGuide{display:grid;grid-template-columns:170px 213px 208px 199px;column-gap:27px}
+.trainGuide{height:31px}
+.trainGuide small{font-size:14px;letter-spacing:1.55px;color:var(--paper)}
+.trainBranch{height:97px;position:relative;grid-template-rows:40px 40px;grid-auto-flow:column;row-gap:6px;align-content:center;border-top:1px solid #ace0ea23}
+.trainBranch:after,.trainBranch:before{content:"";position:absolute;left:410px;width:263px;top:24px;height:47px;border-left:1px solid var(--wire);border-block:1px solid var(--wire);opacity:.5;pointer-events:none}
+.trainBranch:before{left:380px;width:30px;top:48px;height:1px;border:none;background:var(--wire)}
+.trainLabel,.trainBranch button:first-of-type{grid-row:span 2}
+.trainLabel{font-size:19px;color:var(--wire);display:flex;flex-direction:column;gap:4px;justify-content:center;align-items:flex-start}
+.trainBranch button{position:relative;z-index:1;min-height:0;padding:0 12px;gap:4px;font-size:19px;justify-content:space-between;background:#132834;border-color:#44636d}
+.trainBranch button:first-of-type{height:73px;align-self:center}
+.trainBranch button i{display:block;color:var(--paper);font:16px var(--ui);margin-top:4px}
+.trainBranch button b{display:flex;gap:3px;align-items:center;font:17px var(--ui)}
+.trainBranch button.ready b{color:var(--amber)}
+.trainBranch button.locked{background:#0b1c25;color:#a6bbc9;border:1px dashed #49616d}
+.trainBranch button.paid,.trainBranch button.live{border-color:var(--wire);color:var(--wire)}
+.trainBranch button.live{background:color-mix(in srgb,var(--wire) 16%,#081621)}
+.trainBranch button:is(.selected,:hover,:focus-visible){color:#fff;background:#264452;box-shadow:inset 4px 0 var(--wire);border-color:var(--wire)}
+.trainBranch button.selected{outline:2px solid #f5ebe1;outline-offset:1px}
+.trainDesk{display:flex;flex-direction:column;justify-content:space-between;padding:19px 24px;background:var(--glass);clip-path:var(--cut);border-top:2px solid var(--wire)}
+.trainDesk small,.trainDesk strong,.trainLegend{display:flex;align-items:center;gap:9px}
+.trainDesk small,.trainDesk h2+strong{color:var(--wire)}
+.trainDesk h2{margin:12px 0 6px;font-size:33px}
+.trainDesk p{font-size:18px;line-height:1.35;margin:11px 0 0;color:var(--paper)}
+.trainDesk strong{font:20px/1.26 var(--ui)}
+.trainAction{margin-top:14px;min-height:54px;display:flex;align-items:center}
+.trainAction p,.trainAction strong{margin:0;color:var(--amber)}
+.trainAction button{width:100%;min-height:54px;padding:12px 19px;font-size:20px;justify-content:space-between}
+.trainNotes{border-top:1px solid var(--line);padding-top:16px}
+.trainNotes p{font-size:17px;margin-top:8px}
+.trainNotes strong{color:var(--mint)}
+.trainLegend{color:var(--paper);font-size:18px}
+.trainLegend svg,.toAcademy svg{color:var(--amber)}
+.paidDetail{border-top:1px solid var(--line);margin-top:14px;padding-top:12px}
+.paidDetail small{color:var(--amber)}
+.debrief .toAcademy{font-size:18px;gap:8px;padding-inline:14px}
+.replace .modal,.refund .modal{width:575px}
+.replace .modal strong{color:var(--amber)}
+.readings .award7:has(.payout7){border-color:#e4bb77}
+.payout7{margin:0 0 15px;color:#fae3b2}
+.payout7>div{display:flex;align-items:center;justify-content:space-between;font:17px/1.1 var(--ui)}
+.payout7>div>b{color:var(--mint);font:20px/1 var(--font)}
+.payout7 small{margin:0;font:15px/1.2 var(--ui);color:#bfced7;letter-spacing:.2px;text-transform:none}
+.payout7 .pathBar7{margin:9px 0 7px;background:#030d16;height:6px;justify-content:flex-start}
+.payout7 .pathBar7 i,.payout7 .pathBar7 b{height:100%;background:#c9ae76}
+.payout7 .pathBar7 b{background:#83f7db;box-shadow:0 0 10px #79ecd840}
+.readings .award7:has(.payout7) .scroll.finds{height:133px}
+.readings .award7:has(.payout7) .finds small{letter-spacing:1px}

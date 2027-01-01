@@ -1,0 +1,163 @@
+[
+  {
+    "seed": "РЕЙС-37",
+    "role": "vanguard",
+    "specialty": "runner",
+    "mode": "normal",
+    "win": true,
+    "cleared": 40,
+    "bosses": 5,
+    "damage": 89943,
+    "source": "",
+    "contract": "route",
+    "fulfilled": true,
+    "protocols": [],
+    "ending": 0,
+    "echoes": [],
+    "found": 0,
+    "crossed": 0,
+    "count": 40,
+    "trials": [
+      "petals",
+      "horizon"
+    ],
+    "failed": 0,
+    "n": 102
+  },
+  {
+    "seed": "РЕЙС-40",
+    "role": "sniper",
+    "specialty": "plot",
+    "mode": "abyss",
+    "win": true,
+    "cleared": 40,
+    "bosses": 5,
+    "damage": 75011,
+    "source": "",
+    "contract": "tuner",
+    "fulfilled": true,
+    "protocols": [
+      "salvage"
+    ],
+    "ending": 0,
+    "echoes": [],
+    "found": 0,
+    "crossed": 1,
+    "count": 40,
+    "trials": [],
+    "failed": 1,
+    "n": 95
+  },
+  {
+    "seed": "РЕЙС-43",
+    "role": "engineer",
+    "specialty": "skiff",
+    "mode": "abyss",
+    "win": true,
+    "cleared": 40,
+    "bosses": 5,
+    "damage": 87844,
+    "source": "",
+    "contract": "bridge",
+    "fulfilled": true,
+    "protocols": [
+      "shift"
+    ],
+    "ending": 3,
+    "echoes": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "found": 5,
+    "crossed": 3,
+    "count": 40,
+    "trials": [
+      "petals",
+      "echo",
+      "horizon"
+    ],
+    "failed": 0,
+    "n": 101
+  },
+  {
+    "seed": "РЕЙС-46",
+    "role": "titan",
+    "specialty": "march",
+    "mode": "abyss",
+    "win": true,
+    "cleared": 40,
+    "bosses": 5,
+    "damage": 121524,
+    "source": "",
+    "contract": "abyss",
+    "fulfilled": true,
+    "protocols": [
+      "hounds",
+      "outage"
+    ],
+    "ending": 0,
+    "echoes": [],
+    "found": 0,
+    "crossed": 0,
+    "count": 40,
+    "trials": [],
+    "failed": 0,
+    "n": 97
+  },
+  {
+    "seed": "РЕЙС-49",
+    "role": "ghost",
+    "specialty": "counter",
+    "mode": "abyss",
+    "win": true,
+    "cleared": 40,
+    "bosses": 5,
+    "damage": 81668,
+    "source": "",
+    "contract": "medic",
+    "fulfilled": true,
+    "protocols": [
+      "outage"
+    ],
+    "ending": 1,
+    "echoes": [],
+    "found": 0,
+    "crossed": 0,
+    "count": 40,
+    "trials": [],
+    "failed": 0,
+    "n": 97
+  },
+  {
+    "seed": "РЕЙС-52",
+    "role": "conduit",
+    "specialty": "catch",
+    "mode": "abyss",
+    "win": false,
+    "cleared": 36,
+    "bosses": 4,
+    "damage": 78275,
+    "source": "Картограф",
+    "contract": "master",
+    "fulfilled": true,
+    "protocols": [
+      "shift",
+      "hounds",
+      "salvage",
+      "outage"
+    ],
+    "ending": 0,
+    "echoes": [],
+    "found": 0,
+    "crossed": 0,
+    "count": 36,
+    "trials": [
+      "petals"
+    ],
+    "failed": 0,
+    "n": 93
+  }
+]

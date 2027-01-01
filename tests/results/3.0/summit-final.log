@@ -1,0 +1,134 @@
+RUN ЛАБ-3
+UI 2 map node:0-0 enter
+{"page":"battle","at":1,"sector":0,"room":"battle","task":"clear","quick":3,"won":true,"t":23.57,"hp":105,"shots":43,"hits":28,"kills":9,"dmg":785,"hurt":0,"perfect":1,"links":{},"res":1,"lost":false,"render":{"quality":2,"dpr":2,"n":1363,"ms":23665.7,"fps":57.59,"p95":16.8,"max":150,"over25":19,"over50":7,"buffers":[[0,2880,1645],[2.85,2480,1417]]},"n":323,"elapsed":27,"after":"reward"}
+UI 27 reward take:tech
+UI 27 map node:1-1 enter
+{"page":"battle","at":2,"sector":0,"room":"cache","quick":0,"t":8.02,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":471,"ms":7849.6,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":144,"elapsed":35,"after":"event"}
+UI 35 event answer:1
+UI 36 map node:2-0 enter
+{"page":"battle","at":3,"sector":0,"room":"signal","quick":0,"t":9.35,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":551,"ms":9183,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":177,"elapsed":45,"after":"event"}
+UI 45 event answer:1
+UI 46 map node:3-0 enter
+{"page":"battle","at":4,"sector":0,"room":"repair","quick":0,"t":6.23,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":364,"ms":6066.4,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":124,"elapsed":52,"after":"repair"}
+UI 52 repair answer:1
+UI 52 map node:4-0 enter
+{"page":"battle","at":5,"sector":0,"room":"battle","task":"clear","quick":4,"won":true,"t":27.02,"hp":105,"shots":65,"hits":46,"kills":14,"dmg":1425,"hurt":18,"perfect":0,"links":{},"res":2,"lost":false,"render":{"quality":2,"dpr":2,"n":1613,"ms":26882.2,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":442,"elapsed":80,"after":"reward"}
+UI 80 reward take:needle
+UI 80 map node:5-0 enter
+{"page":"battle","at":6,"sector":0,"room":"anomaly","quick":0,"t":10.27,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":581,"ms":10099.6,"fps":57.53,"p95":16.8,"max":83.2,"over25":14,"over50":4,"buffers":[[0,2880,1645],[8.68,2480,1417]]},"n":183,"elapsed":91,"after":"event"}
+UI 91 event answer:0
+UI 91 map node:6-0 enter
+{"page":"battle","at":7,"sector":0,"room":"repair","quick":0,"t":7.25,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":425,"ms":7083,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":144,"elapsed":99,"after":"repair"}
+UI 99 repair answer:1
+UI 99 map node:7-0 enter
+{"page":"battle","at":8,"sector":0,"room":"boss","task":"boss","quick":6,"won":true,"t":20.42,"hp":105,"shots":80,"hits":79,"kills":1,"dmg":4451,"hurt":16,"perfect":1,"links":{},"res":1,"lost":false,"render":{"quality":2,"dpr":2,"n":1223,"ms":20382.7,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":310,"elapsed":120,"after":"reward"}
+UI 120 reward take:mirror
+PASS sector two checkpoint reload
+UI 121 map node:0-1 enter
+{"page":"battle","at":9,"sector":1,"room":"elite","task":"clear","quick":7,"won":true,"t":32.93,"hp":105,"shots":95,"hits":70,"kills":14,"dmg":2409,"hurt":12,"perfect":1,"links":{},"res":2,"lost":false,"render":{"quality":2,"dpr":2,"n":1964,"ms":32765.3,"fps":59.94,"p95":16.7,"max":33.3,"over25":2,"over50":0,"buffers":[[0,2880,1645]]},"n":477,"elapsed":155,"after":"reward"}
+UI 155 reward take:phase
+UI 155 map node:1-1 enter
+{"page":"battle","at":10,"sector":1,"room":"anomaly","quick":0,"t":10.05,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":593,"ms":9883,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":190,"elapsed":165,"after":"event"}
+UI 165 event answer:0
+UI 166 map repair node:2-0 enter
+{"page":"battle","at":11,"sector":1,"room":"signal","quick":0,"t":10.3,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":557,"ms":10299.6,"fps":54.08,"p95":16.8,"max":133.4,"over25":19,"over50":12,"buffers":[[0,2880,1645],[7.18,2480,1417],[8.08,2160,1234]]},"n":180,"elapsed":177,"after":"event"}
+UI 177 event answer:0
+UI 177 map node:3-0 enter
+{"page":"battle","at":12,"sector":1,"room":"shop","quick":0,"t":7.27,"hp":92,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":426,"ms":7099.7,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":138,"elapsed":185,"after":"shop"}
+UI 185 shop buy:2
+UI 185 shop next
+UI 185 map node:4-0 enter
+{"page":"battle","at":13,"sector":1,"room":"station","task":"escape","quick":2,"won":true,"t":17.4,"hp":92,"shots":40,"hits":23,"kills":5,"dmg":1002,"hurt":0,"perfect":0,"links":{},"res":1,"lost":false,"render":{"quality":2,"dpr":2,"n":1034,"ms":17265.9,"fps":59.89,"p95":16.7,"max":33.3,"over25":2,"over50":0,"buffers":[[0,2880,1645]]},"n":265,"elapsed":203,"after":"reward"}
+UI 203 reward reroll
+UI 203 reward take:blood
+UI 203 map node:5-0 enter
+{"page":"battle","at":14,"sector":1,"room":"elite","task":"clear","quick":4,"won":true,"t":37.85,"hp":105,"shots":93,"hits":63,"kills":14,"dmg":2339,"hurt":38,"perfect":2,"links":{"back":2},"res":2,"lost":false,"render":{"quality":2,"dpr":2,"n":2245,"ms":37681.9,"fps":59.58,"p95":16.7,"max":83.3,"over25":12,"over50":1,"buffers":[[0,2880,1645],[24.77,2480,1417]]},"n":440,"elapsed":241,"after":"reward"}
+UI 241 reward take:link
+UI 241 map node:6-0 enter
+{"page":"battle","at":15,"sector":1,"room":"repair","quick":0,"t":6.17,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":360,"ms":5999.8,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":123,"elapsed":248,"after":"repair"}
+UI 248 repair answer:1
+UI 248 map node:7-0 enter
+{"page":"battle","at":16,"sector":1,"room":"boss","task":"boss","quick":7,"won":true,"t":24.15,"hp":105,"shots":99,"hits":98,"kills":9,"dmg":7523,"hurt":0,"perfect":4,"links":{"back":4},"res":2,"lost":false,"render":{"quality":2,"dpr":2,"n":1445,"ms":24082.4,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":378,"elapsed":273,"after":"reward"}
+UI 273 reward take:drone
+UI 273 map node:0-0 enter
+{"page":"battle","at":17,"sector":2,"room":"elite","task":"clear","quick":10,"won":true,"t":48.88,"hp":105,"shots":143,"hits":122,"kills":28,"dmg":7908,"hurt":24,"perfect":6,"links":{"lock":20,"back":6},"res":3,"lost":false,"render":{"quality":2,"dpr":2,"n":2887,"ms":48931.4,"fps":59,"p95":16.8,"max":166.6,"over25":14,"over50":8,"buffers":[[0,2880,1645],[21.67,2480,1417]]},"n":724,"elapsed":323,"after":"reward"}
+UI 323 reward take:fang
+UI 323 map node:1-1 enter
+{"page":"battle","at":18,"sector":2,"room":"ruin","quick":0,"t":8.27,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":486,"ms":8099.7,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":119,"elapsed":332,"after":"event"}
+UI 332 event answer:0
+UI 332 map node:2-2 enter
+{"page":"battle","at":19,"sector":2,"room":"signal","quick":0,"t":9.85,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":588,"ms":9933,"fps":59.2,"p95":16.7,"max":66.6,"over25":6,"over50":1,"buffers":[[0,2880,1645]]},"n":106,"elapsed":343,"after":"event"}
+UI 343 event answer:1
+UI 343 map node:3-2 enter
+{"page":"battle","at":20,"sector":2,"room":"repair","quick":0,"t":6.18,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":330,"ms":6016.5,"fps":54.85,"p95":33.3,"max":66.7,"over25":17,"over50":6,"buffers":[[0,2880,1645],[3.25,2480,1417]]},"n":82,"elapsed":350,"after":"repair"}
+UI 350 repair answer:1
+UI 350 map node:4-1 enter
+{"page":"battle","at":21,"sector":2,"room":"battle","task":"clear","quick":10,"won":true,"t":56.83,"hp":105,"shots":175,"hits":127,"kills":34,"dmg":8171,"hurt":63,"perfect":6,"links":{"lock":24,"back":6},"res":4,"lost":false,"render":{"quality":2,"dpr":2,"n":3350,"ms":56747.7,"fps":59.03,"p95":16.8,"max":66.6,"over25":52,"over50":1,"buffers":[[0,2880,1645],[6.75,2480,1417],[12.45,2160,1234]]},"n":585,"elapsed":407,"after":"reward"}
+UI 407 reward take:claw
+UI 408 map node:5-2 enter
+{"page":"battle","at":22,"sector":2,"room":"anomaly","quick":0,"t":9.33,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":549,"ms":9166.3,"fps":59.89,"p95":16.7,"max":33.3,"over25":1,"over50":0,"buffers":[[0,2880,1645]]},"n":140,"elapsed":417,"after":"event"}
+UI 417 event answer:1
+UI 418 map node:6-2 enter
+{"page":"battle","at":23,"sector":2,"room":"shop","quick":0,"t":6.22,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":362,"ms":6049.8,"fps":59.84,"p95":16.8,"max":33.3,"over25":1,"over50":0,"buffers":[[0,2880,1645]]},"n":116,"elapsed":424,"after":"shop"}
+UI 424 shop buy:1
+UI 424 shop next
+UI 424 map journal kit:spare swapSelect:edge swap:wake back
+UI 425 map node:7-0 enter
+{"page":"battle","at":24,"sector":2,"room":"boss","task":"boss","quick":6,"won":true,"t":19.78,"hp":105,"shots":73,"hits":71,"kills":1,"dmg":8610,"hurt":0,"perfect":1,"links":{"lock":12,"pierce":21,"back":1},"res":1,"lost":false,"render":{"quality":2,"dpr":2,"n":1197,"ms":19949.2,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":299,"elapsed":446,"after":"reward"}
+UI 446 reward reroll
+UI 446 reward take:pact-voltage
+UI 446 map node:0-0 enter
+{"page":"battle","at":25,"sector":3,"room":"elite","task":"clear","quick":9,"won":true,"t":45.03,"hp":105,"shots":124,"hits":104,"kills":24,"dmg":8711,"hurt":25,"perfect":4,"links":{"lock":18,"pierce":19,"guard":1,"back":4},"res":3,"lost":false,"render":{"quality":2,"dpr":2,"n":2700,"ms":44998.2,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":561,"elapsed":492,"after":"reward"}
+UI 492 reward reroll
+UI 492 reward take:prism
+UI 492 map node:1-1 enter
+{"page":"battle","at":26,"sector":3,"room":"signal","quick":0,"t":10.15,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":599,"ms":9982.9,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":170,"elapsed":503,"after":"event"}
+UI 503 event answer:1
+UI 503 map node:2-2 enter
+{"page":"battle","at":27,"sector":3,"room":"signal","quick":0,"t":9.72,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":572,"ms":9549.6,"fps":59.9,"p95":16.7,"max":33.2,"over25":1,"over50":0,"buffers":[[0,2880,1645]]},"n":148,"elapsed":513,"after":"event"}
+UI 513 event answer:1
+UI 513 map node:3-2 enter
+{"page":"battle","at":28,"sector":3,"room":"shop","quick":0,"t":7.27,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":425,"ms":7099.7,"fps":59.86,"p95":16.8,"max":33.3,"over25":1,"over50":0,"buffers":[[0,2880,1645]]},"n":120,"elapsed":521,"after":"shop"}
+UI 521 shop next
+UI 521 map node:4-1 enter
+{"page":"battle","at":29,"sector":3,"room":"battle","task":"clear","quick":9,"won":true,"t":53.55,"hp":102,"shots":135,"hits":106,"kills":26,"dmg":8529,"hurt":52,"perfect":1,"links":{"lock":18,"pierce":21,"guard":1,"back":1},"res":3,"lost":false,"render":{"quality":2,"dpr":2,"n":3212,"ms":53581.2,"fps":59.95,"p95":16.7,"max":33.4,"over25":3,"over50":0,"buffers":[[0,2880,1645]]},"n":701,"elapsed":575,"after":"reward"}
+UI 575 reward reroll
+UI 575 reward take:motor
+UI 576 map node:5-0 enter
+{"page":"battle","at":30,"sector":3,"room":"anomaly","quick":0,"t":9.65,"hp":102,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":569,"ms":9483,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":158,"elapsed":586,"after":"event"}
+UI 586 event answer:1
+UI 586 map node:6-0 enter
+{"page":"battle","at":31,"sector":3,"room":"shop","quick":0,"t":6.23,"hp":102,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":364,"ms":6066.4,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":101,"elapsed":593,"after":"shop"}
+UI 593 shop next
+UI 593 map node:7-0 enter
+{"page":"battle","at":32,"sector":3,"room":"boss","task":"boss","quick":5,"won":true,"t":20.78,"hp":102,"shots":89,"hits":89,"kills":1,"dmg":11453,"hurt":0,"perfect":2,"links":{"lock":13,"pierce":32,"back":2},"res":2,"lost":false,"render":{"quality":2,"dpr":2,"n":1242,"ms":20715.8,"fps":59.95,"p95":16.8,"max":33.2,"over25":1,"over50":0,"buffers":[[0,2880,1645]]},"n":283,"elapsed":614,"after":"reward"}
+UI 614 reward reroll
+UI 614 reward take:gun-disc
+UI 614 map node:0-0 enter
+{"page":"battle","at":33,"sector":4,"room":"elite","task":"clear","quick":0,"won":true,"t":50.95,"hp":82,"shots":49,"hits":34,"kills":22,"dmg":10107,"hurt":72,"perfect":4,"links":{"lock":15,"back":4,"pierce":14,"guard":2},"res":3,"lost":false,"render":{"quality":2,"dpr":2,"n":3067,"ms":51114.6,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":761,"elapsed":666,"after":"reward"}
+UI 666 reward take:care
+UI 667 map node:1-1 enter
+{"page":"battle","at":34,"sector":4,"room":"signal","quick":0,"t":9.37,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":552,"ms":9199.7,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":165,"elapsed":676,"after":"event"}
+UI 676 event answer:1
+UI 677 map node:2-0 enter
+{"page":"battle","at":35,"sector":4,"room":"signal","quick":0,"t":10.02,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":591,"ms":9849.6,"fps":60,"p95":16.8,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":191,"elapsed":687,"after":"event"}
+UI 687 event answer:1
+UI 687 map node:3-0 enter
+{"page":"battle","at":36,"sector":4,"room":"shop","quick":0,"t":6.2,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":361,"ms":6033.2,"fps":59.84,"p95":16.8,"max":33.3,"over25":1,"over50":0,"buffers":[[0,2880,1645]]},"n":116,"elapsed":694,"after":"shop"}
+UI 694 shop next
+UI 694 map node:4-0 enter
+{"page":"battle","at":37,"sector":4,"room":"rescue","task":"escort","quick":0,"won":true,"t":51.18,"hp":101,"shots":54,"hits":39,"kills":28,"dmg":11385,"hurt":105,"perfect":5,"links":{"lock":20,"back":5,"pierce":13,"guard":4},"res":3,"lost":false,"render":{"quality":2,"dpr":2,"n":3070,"ms":51414.6,"fps":59.71,"p95":16.8,"max":50.1,"over25":12,"over50":1,"buffers":[[0,2880,1645],[40.48,2480,1417]]},"n":612,"elapsed":746,"after":"reward"}
+UI 746 reward reroll
+UI 746 reward take:gun-arc
+UI 747 map node:5-0 enter
+{"page":"battle","at":38,"sector":4,"room":"anomaly","quick":0,"t":10.08,"hp":101,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":587,"ms":9916.3,"fps":59.2,"p95":16.8,"max":66.8,"over25":5,"over50":1,"buffers":[[0,2880,1645]]},"n":139,"elapsed":757,"after":"event"}
+UI 757 event answer:1
+UI 757 map node:6-0 enter
+{"page":"battle","at":39,"sector":4,"room":"repair","quick":0,"t":6.27,"hp":105,"shots":0,"hits":0,"kills":0,"dmg":0,"hurt":0,"perfect":0,"links":{},"res":0,"lost":false,"render":{"quality":2,"dpr":2,"n":366,"ms":6099.8,"fps":60,"p95":16.7,"max":16.8,"over25":0,"over50":0,"buffers":[[0,2880,1645]]},"n":97,"elapsed":764,"after":"repair"}
+UI 764 repair answer:1
+UI 764 map node:7-0 enter
+{"page":"battle","at":40,"sector":4,"room":"boss","task":"boss","quick":0,"won":true,"t":27.1,"hp":91,"shots":56,"hits":52,"kills":2,"dmg":15156,"hurt":29,"perfect":3,"links":{"lock":16,"pierce":22,"back":3,"guard":1},"res":2,"lost":false,"render":{"quality":2,"dpr":2,"n":1629,"ms":27248.9,"fps":59.78,"p95":16.7,"max":100,"over25":2,"over50":1,"buffers":[[0,2880,1645]]},"n":250,"elapsed":792,"after":"core"}
+UI 792 core end:0
+MANUAL 5230 1151 1413 82
+REPORT 795 10782 {"win":true,"echoes":[],"stats":{"quick":82,"combo":80,"crits":283,"shots":1413,"hits":1151,"perfect":41,"resonances":35,"streak":6,"counters":0,"ruptures":7,"links":{"back":38,"lock":156,"pierce":142,"guard":9},"sources":{"skill":14988.527906359988,"direct":71703.12867785199,"chain":3819.3650000000002,"dash":357.66482399999995,"pulse":582,"device":11351.509602875998,"breach":2375.52,"piercingDevice":4375.028348911999,"echoHit":417.35},"charge":{"Победа":1001,"Удар":722,"Серия":431,"Сброс":282,"Связка":598,"Уклонение":442,"Задача":24},"blocked":322.082,"reflected":0},"cargo":["wake","prism","motor"],"risk":0,"tech":true,"pact":"voltage","harm":[{"name":"Последний горизонт","kind":"line","hp":15,"shield":14,"t":16,"room":40}],"milestones":["tempo","interlock"],"ending":0,"startGun":"rifle","bosses":5,"secrets":0,"seed":"ЛАБ-3","role":"sniper","weapon":"arc","mods":["needle","edge","mirror","phase","loop","convert","pulse","blood","link","drone","fang","claw"],"sector":4,"kills":232,"time":757,"damage":109970,"source":"","gain":33,"difficulty":0,"records":1,"rescued":1,"medals":[0,3,7,2],"cleared":40,"date":"29.12.2026","daily":false}
+PASS real time expedition, 40 nodes, five bosses and history after reload

@@ -1,0 +1,10 @@
+PASS death registered
+PASS daily retry preserves rules and seed
+PASS records unchanged after reload
+PASS open saved report
+PASS hybrid history legacy and new entries
+layouts []
+PASS no overflow or HTML in nine report cases
+PASS no invented stats on legacy record
+PASS fallback to stored weapon
+PASS replay asks to replace run

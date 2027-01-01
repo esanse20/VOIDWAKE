@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VOIDWAKE · Было и стало · 3.0 и 4.0</title>
+<link rel="icon" href="system/sigil.svg">
+<style>
+@font-face{font-family:Orbit;src:url('system/display.woff2') format('woff2');font-display:swap}
+@font-face{font-family:Deck;src:url('system/ui.woff2') format('woff2');font-display:swap}
+:root{color-scheme:dark;--sky:#080e13;--panel:#101b22;--line:#283843;--white:#f9f4e9;--silver:#afbfc8;--cold:#88eedc;--orange:#ffaf69;--gold:#ff9959;--mono:ui-monospace,"SFMono-Regular",Menlo,monospace;--headline:Orbit,system-ui,sans-serif;--gutter:clamp(20px,4vw,86px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:var(--white);font:16px/1.48 Deck,system-ui,sans-serif;background:radial-gradient(ellipse at 63% 10%,#10202a,transparent 58%),linear-gradient(112deg,#0b1318,#070c10);background-attachment:fixed;min-height:100vh}
+button,a,input{font:inherit;color:inherit;cursor:pointer}
+a{text-decoration:none}
+button{border:0;background:none;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0}
+button:disabled{opacity:.42;cursor:default}
+button:not(:disabled):hover,a:hover{color:var(--cold)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--cold);outline-offset:3px}
+h1,h2,h3,p{margin:0;font-weight:400}
+strong,b,em{font-weight:400;font-style:normal}
+svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1900px,100%);margin:auto;padding-inline:var(--gutter)}
+.top{height:83px;display:flex;align-items:center;gap:22px;border-bottom:1px solid var(--line)}
+.brand{display:flex;gap:15px;align-items:center}
+.brand img{width:172px;display:block}
+.brand span,.meta,.time,.count,.side-label,.tag{font:12px/1.45 var(--mono);letter-spacing:.105em;text-transform:uppercase}
+.brand span{border-left:1px solid #536066;color:var(--orange);padding-left:15px}
+nav{display:flex;gap:27px;margin-left:auto;align-self:stretch}
+nav button{color:var(--silver);position:relative;font-size:16px}
+nav button[aria-pressed=true]{color:var(--white)}
+nav button[aria-pressed=true]:after{content:"";position:absolute;inset:auto 0 -1px;height:2px;background:var(--orange)}
+.info{color:var(--silver);padding:9px}
+.browse{margin-left:auto;background:#18262f;border:1px solid #334753;padding:8px 13px;border-radius:4px;white-space:nowrap}
+.topline{display:flex;gap:20px;align-items:center;margin:20px 0}
+#groups{display:flex;gap:5px;flex:auto;overflow:auto;scrollbar-width:thin;padding:4px}
+#groups button{padding:7px 14px;white-space:nowrap;border-radius:3px;color:var(--silver);background:#101a21}
+#groups button[aria-pressed=true]{background:#244039;color:var(--cold);box-shadow:inset 0 0 0 1px #416760}
+#groups button:not([aria-pressed=true]):hover{background:#1b303a;color:var(--white)}
+#groups sup{font:11px var(--mono);color:var(--cold)}
+#groups svg{width:14px;height:14px}
+#headline{display:flex;flex-direction:column;gap:2px}
+#headline strong{font:24px/1.2 var(--headline)}
+.workbench{position:relative;display:grid;grid-template-columns:minmax(0,1fr) clamp(286px,23vw,410px);gap:clamp(20px,2.1vw,38px);align-items:stretch}
+.art{min-width:0;display:grid;gap:13px;grid-template-columns:minmax(0,1fr);align-content:start}
+#board{position:relative;min-width:0;border:1px solid #3c5159;background:#04080b;isolation:isolate;overflow:hidden;border-radius:4px;aspect-ratio:16/9;--pos:50%}
+#board:after{content:"";pointer-events:none;position:absolute;inset:0;box-shadow:inset 0 0 25px #070d164d}
+#board.loading:before{content:"Подготовка кадра";z-index:9;position:absolute;inset:0;display:grid;place-items:center;background:#0d1920;color:var(--cold)}
+#board .layer,#board>input{position:absolute;inset:0;width:100%;height:100%;padding:0;margin:0;object-fit:contain;display:block;user-select:none;pointer-events:none}
+#board .past{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+#board>input{pointer-events:auto;opacity:0;z-index:4;cursor:ew-resize;appearance:none;background:transparent;touch-action:pan-y}
+#board>input::-webkit-slider-thumb{appearance:none;width:2px;height:100%}
+#board:has(input:focus-visible){outline:2px solid var(--cold);outline-offset:3px}
+#seam{position:absolute;left:var(--pos);inset-block:0;transform:translateX(-1px);width:2px;background:#fff9e9;z-index:3;box-shadow:0 0 4px #000b;pointer-events:none}
+#seam span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:var(--white);border-radius:50%;box-shadow:0 3px 14px #0007;color:#091016;display:grid;place-items:center;width:39px;height:39px}
+#seam svg{width:25px;height:25px}
+.bar{display:flex;align-items:center;gap:9px}
+.bar button,.bar a,.tools button,.tools a{min-height:38px;border:1px solid var(--line);border-radius:4px;padding-inline:14px;text-align:center;background:#101b22;white-space:nowrap}
+.bar button[aria-pressed=true]{background:#392921;border-color:#805638;color:#ffc18a}
+.bar a,.tools a{display:inline-flex;align-items:center;gap:7px;justify-content:center}
+.bar button svg{width:18px}
+.bar .expand{margin-left:auto}
+.bar .hint{font-size:14px;color:var(--silver);margin-left:8px}
+.reader{display:flex;flex-direction:column;gap:18px;min-width:0;padding:1px 0 0}
+.switch{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding-bottom:16px}
+.count{font-size:14px;letter-spacing:.08em;color:var(--silver);margin-right:auto;display:inline-flex;align-items:baseline;gap:10px}
+.count strong{font:26px var(--headline);color:var(--orange)}
+.switch button,.close{width:44px;height:40px;border-radius:4px;border:1px solid #384b56;background:#131f27}
+.switch button:hover,.close:hover{background:#172a34}
+.side-label{display:flex;align-items:center;gap:10px;color:var(--cold);margin-bottom:10px}
+.side-label:before{content:"";width:20px;height:2px;background:currentColor}
+.reader h1{font:clamp(27px,2.4vw,43px)/1.1 var(--headline);letter-spacing:-.02em;text-wrap:balance}
+.reader p{font-size:clamp(16px,1.22vw,20px);color:#c6d4da;max-width:36em;line-height:1.5}
+.table{margin-top:auto;display:grid;border-block:1px solid var(--line);padding:10px 0;gap:9px}
+.row{display:flex;justify-content:space-between;font-size:15px;column-gap:13px;line-height:1.25}
+.row span{color:var(--silver)}
+.row b{color:#e4edea;text-align:right}
+.tools{display:flex;align-items:center;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.tools a,.tools button{flex:auto;font-size:14px}
+.tools .original{color:var(--orange);background:transparent}
+.tools svg{width:18px}
+#rail{display:flex;gap:11px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#506875 transparent;padding:8px 2px 13px;scroll-padding-inline:1px;overscroll-behavior-x:contain}
+.rail-label{display:flex;align-items:center;gap:16px;margin-top:24px;color:var(--silver)}
+.rail-label:after{content:"";flex:auto;height:1px;background:var(--line)}
+.thumb{position:relative;border-radius:4px;display:block;flex:none;overflow:hidden;background:#0d1a21;min-width:0;color:var(--white);text-align:left}
+.thumb div{position:relative;aspect-ratio:16/9;overflow:hidden}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;opacity:.86}
+.thumb span{position:absolute;inset:auto auto 0 0;color:var(--white);background:#081216f0;padding:5px 8px;font:12px var(--mono);letter-spacing:.02em;border-radius:0 4px 0 0}
+.thumb[aria-current=true] img,.thumb:hover img{opacity:1}
+.thumb[aria-current=true] span{color:#19212a;background:var(--orange)}
+.thumb[aria-current=true]:after,.thumb:hover:after{content:"";position:absolute;inset:0;border:2px solid var(--orange);pointer-events:none;border-radius:inherit}
+#rail .thumb{width:clamp(125px,11vw,195px)}
+footer{color:#9daeb8;font-size:14px;padding-block:19px 27px;display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap}
+footer a{text-decoration:underline;text-underline-offset:4px}
+
+dialog{padding:0;background:#0d171f;color:var(--white);border:1px solid #3c525b;border-radius:8px;max-width:min(1120px,93vw);max-height:91dvh;width:100%;box-shadow:0 12px 110px #000b}
+dialog::backdrop{background:#010609df;backdrop-filter:blur(8px)}
+dialog h2{font:27px var(--headline)}
+dialog header{padding:18px 26px;display:flex;align-items:center;justify-content:space-between;background:#0d171ff5;position:sticky;top:0;z-index:3;gap:12px;border-bottom:1px solid var(--line)}
+#inventory label{margin-left:auto}
+#search{background:#0b141a;border:1px solid #455963;border-radius:5px;padding:9px 16px;font:inherit;width:min(34vw,340px)}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(204px,39vw),1fr));gap:15px;padding:23px}
+#grid h3{grid-column:1/-1;color:var(--cold);font:17px/1.35 var(--headline);margin-top:7px}
+#grid .thumb{background:#17252e}
+#grid .thumb b{display:block;padding:11px 12px;line-height:1.26;min-height:62px;font-size:16px}
+#grid .unlock{grid-column:1/-1;padding:13px;border:1px solid #435058;color:var(--orange)}
+#about,#caution{width:615px}
+.copy{display:grid;gap:17px;padding:26px 26px 32px}
+.copy p{font-size:17px;line-height:1.5;color:#d4dfe2}
+.copy h3{font:17px var(--headline);color:var(--orange)}
+.copy button{border-radius:3px;background:var(--orange);color:#08202a;min-height:46px;padding:0 15px}
+.copy button:hover{color:#172938;background:#ffd1a7}
+.copy code{color:var(--cold)}
+.videoOps{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.videoOps input{width:60px;flex:auto;accent-color:var(--orange)}
+.videoOps button{height:36px;width:40px;border:1px solid #3b535d;border-radius:3px}
+.time{letter-spacing:.01em}
+#collection{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.print{display:grid;background:#101b22;border:1px solid #354550;border-radius:5px;overflow:hidden}
+.print a{display:block;position:relative;background:linear-gradient(120deg,#0d1822,#11222e);padding:16px}
+.print img{display:block;object-fit:contain;aspect-ratio:1.45;width:100%}
+.print a svg{position:absolute;right:13px;top:13px;box-shadow:0 0 0 5px #0e1a20c7;background:#0e1a20c7;color:var(--cold)}
+.print a:hover img{filter:brightness(1.13)}
+.print div{padding:16px 21px 20px;align-self:start}
+.print h2{font:22px var(--headline)}
+.print p{color:#bacbd2;font-size:16px;margin:9px 0 15px}
+.print div a{display:inline-flex;align-items:center;font-size:15px;margin-right:8px;color:var(--cold);background:none;border-bottom:1px solid #425961;padding:0 0 1px}
+#printCount{margin-left:auto;color:var(--silver)}
+body.lightbox{overflow:hidden}
+.lightbox #art{position:fixed;inset:0;z-index:10;background:#03070a;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:12px;gap:10px}
+.lightbox #board{width:min(calc(100vw - 24px),calc((100dvh - 80px)*16/9));flex:none}
+.lightbox:has(.videoOps:not([hidden])) #board{width:min(calc(100vw - 24px),calc((100dvh - 138px)*16/9))}
+.lightbox #art>.bar,.lightbox .videoOps{width:min(100%,1080px)}
+.lightbox .bar .hint{display:none}
+.lightbox #art:fullscreen{height:100vh}
+@media(min-width:1051px) and (max-height:800px){
+ .top{height:61px}.topline{margin:10px 0}.rail-label{margin-top:14px}.reader{gap:12px}.switch{padding-bottom:11px}.table{gap:6px}
+}
+@media(max-width:1100px){
+ :root{--gutter:24px}.bar .hint{display:none}.reader{gap:13px}.top{gap:12px}.brand img{width:155px}
+ .reader h1{font-size:26px}.bar button,.bar a{padding-inline:10px}.tools a{padding-inline:10px}
+ #groups button{padding-inline:10px}.brand span{display:none}.reader p{font-size:15px}
+}
+@media(max-width:940px){
+ .workbench{display:flex;flex-direction:column;gap:21px}
+ .reader{display:grid;grid-template-columns:1fr minmax(190px,32%);gap:10px 24px}
+ .reader .switch{grid-area:1/1/2/3;padding-bottom:10px}
+ .reader .title{grid-area:2/1/3/2}.reader p{grid-area:3/1/4/2;max-width:unset}
+ .reader .table{grid-area:2/2/4/3;align-self:start;border:none;margin:0;padding:0}
+ .tools{grid-area:4/1/5/3;margin-top:8px}.reader p{font-size:16px}
+ .top{height:65px}.topline{margin:12px 0}.bar .hint{display:block}
+ #collection{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:685px){
+ :root{--gutter:14px}
+ .brand img{width:136px}nav button{font-size:15px}nav{gap:16px;flex:none;margin:0;width:100%;height:39px;justify-content:space-around;order:4}
+ .top{height:auto;flex-wrap:wrap;padding-top:13px;gap:5px}.info{margin-left:auto;padding:5px 8px}
+ .browse{font-size:0;gap:0;padding:8px}.topline{gap:10px}#groups{gap:5px;font-size:15px}
+ .bar .hint{display:none}.bar{gap:5px}.bar button,.bar a{padding-inline:10px;min-height:36px;font-size:14px}
+ .bar .expand{font-size:0;gap:0}.art{gap:9px}.reader{display:flex;gap:12px}
+ .reader .table{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 18px;width:100%;padding-block:12px;border-block:1px solid var(--line)}
+ .row{flex-direction:column;align-items:start;gap:4px}.tools{margin-top:0}.table b{text-align:left}
+ #inventory header{flex-wrap:wrap}#inventory label{order:3;flex:0 0 100%}#search{width:100%}
+ #grid{gap:10px;padding:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #grid .thumb b{font-size:14px;word-break:normal;overflow-wrap:anywhere;min-height:65px}
+ dialog h2{font-size:21px}dialog header{padding:13px 15px}
+ .reader .switch{border:0;padding:0}.switch button{height:36px}
+ .reader h1{font-size:28px}.close{height:36px;width:36px}
+ #seam span{width:30px;height:30px}#collection{grid-template-columns:minmax(0,1fr)}
+ #headline strong{font-size:20px}#printCount{display:none}
+}
+@media(max-width:395px){.bar button{padding-inline:8px;font-size:13px}.bar .expand{font-size:0}.bar .both svg{display:none}.tools a{font-size:13px}}
+#frameCam{gap:9px;color:#bccdd2;display:inline-flex;align-items:center;justify-content:center}
+#frameCam[aria-pressed=true]{color:var(--cold);border-color:#497b75;background:#102e31}
+#frameCam svg{width:18px}
+#frameCam:not([hidden])+.hint{display:none}
+@media(min-width:941px) and (max-width:1124px){.bar .expand{font-size:0;gap:0}}
+@media(max-width:685px){.bar{flex-wrap:wrap}#frameCam{order:4;flex:1 0 100%}
+ .lightbox:has(#frameCam:not([hidden])) #board{width:min(calc(100vw - 24px),calc((100dvh - 128px)*16/9))}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="#home" aria-label="На первый снимок"><img src="system/wordmark.svg" alt="VOIDWAKE"><span>3.0 &nbsp;/&nbsp; 4.0</span></a>
+<nav aria-label="Формат">
+ <button data-tab="photos">Было и стало</button>
+ <button data-tab="movies">В движении</button>
+ <button data-tab="sheets">Атлас</button>
+</nav>
+<button id="info" class="info" title="О съёмке и управлении" aria-label="О съёмке и управлении" data-icon="info"></button>
+</header>
+<main>
+ <div class="topline">
+  <div id="groups" aria-label="Разделы сравнения"></div>
+  <div id="headline" hidden><div class="meta" style="color:var(--cold)">Архив Эос</div><strong></strong></div>
+  <span class="meta" id="printCount" hidden></span>
+  <button id="browse" class="browse" aria-label="Все кадры" data-icon="grid">Все кадры</button>
+ </div>
+ <div class="workbench" id="viewer">
+  <section class="art" id="art" aria-label="Было и стало">
+   <div id="board" class="loading">
+    <img id="new" class="layer" alt="Версия 4.0">
+    <img id="old" class="layer past" alt="Версия 3.0">
+    <canvas class="layer" id="movie4" hidden></canvas>
+    <canvas class="layer past" id="movie3" hidden></canvas>
+    <video id="film" playsinline muted preload="metadata" hidden></video>
+    <div id="seam" aria-hidden="true"><span data-icon="split"></span></div>
+    <input id="split" type="range" min="0" max="1000" value="500" aria-label="Доля версии 3.0 слева" step="1">
+   </div>
+   <div class="videoOps" id="movie" hidden>
+    <button id="play" aria-label="Смотреть" data-icon="play"></button>
+    <input id="seek" type="range" min="0" max="1000" value="0" step="1" aria-label="Позиция в записи">
+    <div class="time" id="time">0.0 / 0.0</div>
+   </div>
+   <div class="bar">
+    <button data-show="1000" aria-label="Только версия 3.0">Было 3.0</button>
+    <button class="both" data-show="500" data-icon="split">Вместе</button>
+    <button data-show="0" aria-label="Только версия 4.0">Стало 4.0</button>
+    <button id="frameCam" data-icon="focus" aria-pressed="true" hidden>Общая камера</button>
+    <span class="hint">Потяните разделитель</span>
+    <button id="expand" class="expand" aria-label="На весь экран" data-icon="enlarge">На весь экран</button>
+   </div>
+  </section>
+  <aside class="reader" id="reader">
+    <div class="switch">
+      <div class="count"><strong id="index">01</strong> / <span id="count"></span></div>
+      <button id="prev" title="Предыдущий кадр" aria-label="Предыдущий кадр" data-icon="back"></button>
+      <button id="next" title="Следующий кадр" aria-label="Следующий кадр" data-icon="next"></button>
+    </div>
+    <div class="title" aria-live="polite"><div class="side-label" id="group"></div><h1 id="name"></h1></div>
+    <p id="desc"></p>
+    <div class="table" id="data"></div>
+    <div class="tools">
+     <a id="open3" target="_blank" rel="noopener" data-icon="open">Было</a>
+     <a id="open4" class="original" target="_blank" rel="noopener" data-icon="open">Стало</a>
+    </div>
+  </aside>
+ </div>
+ <div id="filmstrip">
+  <div class="rail-label meta" id="roll"></div>
+  <div id="rail"></div>
+ </div>
+ <div id="collection" hidden></div>
+ <noscript>Для сравнения включите JavaScript. Кадры и видео хранятся в этой папке.</noscript>
+</main>
+<footer><span>Станция 07 &nbsp; / &nbsp; За пределами чёрного неба</span><button id="help">Как снимали эти кадры</button></footer>
+</div>
+<dialog id="inventory" aria-labelledby="galleryTitle">
+<header><h2 id="galleryTitle">Все кадры</h2><label><input id="search" type="search" aria-label="Найти кадр" placeholder="Найти героя, сектор, эпизод"></label><button class="close" aria-label="Закрыть" data-icon="x"></button></header>
+<div id="grid"></div>
+</dialog>
+<dialog id="about" aria-labelledby="aboutTitle">
+<header><h2 id="aboutTitle">О съёмке</h2><button class="close" aria-label="Закрыть" data-icon="x"></button></header>
+<div class="copy">
+<p>Слева — «Живой контур», справа — «За пределами чёрного неба». Кадры сняты в самой игре в Google Chrome на Mac. У каждой версии свой временный профиль.</p>
+<h3>Как сравнивать</h3>
+<p>Перетаскивайте черту мышью или пальцем. Клавиши <code>1</code>, <code>2</code> и <code>3</code> показывают старую версию, обе сразу и новую. Стрелки переключают сцены, а на ползунке двигают его. <code>F</code> разворачивает кадр. <code>Esc</code> возвращает к списку.</p>
+<h3>Что совпадает</h3>
+<p>Кнопка «Общая камера» или клавиша <code>C</code> совмещает точки съёмки. В этом режиме сцена 3.0 снята с положением и оптикой камеры 4.0, в ангаре совпадает и поворот модели. Отключите режим, чтобы увидеть исходные ракурсы обеих игр. Видео снято со штатными камерами.</p>
+<p>В бою обе симуляции получают одинаковые действия до выбранного такта. Виды помещений поставлены на одинаковые точки палубы. Новая камера немного иначе следует за героем. В ангаре учтены размеры нового костюма. Карта, пополненный кодекс и мастерская показаны в подготовленных состояниях.</p>
+<p>Клипы собраны из синхронных кадров игры, без звука и без окон рабочего стола. Они показывают движения в игровом времени. Для оценки быстродействия смотрите отдельный отчёт PERFORMANCE.md в папке игры.</p>
+</div>
+</dialog>
+<dialog id="caution" aria-labelledby="cautionTitle">
+<header><h2 id="cautionTitle">Развязки экспедиции</h2><button class="close" aria-label="Закрыть" data-icon="x"></button></header>
+<div class="copy"><p>Здесь видны решения у ядра и все четыре финала. Открыть их в этой вкладке?</p><button id="unlock">Показать финалы</button></div>
+</dialog>
+<script>
+const {photos,movies,sheets}={"photos":[{"id":"home","title":"За пределами чёрного неба","desc":"В стекле шлема отражается орбита Эос. Светлая керамика, тёмный визор и оранжевая полоса перекликаются с новым знаком станции.","group":"Экипаж","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/home-30.webp","now":"frames/home-40.webp","thumb":"thumbs/home.webp"},{"id":"suit-0","title":"Авангард","desc":"Светлый нагрудник отделён от подвижного пояса. Сдвоенная оптика по бокам шлема и медные узлы на плечах видны и со стороны спины.","group":"Экипаж","meta":{"Костюм":"Авангард","Оружие":"Полюс","Сцена":"Подготовка"},"old":"frames/suit-0-30.webp","now":"frames/suit-0-40.webp","thumb":"thumbs/suit-0.webp","aligned":"aligned/suit-0.webp"},{"id":"suit-1","title":"Стрелок","desc":"Узкий визор, длинная винтовка и вынесенный назад приклад дают вытянутый силуэт. Левая рука держится за цевьё при поворотах.","group":"Экипаж","meta":{"Костюм":"Стрелок","Оружие":"Вектор","Сцена":"Подготовка"},"old":"frames/suit-1-30.webp","now":"frames/suit-1-40.webp","thumb":"thumbs/suit-1.webp","aligned":"aligned/suit-1.webp"},{"id":"suit-2","title":"Титан","desc":"Радиаторы выступают над плечами. Короткое забрало и тяжёлые ботинки подчёркивают размер молота.","group":"Экипаж","meta":{"Костюм":"Титан","Оружие":"Наковальня","Сцена":"Подготовка"},"old":"frames/suit-2-30.webp","now":"frames/suit-2-40.webp","thumb":"thumbs/suit-2.webp","aligned":"aligned/suit-2.webp"},{"id":"suit-3","title":"Призрак","desc":"Тонкие пластины брони повторяют изгиб двух серпов. При разворотах за спиной видны гибкие ленты.","group":"Экипаж","meta":{"Костюм":"Призрак","Оружие":"Раздвоение","Сцена":"Подготовка"},"old":"frames/suit-3-30.webp","now":"frames/suit-3-40.webp","thumb":"thumbs/suit-3.webp","aligned":"aligned/suit-3.webp"},{"id":"suit-4","title":"Инженер","desc":"Жёлтый ремонтный костюм и инструментальный ранец видны между дронами. В «Колодце» левитирует отдельное ядро.","group":"Экипаж","meta":{"Костюм":"Инженер","Оружие":"Колодец","Сцена":"Подготовка"},"old":"frames/suit-4-30.webp","now":"frames/suit-4-40.webp","thumb":"thumbs/suit-4.webp","aligned":"aligned/suit-4.webp"},{"id":"suit-5","title":"Проводник","desc":"Бирюзовый контур огибает маску и высокую дугу за спиной. Короткое оружие открывает обзор кистей и разрядника.","group":"Экипаж","meta":{"Костюм":"Проводник","Оружие":"Каскад","Сцена":"Подготовка"},"old":"frames/suit-5-30.webp","now":"frames/suit-5-40.webp","thumb":"thumbs/suit-5.webp","aligned":"aligned/suit-5.webp"},{"id":"lab-4","title":"Полигон Инженера","desc":"На стенде собран костюм с дополнительным оборудованием. Видны крепления и зазоры между ранцем, плечами и оружием.","group":"Экипаж","meta":{"Костюм":"Инженер","Оружие":"Колодец","Сцена":"Полигон"},"old":"frames/lab-4-30.webp","now":"frames/lab-4-40.webp","thumb":"thumbs/lab-4.webp","aligned":"aligned/lab-4.webp"},{"id":"gun-7","title":"Споровик","desc":"Из рёбер корпуса выступают светящиеся капсулы. Форма ствола помогает отличить биологическое оружие в наборе из одиннадцати образцов.","group":"Экипаж","meta":{"Костюм":"Авангард","Оружие":"Споровик","Сцена":"Арсенал"},"old":"frames/gun-7-30.webp","now":"frames/gun-7-40.webp","thumb":"thumbs/gun-7.webp"},{"id":"0-battle-hall","title":"Зал карантина","desc":"У плит есть своя раскладка швов, грубая противоскользящая поверхность и следы износа. На тёмных торцах хорошо читается служебная разметка.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-0","Сектор":"Карантин","Плит":"36","Камера":"Основная"},"old":"frames/0-battle-hall-30.webp","now":"frames/0-battle-hall-40.webp","thumb":"thumbs/0-battle-hall.webp","aligned":"aligned/0-battle-hall.webp"},{"id":"0-shop-door","title":"Обменник","desc":"Витрина, подсветка приборов и стыки настила образуют небольшой узел посреди открытого пролёта. Осмотрите пространство под переходом.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-0","Сектор":"Карантин","Плит":"33","Камера":"Основная"},"old":"frames/0-shop-door-30.webp","now":"frames/0-shop-door-40.webp","thumb":"thumbs/0-shop-door.webp","aligned":"aligned/0-shop-door.webp"},{"id":"1-elite-slope","title":"Ледяной спуск","desc":"Ограждения идут вдоль уклона, наледь уходит под металл. Ботинки опираются на поверхность пандуса.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-1","Сектор":"Подлёдная станция","Плит":"37","Камера":"Основная"},"old":"frames/1-elite-slope-30.webp","now":"frames/1-elite-slope-40.webp","thumb":"thumbs/1-elite-slope.webp","aligned":"aligned/1-elite-slope.webp"},{"id":"1-repair-door","title":"Лазарет","desc":"Холодное стекло и голубые прожилки на плитах поддерживают цвет сектора. Служебные лампы выделяют медицинский пост.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-1","Сектор":"Подлёдная станция","Плит":"33","Камера":"Основная"},"old":"frames/1-repair-door-30.webp","now":"frames/1-repair-door-40.webp","thumb":"thumbs/1-repair-door.webp","aligned":"aligned/1-repair-door.webp"},{"id":"2-anomaly-door","title":"Лаборатория","desc":"В Саду органика тянется к технологическим швам. Розовый боковой свет отделяет опоры от тёмного фона.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-2","Сектор":"Сад прилива","Плит":"36","Камера":"Основная"},"old":"frames/2-anomaly-door-30.webp","now":"frames/2-anomaly-door-40.webp","thumb":"thumbs/2-anomaly-door.webp","aligned":"aligned/2-anomaly-door.webp"},{"id":"2-battle-hall","title":"Сад прилива","desc":"Узор корней и тёплая кромка перил ведут вдоль прохода. По краям платформы видны отдельные слои конструкции.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-2","Сектор":"Сад прилива","Плит":"32","Камера":"Основная"},"old":"frames/2-battle-hall-30.webp","now":"frames/2-battle-hall-40.webp","thumb":"thumbs/2-battle-hall.webp","aligned":"aligned/2-battle-hall.webp"},{"id":"3-elite-entry","title":"У входа в цех","desc":"Ряды оборудования уходят под площадку. Тёплые блики показывают грань панели, а холодный визор космонавта остаётся заметен на фоне печей.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-3","Сектор":"Мёртвый мегакомплекс","Плит":"40","Камера":"Основная"},"old":"frames/3-elite-entry-30.webp","now":"frames/3-elite-entry-40.webp","thumb":"thumbs/3-elite-entry.webp","aligned":"aligned/3-elite-entry.webp"},{"id":"3-cache-door","title":"Грузовой узел","desc":"Между тяжёлыми опорами открыт вид вниз. Пол из обожжённых плит сменяется полосами чистого металла возле терминала.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-3","Сектор":"Мёртвый мегакомплекс","Плит":"35","Камера":"Основная"},"old":"frames/3-cache-door-30.webp","now":"frames/3-cache-door-40.webp","thumb":"thumbs/3-cache-door.webp","aligned":"aligned/3-cache-door.webp"},{"id":"4-elite-echo","title":"Маяк восьмого","desc":"Для съёмки выдвинут секретный мост. Золотые нервюры выступают из тёмной породы, за ними видна глубина разлома.","group":"Палубы","meta":{"Код":"ПОЛЯРИС-4","Сектор":"За гранью","Плит":"43","Камера":"Основная"},"old":"frames/4-elite-echo-30.webp","now":"frames/4-elite-echo-40.webp","thumb":"thumbs/4-elite-echo.webp","aligned":"aligned/4-elite-echo.webp"},{"id":"plan","title":"Карта палуб","desc":"Уровни разведки получили собственные контуры, шкалу расстояния и обозначения переходов. Неразведанная часть остаётся за пределами карты.","group":"Палубы","meta":{"Код":"ПОЛЮС-0","Такт":"188","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/plan-30.webp","now":"frames/plan-40.webp","thumb":"thumbs/plan.webp"},{"id":"mob-0","title":"Гончак","desc":"У хищника вытянутая голова, суставчатые лапы и тёмные выемки между пластинами. При подготовке атаки вес переносится на задние конечности.","group":"Обитатели","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/mob-0-30.webp","now":"frames/mob-0-40.webp","thumb":"thumbs/mob-0.webp","aligned":"aligned/mob-0.webp"},{"id":"mob-3","title":"Фарфоровый краб","desc":"Между толстыми половинами панциря лежит красное ядро. После удара створки поднимаются, открывая его.","group":"Обитатели","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/mob-3-30.webp","now":"frames/mob-3-40.webp","thumb":"thumbs/mob-3.webp","aligned":"aligned/mob-3.webp"},{"id":"mob-6","title":"Хрустальный скат","desc":"Крыло составлено из рядов ледяных пластин. Изгиб плавников передаётся от корпуса к кончикам.","group":"Обитатели","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/mob-6-30.webp","now":"frames/mob-6-40.webp","thumb":"thumbs/mob-6.webp","aligned":"aligned/mob-6.webp"},{"id":"mob-10","title":"Раскройщик","desc":"Оранжевый промышленный корпус нависает над ходовой частью. Опорные лапы и режущий инструмент двигаются независимо.","group":"Обитатели","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/mob-10-30.webp","now":"frames/mob-10-40.webp","thumb":"thumbs/mob-10.webp","aligned":"aligned/mob-10.webp"},{"id":"mob-15","title":"Глотатель света","desc":"Кольцо острых челюстей скрывает центр существа. Силуэт разомкнут со стороны пасти и узнаётся даже в тени.","group":"Обитатели","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/mob-15-30.webp","now":"frames/mob-15-40.webp","thumb":"thumbs/mob-15.webp","aligned":"aligned/mob-15.webp"},{"id":"boss-0","title":"Смотритель карантина","desc":"Широкая станина и руки-прессы обрамляют раскалённую сердцевину. За Смотрителем виден механический затвор камеры.","group":"Обитатели","meta":{"Код":"ПОЛЮС-0","Такт":"93","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/boss-0-30.webp","now":"frames/boss-0-40.webp","thumb":"thumbs/boss-0.webp","aligned":"aligned/boss-0.webp"},{"id":"boss-1","title":"Мать туманности","desc":"Слои длинных ледяных лепестков расходятся вокруг источника света. На более поздних фазах сквозь них проступают новые детали.","group":"Обитатели","meta":{"Код":"ПОЛЮС-1","Такт":"93","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/boss-1-30.webp","now":"frames/boss-1-40.webp","thumb":"thumbs/boss-1.webp","aligned":"aligned/boss-1.webp"},{"id":"boss-2","title":"Тот, кто остался","desc":"Под доспехами угадывается сильно изменённый скафандр. Посмотрите на разницу в объёме рук, плеч и головы со спины и в профиль.","group":"Обитатели","meta":{"Код":"ПОЛЮС-2","Такт":"93","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/boss-2-30.webp","now":"frames/boss-2-40.webp","thumb":"thumbs/boss-2.webp","aligned":"aligned/boss-2.webp"},{"id":"boss-3","title":"Сердце мёртвой планеты","desc":"В щелях между плитами породы горит расплав. Изменение формы скорлупы читается поверх ржавого пола.","group":"Обитатели","meta":{"Код":"ПОЛЮС-3","Такт":"93","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/boss-3-30.webp","now":"frames/boss-3-40.webp","thumb":"thumbs/boss-3.webp","aligned":"aligned/boss-3.webp"},{"id":"boss-4","title":"Последний горизонт","desc":"Разорванное кольцо удерживает тёмный центр провала. Незамкнутые дуги отделяют модель от золотой архитектуры за ней.","group":"Обитатели","meta":{"Код":"ПОЛЮС-4","Такт":"93","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/boss-4-30.webp","now":"frames/boss-4-40.webp","thumb":"thumbs/boss-4.webp","aligned":"aligned/boss-4.webp"},{"id":"res-0","title":"Авангард","desc":"Две встречные золотые дуги проходят под разными углами к клинку. Обе версии сняты через девять тактов после команды.","group":"Резонанс","meta":{"Код":"ПОЛЮС-0","Такт":"81","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/res-0-30.webp","now":"frames/res-0-40.webp","thumb":"thumbs/res-0.webp","aligned":"aligned/res-0.webp"},{"id":"res-1","title":"Стрелок","desc":"По сторонам от винтовки вытянуты две параллельные направляющие с поперечными метками. Обе версии сняты через девять тактов после команды.","group":"Резонанс","meta":{"Код":"ПОЛЮС-0","Такт":"81","Костюм":"Стрелок","Оружие":"Вектор"},"old":"frames/res-1-30.webp","now":"frames/res-1-40.webp","thumb":"thumbs/res-1.webp","aligned":"aligned/res-1.webp"},{"id":"res-2","title":"Титан","desc":"Шесть секций образуют низкий защитный пояс. Верхняя часть доспехов остаётся открытой. Обе версии сняты через девять тактов после команды.","group":"Резонанс","meta":{"Код":"ПОЛЮС-0","Такт":"81","Костюм":"Титан","Оружие":"Наковальня"},"old":"frames/res-2-30.webp","now":"frames/res-2-40.webp","thumb":"thumbs/res-2.webp","aligned":"aligned/res-2.webp"},{"id":"res-3","title":"Призрак","desc":"Гнутые лиловые лезвия сходятся к рукам с двух сторон. По краю каждого проходит тонкая светлая нить. Обе версии сняты через девять тактов после команды.","group":"Резонанс","meta":{"Код":"ПОЛЮС-0","Такт":"81","Костюм":"Призрак","Оружие":"Раздвоение"},"old":"frames/res-3-30.webp","now":"frames/res-3-40.webp","thumb":"thumbs/res-3.webp","aligned":"aligned/res-3.webp"},{"id":"res-4","title":"Инженер","desc":"Четыре вертикальных контакта образуют орбиту вокруг ранца. Короткие сегменты не закрывают дронов. Обе версии сняты через девять тактов после команды.","group":"Резонанс","meta":{"Код":"ПОЛЮС-0","Такт":"81","Костюм":"Инженер","Оружие":"Колодец"},"old":"frames/res-4-30.webp","now":"frames/res-4-40.webp","thumb":"thumbs/res-4.webp","aligned":"aligned/res-4.webp"},{"id":"res-5","title":"Проводник","desc":"Три подвижных источника связаны разрядами. Часть тока замыкается на костюме. Обе версии сняты через девять тактов после команды.","group":"Резонанс","meta":{"Код":"ПОЛЮС-0","Такт":"81","Костюм":"Проводник","Оружие":"Каскад"},"old":"frames/res-5-30.webp","now":"frames/res-5-40.webp","thumb":"thumbs/res-5.webp","aligned":"aligned/res-5.webp"},{"id":"battle-0","title":"Первая волна","desc":"По краям кадра видны здоровье, щит, энергия, схема палубы и оружие. В центре остаётся свободное место для прицела.","group":"Бой","meta":{"Код":"ПОЛЮС-0","Такт":"188","Костюм":"Инженер","Оружие":"Колодец"},"old":"frames/battle-0-30.webp","now":"frames/battle-0-40.webp","thumb":"thumbs/battle-0.webp","aligned":"aligned/battle-0.webp"},{"id":"battle-1","title":"По тонкому льду","desc":"Боевые индикаторы на голубом настиле опираются на форму и тёмный кант. Источники урона подписаны рядом с задачей.","group":"Бой","meta":{"Код":"ПОЛЮС-1","Такт":"188","Костюм":"Инженер","Оружие":"Колодец"},"old":"frames/battle-1-30.webp","now":"frames/battle-1-40.webp","thumb":"thumbs/battle-1.webp","aligned":"aligned/battle-1.webp"},{"id":"battle-2-264","title":"Стрельба в Саду","desc":"Проекция атаки ложится на палубу, за ней виден корень. Световые следы дронов привязаны к их излучателям.","group":"Бой","meta":{"Код":"ПОЛЮС-2","Такт":"264","Костюм":"Инженер","Оружие":"Колодец"},"old":"frames/battle-2-264-30.webp","now":"frames/battle-2-264-40.webp","thumb":"thumbs/battle-2-264.webp","aligned":"aligned/battle-2-264.webp"},{"id":"battle-3","title":"Линия пресса","desc":"Промышленный оранжевый фон усложняет поиск опасности. Границу удара выделяет светлая полоса с тёмной подложкой.","group":"Бой","meta":{"Код":"ПОЛЮС-3","Такт":"188","Костюм":"Инженер","Оружие":"Колодец"},"old":"frames/battle-3-30.webp","now":"frames/battle-3-40.webp","thumb":"thumbs/battle-3.webp","aligned":"aligned/battle-3.webp"},{"id":"battle-4","title":"На краю разлома","desc":"Стрелки и зубцы показывают направление угрозы. Открытая спираль вокруг цели обозначает поле героя.","group":"Бой","meta":{"Код":"ПОЛЮС-4","Такт":"188","Костюм":"Инженер","Оружие":"Колодец"},"old":"frames/battle-4-30.webp","now":"frames/battle-4-40.webp","thumb":"thumbs/battle-4.webp","aligned":"aligned/battle-4.webp"},{"id":"storm-0","title":"Тиски","desc":"Параллельные полосы пресса обрываются точно у края металлического борта. Под настилом видны ригели и кабели. Активен резонанс.","group":"Бой","meta":{"Код":"СПЕКТР-45","Такт":"813","Страж":"Фаза 2","Угрозы и поля":"3 / 9"},"old":"frames/storm-0-30.webp","now":"frames/storm-0-40.webp","thumb":"thumbs/storm-0.webp","aligned":"aligned/storm-0.webp"},{"id":"storm-1","title":"Бутоны","desc":"Вокруг Матери движутся её порождения. Сквозь поле притяжения видны края пяти опасных кругов. Активен резонанс.","group":"Бой","meta":{"Код":"СПЕКТР-56","Такт":"2347","Страж":"Фаза 3","Угрозы и поля":"5 / 6"},"old":"frames/storm-1-30.webp","now":"frames/storm-1-40.webp","thumb":"thumbs/storm-1.webp","aligned":"aligned/storm-1.webp"},{"id":"storm-2","title":"Маховик","desc":"Четыре направления удара проходят через центр вращения. Узор на полосе виден и под ногами Инженера. Активен резонанс.","group":"Бой","meta":{"Код":"СПЕКТР-42","Такт":"1827","Страж":"Фаза 3","Угрозы и поля":"4 / 6"},"old":"frames/storm-2-30.webp","now":"frames/storm-2-40.webp","thumb":"thumbs/storm-2.webp","aligned":"aligned/storm-2.webp"},{"id":"storm-3","title":"Извержение","desc":"Светлые зубцы на тёмном канте отделяют опасный круг от дружественного поля на медном полу. Активен резонанс.","group":"Бой","meta":{"Код":"СПЕКТР-28","Такт":"520","Страж":"Фаза 1","Угрозы и поля":"4 / 9"},"old":"frames/storm-3-30.webp","now":"frames/storm-3-40.webp","thumb":"thumbs/storm-3.webp","aligned":"aligned/storm-3.webp"},{"id":"storm-4","title":"Завеса","desc":"На палубе пересеклись кольца и прямые удары. Поверх них видны числа урона и направления полёта снарядов. Активен резонанс.","group":"Бой","meta":{"Код":"СПЕКТР-44","Такт":"2121","Страж":"Фаза 2","Угрозы и поля":"5 / 5"},"old":"frames/storm-4-30.webp","now":"frames/storm-4-40.webp","thumb":"thumbs/storm-4.webp","aligned":"aligned/storm-4.webp"},{"id":"map","title":"Карта маршрута","desc":"Перспективная схема выбранного отсека показывает его форму. Восемь колонок маршрута читаются поверх орбитальной панорамы.","group":"Терминалы","meta":{"Код":"ВЕГА-1","Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/map-30.webp","now":"frames/map-40.webp","thumb":"thumbs/map.webp"},{"id":"reward","title":"Награда за риск","desc":"Для каждой находки есть собственное изображение. Оценить предмет можно до передачи в рюкзак.","group":"Терминалы","meta":{"Код":"ВЕГА-1","Такт":"1462","Костюм":"Стрелок","Оружие":"Вектор"},"old":"frames/reward-30.webp","now":"frames/reward-40.webp","thumb":"thumbs/reward.webp"},{"id":"journal","title":"Снаряжение","desc":"Собранные модули теперь похожи на реальные компоненты. На каждом можно узнать материал корпуса и устройство его разъёма.","group":"Терминалы","meta":{"Код":"ВЕГА-1","Такт":"1462","Костюм":"Стрелок","Оружие":"Вектор"},"old":"frames/journal-30.webp","now":"frames/journal-40.webp","thumb":"thumbs/journal.webp"},{"id":"links","title":"Связи модулей","desc":"Детали одной связки соединены дорожками. Заполненные гнёзда показывают, какие части комплекта уже есть.","group":"Терминалы","meta":{"Код":"ВЕГА-1","Такт":"1462","Костюм":"Стрелок","Оружие":"Вектор"},"old":"frames/links-30.webp","now":"frames/links-40.webp","thumb":"thumbs/links.webp"},{"id":"forge","title":"Мастерская","desc":"На рабочем столе видны необходимые компоненты заказа, результат и цена. Знакомые силуэты повторяются в рюкзаке.","group":"Терминалы","meta":{"Код":"ЦЕХ-1","Такт":"383","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/forge-30.webp","now":"frames/forge-40.webp","thumb":"thumbs/forge.webp"},{"id":"shop","title":"Витрина","desc":"Те же модели отмечают товары, которые встречаются в экспедиции. Превью оружия сняты со стороны ствола или рукояти для узнаваемости.","group":"Терминалы","meta":{"Код":"ЦЕХ-1","Такт":"383","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/shop-30.webp","now":"frames/shop-40.webp","thumb":"thumbs/shop.webp"},{"id":"collection","title":"Коллекция","desc":"Все пятьдесят находок собраны на одном экране. Это открытый для сравнения тестовый кодекс.","group":"Терминалы","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/collection-30.webp","now":"frames/collection-40.webp","thumb":"thumbs/collection.webp"},{"id":"settings","title":"Графика и управление","desc":"Превью профиля снято в бою. Здесь же можно уменьшить вспышки, выставить нулевую тряску или скрыть числа урона.","group":"Терминалы","meta":{"Профиль":"Сбалансированный","Кадр":"1600 × 900","Источник":"Google Chrome"},"old":"frames/settings-30.webp","now":"frames/settings-40.webp","thumb":"thumbs/settings.webp"},{"id":"pause","title":"Перерыв","desc":"Пауза сохраняет на заднем плане остановленный бой. Снаряжение и настройки остаются доступны из этого меню.","group":"Терминалы","meta":{"Код":"ПОЛЮС-0","Такт":"188","Костюм":"Авангард","Оружие":"Полюс"},"old":"frames/pause-30.webp","now":"frames/pause-40.webp","thumb":"thumbs/pause.webp"},{"id":"death","title":"Сигнал потерян","desc":"Разбитый визор сопровождает разбор того, чем закончился бой. Подсказка учитывает источник последнего удара.","group":"Терминалы","meta":{"Код":"ВЕГА-1","Такт":"2131","Костюм":"Стрелок","Оружие":"Вектор"},"old":"frames/death-30.webp","now":"frames/death-40.webp","thumb":"thumbs/death.webp"},{"id":"core","title":"У ядра","desc":"Сюда приводит маршрут из сорока отсеков. В обеих записях хватило ресурсов, чтобы открыть все четыре варианта.","group":"Финалы","secret":true,"meta":{"Код":"ЛАБ-2","Отсеков":"40","Спасений":"2","Тайников":"10"},"old":"frames/core-30.webp","now":"frames/core-40.webp","thumb":"thumbs/core.webp"},{"id":"ending-0","title":"Последняя смена","desc":"Восьмой свет движется рядом с космонавтом, когда на станции гаснут семь остальных.","group":"Финалы","secret":true,"meta":{"Код":"ЛАБ-2","Отсеков":"40","Спасений":"2","Тайников":"10"},"old":"frames/ending-0-30.webp","now":"frames/ending-0-40.webp","thumb":"thumbs/ending-0.webp"},{"id":"ending-1","title":"Обратный сигнал","desc":"На имена учёных отвечают семь летящих огней.","group":"Финалы","secret":true,"meta":{"Код":"ЛАБ-2","Отсеков":"40","Спасений":"2","Тайников":"10"},"old":"frames/ending-1-30.webp","now":"frames/ending-1-40.webp","thumb":"thumbs/ending-1.webp"},{"id":"ending-2","title":"Восьмой пассажир","desc":"У шлюза встречаются две версии одного человека. Два отражения уходят к разным экспедициям.","group":"Финалы","secret":true,"meta":{"Код":"ЛАБ-2","Отсеков":"40","Спасений":"2","Тайников":"10"},"old":"frames/ending-2-30.webp","now":"frames/ending-2-40.webp","thumb":"thumbs/ending-2.webp"},{"id":"ending-3","title":"По ту сторону Эос","desc":"На новой станции двое остаются встречать утро. Солнечная кромка связывает иллюстрацию с начальным экраном.","group":"Финалы","secret":true,"meta":{"Код":"ЛАБ-2","Отсеков":"40","Спасений":"2","Тайников":"10"},"old":"frames/ending-3-30.webp","now":"frames/ending-3-40.webp","thumb":"thumbs/ending-3.webp"}],"sheets":[{"title":"Шесть скафандров","desc":"Костюмы и штатное оружие. Обратите внимание на разницу в массе плеч, длине ранцев и форме шлема.","now":"atlas/family-40.webp","old":null,"thumb":"thumbs/atlas-family.webp"},{"title":"Одиннадцать образцов","desc":"От двух клинков Призрака до возвратного диска. Показаны обе серии трёхмерных моделей.","now":"atlas/equipment-40.webp","old":"atlas/equipment-30.webp","thumb":"thumbs/atlas-equipment.webp"},{"title":"Жители станции","desc":"Шестнадцать обычных видов из пяти секторов в одинаковом освещении.","now":"atlas/creatures-40.webp","old":"atlas/creatures-30.webp","thumb":"thumbs/atlas-creatures.webp"},{"title":"Три фазы стражей","desc":"Пять стражей в начале боя, после первого и второго перехода.","now":"atlas/bosses-40.webp","old":"atlas/bosses-30.webp","thumb":"thumbs/atlas-bosses.webp"},{"title":"Пятьдесят модулей","desc":"Находки из рюкзака. Значки получены из игровых трёхмерных моделей в одном свете.","now":"atlas/modules-40.webp","old":null,"thumb":"thumbs/atlas-modules.webp"},{"title":"Бортовые символы","desc":"Пиктограммы навигации и десять наград. Знаки построены из тех же контуров, что в меню и кодексе.","now":"atlas/badges-40.webp","old":null,"thumb":"thumbs/atlas-badges.webp"},{"title":"Силуэты существ","desc":"Контрольное освещение убирает цвет и фактуру. Важны просветы, форма опор и направление головы.","now":"atlas/dark-40.webp","old":"atlas/dark-30.webp","thumb":"thumbs/atlas-dark.webp"},{"title":"Перед ударом","desc":"Положения лап, челюстей и эмиттеров во время подготовки атаки.","now":"atlas/threat-40.webp","old":"atlas/threat-30.webp","thumb":"thumbs/atlas-threat.webp"},{"title":"Мутации","desc":"Четыре типа надстроек различаются очертаниями и местами крепления.","now":"atlas/elite-40.webp","old":"atlas/elite-30.webp","thumb":"thumbs/atlas-elite.webp"},{"title":"Уязвимость","desc":"Места раскрытия панциря у стражей на разных фазах.","now":"atlas/open-40.webp","old":"atlas/open-30.webp","thumb":"thumbs/atlas-open.webp"},{"title":"В руках космонавта","desc":"Одиннадцать атак в игровом ракурсе. Сравните расположение кистей, головки молота и среза ствола.","now":"atlas/equipment-live-40.webp","old":"atlas/equipment-live-30.webp","thumb":"thumbs/atlas-equipment-live.webp"},{"title":"Ходьба","desc":"Последовательные кадры шага на реальном настиле. Видно, как вес переносится между стопами.","now":"atlas/stride-40.webp","old":"atlas/stride-30.webp","thumb":"thumbs/atlas-stride.webp"},{"title":"Шесть резонансов","desc":"Как меняются створки, ранцы и световые линии каждой специализации при усилении.","now":"atlas/echo-40.webp","old":null,"thumb":"thumbs/atlas-echo.webp"},{"title":"Баланс силуэтов","desc":"Светлые силуэты на тёмном фоне. Шлемы, оружие и рюкзаки помогают узнать специализацию.","now":"atlas/crew-black-40.webp","old":"atlas/crew-black-30.webp","thumb":"thumbs/atlas-crew-black.webp"},{"title":"Без опоры на цвет","desc":"Проверка угроз в центре арены. Стандартный вид и четыре варианта имитации в Google Chrome.","now":"atlas/spectrum-40.webp","old":null,"thumb":"thumbs/atlas-spectrum.webp"}],"movies":[{"id":"watch-board","group":"В движении","title":"Вход в карантин","desc":"Выход на палубу, первая встреча и рукопашная атака. Проследите за опорной ногой, плечами и дугой клинка.","video":"films/board.mp4","thumb":"thumbs/film-board.webp","meta":{"Код":"ПОЛЮС-0","Длительность":"7.0 с","Костюм":"Авангард","Оружие":"Полюс"}},{"id":"watch-petals","group":"В движении","title":"Подо льдом","desc":"Выход стража из ледяной оболочки и первый залп. Видны вспышки в момент удара и разметка под ногами.","video":"films/petals.mp4","thumb":"thumbs/film-petals.webp","meta":{"Код":"ПОЛЮС-1","Длительность":"7.7 с","Костюм":"Авангард","Оружие":"Полюс"}},{"id":"watch-hammer","group":"В движении","title":"Удар Титана","desc":"Перед ударом Титан разводит кисти на рукояти и разворачивает корпус. При приземлении он сгибает колени.","video":"films/hammer.mp4","thumb":"thumbs/film-hammer.webp","meta":{"Код":"ПОЛЮС-3","Длительность":"7.2 с","Костюм":"Титан","Оружие":"Наковальня"}},{"id":"watch-storm","group":"В движении","title":"Внутри разлома","desc":"Столкновение с Последним горизонтом при активном резонансе. На отметке 4,7 с пять предупреждений об атаке пересекаются со спиралями полей.","video":"films/storm.mp4","thumb":"thumbs/film-storm.webp","meta":{"Код":"СПЕКТР-44","Длительность":"8.0 с","Костюм":"Инженер","Оружие":"Колодец"}}]}
+
+const $=id=>document.getElementById(id)
+const each=(selector,fn)=>document.querySelectorAll(selector).forEach(fn)
+const glyphs={
+ focus:'M9 4H4v5 M15 4h5v5 M4 15v5h5 M20 15v5h-5 M16 12a4 4 0 1 1-8 0 4 4 0 1 1 8 0Z',
+ info:'M12 11v6 M12 7v.5 M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0Z',
+ grid:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',
+ split:'M12 4v16M7 8l-4 4 4 4M17 8l4 4-4 4',
+ enlarge:'M9 4H4v5 M15 4h5v5 M4 15v5h5 M20 15v5h-5',
+ shrink:'M4 9h5V4 M20 9h-5V4 M4 15h5v5 M20 15h-5v5',
+ open:'M10 5H4v15h15v-6 M14 4h6v6 M20 4l-10 10',
+ x:'M5 5l14 14M19 5L5 19',back:'M21 12H3m8-8-8 8 8 8',next:'M3 12h18m-8-8 8 8-8 8',
+ lock:'M5 10h14v11H5z M8 10V7a4 4 0 1 1 8 0v3 M12 14v3',
+ play:'M6 4v16l13-8Z',pause:'M8 5v14m8-14v14'
+}
+const icon=name=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+glyphs[name]+'"/></svg>'
+each('[data-icon]',o=>o.insertAdjacentHTML('afterbegin',icon(o.dataset.icon)))
+const pad=n=>String(n).padStart(2,'0')
+function el(parent,tag,text='',cls=''){
+ const e=document.createElement(tag);e.className=cls;e.textContent=text;parent.append(e);return e
+}
+function original(root,path,label){
+ const link=el(root,'a',label);link.href=path;link.target='_blank';link.rel='noopener';return link
+}
+const buttons=Array.from(document.querySelectorAll('nav button'))
+const b=$('board'),split=$('split'),v=$('film'),rail=$('rail')
+let revealed=false,pending,activeItem,last='home',lastMovie=movies[0].id,tab='photos',serial=0
+let stripKey='',busy=false,aligned=true
+function alignCamera(){
+ if(!activeItem.aligned||tab!=='photos')return
+ aligned=!aligned
+ pick(activeItem.id)
+}
+$('frameCam').onclick=alignCamera
+function slider(n){
+ const val=Math.max(0,Math.min(1000,+n))
+ split.value=val
+ split.setAttribute('aria-valuetext','Было '+Math.round(val*.1)+'%, стало '+Math.round((1000-val)*.1)+'%')
+ b.style.setProperty('--pos',val/10+'%')
+ $('seam').hidden=val===0||val===1000
+ each('.bar button[data-show]',i=>{
+  const q=Number(i.dataset.show)
+  i.setAttribute('aria-pressed',String(q===val||q===500&&val>0&&val<1000))
+ })
+}
+split.oninput=()=>slider(split.value)
+each('[data-show]',e=>e.onclick=()=>slider(e.dataset.show))
+split.ondblclick=()=>slider(500)
+split.onkeydown=e=>{
+ if(!['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(e.key))return
+ e.preventDefault();e.stopPropagation()
+ slider(+split.value+(['ArrowRight','ArrowUp'].includes(e.key)?1:-1)*(e.shiftKey?100:10))
+}
+function lightbox(open){
+ const live=document.body.classList.contains('lightbox')
+ if(open===live)return
+ document.body.classList.toggle('lightbox',open)
+ $('expand').innerHTML=icon(open?'shrink':'enlarge')+(open?'Свернуть':'На весь экран')
+ $('expand').setAttribute('aria-label',open?'Свернуть':'На весь экран')
+ for(const e of [$('reader'),$('filmstrip'),document.querySelector('header.top'),document.querySelector('.topline'),document.querySelector('footer')])e.inert=open
+ if(open){
+  $('art').requestFullscreen?.().catch(()=>{})
+ }else if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})
+ $('expand').focus({preventScroll:true})
+}
+document.addEventListener('fullscreenchange',()=>{if(!document.fullscreenElement)lightbox(false)})
+const full=()=>document.body.classList.contains('lightbox')
+$('expand').onclick=()=>lightbox(!full())
+const past=$('movie3'),future=$('movie4')
+function videoTime(){
+ const total=v.duration||0
+ $('seek').value=total?v.currentTime/total*1000:0
+ $('time').textContent=v.currentTime.toFixed(1)+' / '+total.toFixed(1)+' с'
+}
+function moviePaint(){
+ if(tab!=='movies'||v.readyState<2||!v.videoWidth)return
+ const w=v.videoWidth/2,h=v.videoHeight
+ for(const [i,c] of [past,future].entries()){
+  if(c.width!==w||c.height!==h){c.width=w;c.height=h}
+  c.getContext('2d',{alpha:false}).drawImage(v,i*w,0,w,h,0,0,w,h)
+ }
+ b.classList.remove('loading')
+ videoTime()
+}
+function runFrame(){
+ if(!v.paused&&!v.ended&&tab==='movies'){
+  moviePaint()
+  if(v.requestVideoFrameCallback)v.requestVideoFrameCallback(runFrame)
+  else requestAnimationFrame(runFrame)
+ }
+}
+function playback(){
+ const stopped=v.paused||v.ended
+ $('play').innerHTML=icon(stopped?'play':'pause')
+ $('play').setAttribute('aria-label',stopped?'Смотреть':'Пауза')
+}
+v.onloadeddata=moviePaint
+v.onseeked=moviePaint
+v.onplay=()=>{playback();runFrame()}
+v.onpause=()=>{playback();moviePaint()}
+v.onended=()=>{playback();moviePaint()}
+$('play').onclick=()=>v.paused?v.play().catch(failed):v.pause()
+$('seek').oninput=()=>{v.pause();v.currentTime=v.duration*Number($('seek').value)/1000}
+function failed(){
+ b.classList.remove('loading')
+ $('desc').textContent='Не удалось открыть кадр. Распакуйте галерею вместе с вложенными папками и откройте index.html в Chrome.'
+}
+v.onerror=()=>{if(v.getAttribute('src')&&tab==='movies')failed()}
+function unlock(id){
+ if(full())lightbox(false)
+ pending=id;$('caution').showModal()
+}
+$('unlock').onclick=()=>{revealed=true;$('caution').close();pick(pending)}
+function visible(){
+ return tab==='movies'?movies:photos.filter(it=>revealed||!it.secret)
+}
+function browse(delta){
+ const set=visible(),i=set.indexOf(activeItem)+delta
+ if(tab==='photos'&&i===set.length&&set.length<photos.length)return unlock(photos[i].id)
+ pick(set[(i+set.length)%set.length].id)
+}
+$('prev').onclick=()=>browse(-1)
+$('next').onclick=()=>browse(1)
+function preview(root,item,grid=false){
+ const t=el(root,'button','','thumb')
+ t.setAttribute('aria-label',item.title)
+ t.title=item.title;t.dataset.id=item.id
+ const pic=el(t,'div'),im=el(pic,'img')
+ im.loading='lazy';im.alt='';im.src=item.thumb
+ el(pic,'span',pad((item.video?movies:photos).indexOf(item)+1))
+ if(grid)el(t,'b',item.title)
+ t.onclick=()=>{
+  if($('inventory').open)$('inventory').close()
+  pick(item.id)
+ }
+ t.setAttribute('aria-current',String(item===activeItem))
+ return t
+}
+function indexFrames(){
+ const root=$('grid'),q=$('search').value.toLowerCase().trim()
+ root.replaceChildren()
+ let cap='',count=0
+ for(const item of visible()){
+  if(![item.title,item.desc,item.group,...Object.values(item.meta)].some(s=>s.toLowerCase().includes(q)))continue
+  if(cap!==item.group){el(root,'h3',cap=item.group)}
+  preview(root,item,true);count++
+ }
+ if(!count)el(root,'h3','Совпадений нет')
+ if(!revealed&&tab==='photos'){
+  const t=el(root,'button','Показать финалы','unlock')
+  t.insertAdjacentHTML('afterbegin',icon('lock'))
+  t.onclick=()=>{$('inventory').close();unlock(photos.find(v=>v.secret).id)}
+ }
+}
+$('search').oninput=indexFrames
+$('browse').onclick=()=>{
+ $('search').value=''
+ $('galleryTitle').textContent=tab==='movies'?'Все записи':'Все кадры'
+ indexFrames()
+ $('inventory').showModal()
+ $('inventory').scrollTop=0
+}
+function chapters(){
+ const root=$('groups')
+ const pairs=tab==='photos'
+ root.hidden=!pairs
+ $('headline').hidden=pairs
+ $('printCount').hidden=tab!=='sheets'
+ $('headline').lastElementChild.textContent=tab==='movies'?'Две версии в движении':'Контактные листы'
+ $('printCount').textContent=pad(sheets.length)+' листов'
+ $('browse').hidden=tab==='sheets'
+ $('browse').innerHTML=icon('grid')+(tab==='movies'?'Все записи':'Все кадры')
+ if(!pairs)return
+ if(!root.children.length){
+  for(const name of new Set(photos.map(it=>it.group))){
+    const items=photos.filter(v=>v.group===name)
+    const t=el(root,'button',name)
+    t.dataset.name=name
+    if(items[0].secret)t.insertAdjacentHTML('afterbegin',icon('lock'))
+    el(t,'sup',pad(items.length))
+    t.onclick=()=>pick(items[0].id)
+  }
+ }
+ for(const t of root.children){
+  const on=t.dataset.name===activeItem.group
+  t.setAttribute('aria-pressed',String(on))
+  if(t.firstElementChild.tagName.toLowerCase()==='svg'&&revealed)t.firstElementChild.remove()
+  if(on)root.scrollLeft=Math.max(0,t.offsetLeft-root.offsetLeft-(root.clientWidth-t.offsetWidth)*.5)
+ }
+}
+function filmstrip(){
+ const items=visible().filter(v=>v.group===activeItem.group)
+ const key=activeItem.group
+ if(stripKey!==key){
+  stripKey=key;rail.replaceChildren()
+  for(const item of items)preview(rail,item)
+ }
+ $('roll').textContent=key+'  /  '+pad(items.length)
+ for(const t of rail.children){
+   const on=t.dataset.id===activeItem.id
+   t.setAttribute('aria-current',String(on))
+   if(on)rail.scrollLeft=Math.max(0,t.offsetLeft-rail.offsetLeft-(rail.clientWidth-t.offsetWidth)*.5)
+ }
+}
+function atlas(){
+ const root=$('collection')
+ if(root.children.length)return
+ for(const s of sheets){
+  const tile=el(root,'article','','print')
+  const cover=original(tile,s.now,'')
+  const im=el(cover,'img')
+  im.src=s.thumb;im.alt=s.title;im.loading='lazy'
+  cover.insertAdjacentHTML('beforeend',icon('enlarge'))
+  const block=el(tile,'div')
+  el(block,'h2',s.title);el(block,'p',s.desc)
+  if(s.old)original(block,s.old,'Было 3.0')
+  original(block,s.now,'Открыть 4.0')
+ }
+}
+function pick(id){
+ const p=photos.find(x=>x.id===id),m=movies.find(x=>x.id===id)
+ if(p?.secret&&!revealed)return unlock(id)
+ const asset=m||p||photos[0],ticket=++serial
+ tab=id==='sheets'?'sheets':m?'movies':'photos'
+ activeItem=asset
+ v.pause()
+ if(v.getAttribute('src')){v.removeAttribute('src');v.load()}
+ for(const t of buttons)t.setAttribute('aria-pressed',String(t.dataset.tab===tab))
+ $('viewer').hidden=$('filmstrip').hidden=tab==='sheets'
+ $('collection').hidden=tab!=='sheets'
+ chapters()
+ const hash='#'+(tab==='sheets'?'sheets':asset.id)
+ if(location.hash!==hash)history.replaceState(null,'',hash)
+ if(tab==='sheets'){atlas();return}
+ if(m)lastMovie=m.id
+ else last=asset.id
+ const list=m?movies:photos
+ $('index').textContent=pad(list.indexOf(asset)+1)
+ $('count').textContent=pad(list.length)
+ $('name').textContent=asset.title
+ $('group').textContent=asset.group
+ $('desc').textContent=asset.desc
+ $('data').replaceChildren()
+ for(const [k,val] of Object.entries(asset.meta)){
+  const r=el($('data'),'div','','row');el(r,'span',k);el(r,'b',val)
+ }
+ $('movie').hidden=past.hidden=future.hidden=!m
+ $('new').hidden=$('old').hidden=$('open3').hidden=!!m
+ $('open4').innerHTML=icon('open')+(m?'Запись рядом, MP4':'Стало 4.0')
+ const align=!!(asset.aligned&&aligned)
+ $('frameCam').hidden=!asset.aligned
+ $('frameCam').setAttribute('aria-pressed',String(align))
+ $('frameCam').title=align?'Показать исходный ракурс 3.0 (C)':'Снять 3.0 с точки 4.0 (C)'
+ $('open3').innerHTML=icon('open')+'Было 3.0'
+ $('open3').title=align?'Открыть кадр 3.0 с камерой 4.0':'Открыть исходный кадр 3.0'
+ $('open4').href=m?m.video:asset.now
+ b.classList.add('loading')
+ if(m){
+   $('time').textContent='0.0 с'
+   v.src=m.video
+   v.preload='auto';v.load()
+ }else{
+   $('old').src=$('open3').href=align?asset.aligned:asset.old
+   $('new').src=asset.now
+   $('old').alt=asset.title+' · 3.0';$('new').alt=asset.title+' · 4.0'
+   Promise.all([$('new').decode(),$('old').decode()]).then(()=>{
+    if(serial===ticket)b.classList.remove('loading')
+   }).catch(()=>{if(serial===ticket)failed()})
+ }
+ filmstrip()
+}
+for(const t of buttons)t.onclick=()=>pick(t.dataset.tab==='sheets'?'sheets':t.dataset.tab==='photos'?last:lastMovie)
+$('info').onclick=$('help').onclick=()=>$('about').showModal()
+each('dialog',d=>{
+ d.querySelector('.close').onclick=()=>d.close()
+ d.addEventListener('click',e=>{
+   const r=d.getBoundingClientRect()
+   if(e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))d.close()
+ })
+})
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||document.querySelector('dialog[open]')||tab==='sheets')return
+ if(e.key==='Escape'){lightbox(false);return}
+ if(e.code==='KeyC'){alignCamera();return}
+ if(e.code==='KeyF'){$('expand').click();return}
+ if(e.code==='Space'&&tab==='movies'&&e.target.tagName!=='BUTTON'){e.preventDefault();$('play').click();return}
+ if(e.target.id==='seek')return
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();browse(e.key==='ArrowRight'?1:-1)}
+ if(['1','2','3'].includes(e.key))slider([1000,500,0][+e.key-1])
+})
+window.addEventListener('hashchange',()=>pick(location.hash.slice(1)))
+slider(500)
+if(photos.find(v=>v.id===location.hash.slice(1))?.secret){
+ const wanted=location.hash.slice(1)
+ pick('home');unlock(wanted)
+}else pick(location.hash.slice(1))
+</script>
+</body>
+</html>
